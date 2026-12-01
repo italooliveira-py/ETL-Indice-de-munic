@@ -1,0 +1,8 @@
+campo,significado,observado
+periodo_referencia_fim,fim do período contábil,True
+data_status,evento/status no extrato,True
+data_primeira_homologacao,primeira homologação da declaração,False
+data_retificacao,retificação confirmada,False
+data_publicacao,disponibilidade pública,False
+data_extracao,momento da consulta,True
+id_versao,identificador de versão do valor,False

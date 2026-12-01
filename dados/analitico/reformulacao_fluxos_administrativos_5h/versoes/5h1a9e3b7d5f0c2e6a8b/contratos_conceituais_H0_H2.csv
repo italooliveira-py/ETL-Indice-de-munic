@@ -1,0 +1,4 @@
+﻿contract,unit,variables_available,variables_absent_or_conditioned,knowledge_date,coverage,viability,restriction
+H0,instrument,modalidade; valor_global_assinatura; orgao quando presente; data_assinatura; data_publicacao,process_history; PIT municipal indicators,signature/publication dates,242,V1 descriptive / V2 future duration,no causal interpretation
+H1,instrument-municipality,H0 + codigo_ibge + CAPAG classification where linked,TSE 2024 direct coverage; SICONFI PIT; fiscal availability date,must be established per source,242,V2,municipal indicators contextual only
+H2,instrument-event_landmark,H1 + first financial event date for 154; current status snapshot for 242,dated administrative state sequence; historical availability; dated adverse events,event date only for financial event,154,V2 for observed financial duration; V4 for process transitions,no dynamic prediction without PIT event log

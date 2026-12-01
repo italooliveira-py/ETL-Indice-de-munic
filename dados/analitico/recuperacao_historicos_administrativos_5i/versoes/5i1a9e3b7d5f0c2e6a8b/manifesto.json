@@ -1,0 +1,26 @@
+{
+  "stage": "5I",
+  "version": "5i1a9e3b7d5f0c2e6a8b",
+  "source_versions": {
+    "E06": "4h1a7c9e3b5d0f2e6a8c",
+    "5F1": "5f1b9e3b7d5f0c2e6a8b",
+    "5H": "5h1a9e3b7d5f0c2e6a8b",
+    "events": "95534890b62018db9922"
+  },
+  "pilot_instruments": 20,
+  "cohort_instruments": 242,
+  "municipalities": 122,
+  "financial_event_rows": 202,
+  "financial_instruments": 154,
+  "administrative_dated_candidate_events": 15,
+  "historical_admin_events_validated": 0,
+  "event_log_quality": "EL-B",
+  "financial_followup": "AF-C",
+  "valid_censoring": 0,
+  "training": false,
+  "predictive_metrics": false,
+  "new_dependencies": false,
+  "git_operations": false,
+  "previous_packages_modified": false,
+  "recommended_track_5J": "J-C"
+}

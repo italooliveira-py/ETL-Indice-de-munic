@@ -1,0 +1,6 @@
+indicador,conceito,unidade,comparabilidade
+receita_corrente_bruta_realizada,DCA conta-raiz; sem soma de contas-filhas,valor informado pela API,condicionada; verificar leiaute por exercício
+despesa_corrente_liquidada,DCA conta-raiz; sem soma de contas-filhas,valor informado pela API,condicionada; verificar leiaute por exercício
+caixa_equivalentes,DCA conta-raiz; sem soma de contas-filhas,valor informado pela API,condicionada; verificar leiaute por exercício
+restos_pagar_processados_inscritos,DCA conta-raiz; sem soma de contas-filhas,valor informado pela API,condicionada; verificar leiaute por exercício
+restos_pagar_nao_processados_inscritos,DCA conta-raiz; sem soma de contas-filhas,valor informado pela API,condicionada; verificar leiaute por exercício

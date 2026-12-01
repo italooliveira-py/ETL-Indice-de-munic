@@ -1,0 +1,20 @@
+{
+  "etapa": "5A",
+  "version": "5a1c9e3b7d5f0a2e6c8b",
+  "trail": "A",
+  "training_executed": false,
+  "territorial_scope": "Paraíba",
+  "population_rows": 5359,
+  "municipios": 223,
+  "originals_preserved": true,
+  "e06_modified": false,
+  "fiscal_4v_modified": false,
+  "source_hashes": {
+    "municipio_tse_ibge.zip": "a0a9551c2e9acc83c98f2b9bc3c167d4cbbf0490708b5425365b7da063e89db7",
+    "votacao_candidato_munzona_2004.zip": "902483586e4541a3415c5f2f50d865271493a9a1d4968b06d4f0138aef55d631",
+    "votacao_candidato_munzona_2008.zip": "8e54af745a95f18f66158f711232bf9668e2df57694137db28fbab567216763f",
+    "votacao_candidato_munzona_2012.zip": "9a369573ea67f06caf03e44de29a9e710c5bc3d344b8d30d24f89c9004d9cf6c",
+    "votacao_candidato_munzona_2016.zip": "1be9bad725bf2869470cc8553727c19fc09a305c40cb1c0240056f24fbf1cdd1",
+    "votacao_candidato_munzona_2020.zip": "a8a32d46e813dfd2c3ba032b0df4faaa57fc567ef3c4a5a73fc50d9a5e680763"
+  }
+}

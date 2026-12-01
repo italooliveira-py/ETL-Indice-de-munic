@@ -1,0 +1,12 @@
+﻿variavel,classificacao_PIT,cobertura,uso_5q,n_principal,cobertura_percentual
+modalidade,PIT-A,completa,modelo principal,4242,
+codigo_ibge,PIT-A,completa,modelo principal,4242,
+ano_assinatura,PIT-A,completa,modelo principal,4242,
+mes_assinatura,PIT-A,completa,S2,4242,
+trimestre_assinatura,PIT-A,completa,S2,4242,
+tipo_instrumento,PIT-A,completa,não duplicar,4242,
+valor_global_assinatura,PIT-B,4242/4242,S3 exploratório,4242,100.0
+orgao_concedente,PIT-B,0/4242,excluído por cobertura,4242,0.0
+prazo_vigencia_inicial,PIT-B,0/4242,excluído por cobertura,4242,0.0
+duracao_dias,PIT-D,alvo,proibido em X,4242,
+data_primeiro_EM_EXECUCAO,PIT-D,alvo,proibido em X,4242,

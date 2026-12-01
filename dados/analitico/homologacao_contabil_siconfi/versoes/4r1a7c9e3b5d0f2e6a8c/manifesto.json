@@ -1,0 +1,13 @@
+{
+  "etapa": "4R",
+  "version": "4r1a7c9e3b5d0f2e6a8c",
+  "homologacao": "parcial",
+  "municipios_referencia": 223,
+  "municipios_novos_consultados": 203,
+  "consultas_novas": 406,
+  "http_200": 406,
+  "itens_novos": 213096,
+  "observacoes_combinadas": 843,
+  "training_executed": false,
+  "e06_modified": false
+}

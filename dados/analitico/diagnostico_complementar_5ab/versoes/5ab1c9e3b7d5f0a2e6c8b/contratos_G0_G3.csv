@@ -1,0 +1,5 @@
+contrato,preditores,populacao,status,evidencia
+G0,E06,5359,referencia_preparada,E06
+G1,E06 + TSE,5359,condicionado,TSE C/B; sem treinamento
+G2,E06 + emendas E3,1648,condicionado_bloqueado_PIT,D; retrospectiva sem disponibilidade
+G3,E06 + TSE + emendas E3,1648,condicionado_bloqueado_PIT,TSE C/B e emendas D

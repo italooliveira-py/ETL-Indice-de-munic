@@ -1,0 +1,166 @@
+{
+  "stage": "5T",
+  "version": "5t1a9e3b7d5f0c2e6a8b",
+  "source_versions": {
+    "5L": "5l1a9e3b7d5f0c2e6a8b",
+    "5M": "5m1a9e3b7d5f0c2e6a8b",
+    "5N": "5n1a9e3b7d5f0c2e6a8b",
+    "5R": "5r1a9e3b7d5f0c2e6a8b",
+    "5S": "5s1a9e3b7d5f0c2e6a8b"
+  },
+  "population_total": 5601,
+  "municipalities": 223,
+  "event_records": 154567,
+  "candidate_state_count": 10,
+  "candidate_states": {
+    "TEAE-P": [
+      "PROPOSTA_EM_ANALISE",
+      "PROPOSTA_COMPLEMENTADA_EM_ANALISE",
+      "PROPOSTA_ENVIADA_ANALISE",
+      "PROPOSTA_COMPLEMENTADA_ENVIADA_ANALISE"
+    ],
+    "TEAE-PT": [
+      "PLANO_TRABALHO_EM_ANALISE",
+      "PLANO_TRABALHO_COMPLEMENTADO_EM_ANALISE",
+      "PLANO_TRABALHO_COMPLEMENTADO_ENVIADO_ANALISE"
+    ],
+    "TEAE-PC": [
+      "PRESTACAO_CONTAS_EM_ANALISE",
+      "PRESTACAO_CONTAS_ENVIADA_ANALISE",
+      "PRESTACAO_CONTAS_COMPROVADA_EM_ANALISE"
+    ]
+  },
+  "modalities": [
+    "CONTRATO DE REPASSE",
+    "CONVENIO",
+    "TERMO DE COMPROMISSO"
+  ],
+  "d1_episode_rows": 55260,
+  "d1_complete": 11058,
+  "d2_episode_rows": 51544,
+  "d2_complete": 7342,
+  "signature_rows": 5601,
+  "signature_duplicates": 0,
+  "signature_conflicts": 0,
+  "decision": [
+    {
+      "indicator": "TEAE-P",
+      "dimension": "viabilidade_de_calculo_descritivo",
+      "classification": "V2 — calculável com restrições",
+      "evidence": "2897 episódios D2 completos; ambiguidades e saídas ausentes separadas"
+    },
+    {
+      "indicator": "TEAE-P",
+      "dimension": "relevancia_operacional_preliminar",
+      "classification": "V2 — calculável com restrições",
+      "evidence": "orientação Innovatis inicial; estados e fases ainda não validados individualmente"
+    },
+    {
+      "indicator": "TEAE-P",
+      "dimension": "futuro_alvo_machine_learning",
+      "classification": "V3 — não defensável",
+      "evidence": "sem data de contratação Innovatis, PIT completo e censura defensável; nenhum modelo treinado"
+    },
+    {
+      "indicator": "TEAE-PT",
+      "dimension": "viabilidade_de_calculo_descritivo",
+      "classification": "V2 — calculável com restrições",
+      "evidence": "2836 episódios D2 completos; ambiguidades e saídas ausentes separadas"
+    },
+    {
+      "indicator": "TEAE-PT",
+      "dimension": "relevancia_operacional_preliminar",
+      "classification": "V2 — calculável com restrições",
+      "evidence": "orientação Innovatis inicial; estados e fases ainda não validados individualmente"
+    },
+    {
+      "indicator": "TEAE-PT",
+      "dimension": "futuro_alvo_machine_learning",
+      "classification": "V3 — não defensável",
+      "evidence": "sem data de contratação Innovatis, PIT completo e censura defensável; nenhum modelo treinado"
+    },
+    {
+      "indicator": "TEAE-PC",
+      "dimension": "viabilidade_de_calculo_descritivo",
+      "classification": "V2 — calculável com restrições",
+      "evidence": "1609 episódios D2 completos; ambiguidades e saídas ausentes separadas"
+    },
+    {
+      "indicator": "TEAE-PC",
+      "dimension": "relevancia_operacional_preliminar",
+      "classification": "V2 — calculável com restrições",
+      "evidence": "orientação Innovatis inicial; estados e fases ainda não validados individualmente"
+    },
+    {
+      "indicator": "TEAE-PC",
+      "dimension": "futuro_alvo_machine_learning",
+      "classification": "V3 — não defensável",
+      "evidence": "sem data de contratação Innovatis, PIT completo e censura defensável; nenhum modelo treinado"
+    },
+    {
+      "indicator": "TEAE consolidado",
+      "dimension": "viabilidade_de_calculo_descritivo",
+      "classification": "V3 — não defensável",
+      "evidence": "combina fases operacionalmente distintas sem regra validada ou pesos autorizados"
+    },
+    {
+      "indicator": "TEAE consolidado",
+      "dimension": "relevancia_operacional_preliminar",
+      "classification": "V3 — não defensável",
+      "evidence": "somatório entre proposta, plano e prestação perde interpretação comum"
+    },
+    {
+      "indicator": "TEAE consolidado",
+      "dimension": "futuro_alvo_machine_learning",
+      "classification": "V3 — não defensável",
+      "evidence": "não há justificativa temporal/operacional para um alvo único"
+    }
+  ],
+  "training_executed": false,
+  "new_downloads": false,
+  "new_dependencies": false,
+  "git_operations": false,
+  "previous_packages_modified": false,
+  "source_integrity": {
+    "5L_event_log": {
+      "path": "dados\\analitico\\auditoria_populacional_transicoes_5l\\versoes\\5l1a9e3b7d5f0c2e6a8b\\event_log_populacional.parquet",
+      "sha256": "dfad0f09059e43a489fbf55be0642b31dd03bb1640919607e5942f5f040b2ed2",
+      "bytes": 1852056
+    },
+    "5L_transition_reference": {
+      "path": "dados\\analitico\\auditoria_populacional_transicoes_5l\\versoes\\5l1a9e3b7d5f0c2e6a8b\\transicoes_observadas.parquet",
+      "sha256": "913d608dae44249b6091681a54b52ef2789c2b2866066d04c161b61ca693c6fa",
+      "bytes": 1016405
+    },
+    "5N_duration_signature": {
+      "path": "dados\\analitico\\validacao_temporal_em_execucao_5n\\versoes\\5n1a9e3b7d5f0c2e6a8b\\auditoria_duracoes_execucao.csv",
+      "sha256": "7eb3c9f7dd9f7d237e427dd03b80db98a9680ce69d373d856c161e790356886c",
+      "bytes": 755437
+    },
+    "5N_no_event_signature": {
+      "path": "dados\\analitico\\validacao_temporal_em_execucao_5n\\versoes\\5n1a9e3b7d5f0c2e6a8b\\auditoria_895_sem_evento.csv",
+      "sha256": "60714437ea997a6f02752bcfc2efdb503099d38969c72121d8a9c0e18875eef0",
+      "bytes": 226871
+    },
+    "5N_date_divergence": {
+      "path": "dados\\analitico\\validacao_temporal_em_execucao_5n\\versoes\\5n1a9e3b7d5f0c2e6a8b\\classificacao_divergencias_datas.csv",
+      "sha256": "7194b21d9e388a4615c33ea21dbc1bd27ee940ec01e8f2fe784082a4ddabbafc",
+      "bytes": 139129
+    },
+    "5R_modalities": {
+      "path": "dados\\analitico\\auditoria_tipologias_municipios_5r\\versoes\\5r1a9e3b7d5f0c2e6a8b\\inventario_modalidades.csv",
+      "sha256": "685d9b5baf752e799ee6ced2d7fb177caa1ce69263663e6cc53ee17c9c096542",
+      "bytes": 398
+    },
+    "5S_catalogue": {
+      "path": "dados\\analitico\\catalogo_estados_transicoes_5s\\versoes\\5s1a9e3b7d5f0c2e6a8b\\catalogo_29_estados.csv",
+      "sha256": "851e354726f92c6d8acb5c580aa78ff3806ddcef1e26c1dff295fcbe15686cfb",
+      "bytes": 16280
+    },
+    "5S_durations": {
+      "path": "dados\\analitico\\catalogo_estados_transicoes_5s\\versoes\\5s1a9e3b7d5f0c2e6a8b\\duracoes_por_estado.csv",
+      "sha256": "3a9626e0e9831a1caf2377c33a047a2df480cd779b8f59237c0d5e6a366b0c74",
+      "bytes": 7287
+    }
+  }
+}

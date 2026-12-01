@@ -1,0 +1,4 @@
+﻿variavel,importancia_media_neg_mae,desvio_padrao,modelo,particao
+modalidade,0.00130403154510077,0.0014866111641162144,S4_RandomForest_log1p,validation
+codigo_ibge,0.0020571670194613036,0.0021999021023799623,S4_RandomForest_log1p,validation
+ano_assinatura,0.0,0.0,S4_RandomForest_log1p,validation

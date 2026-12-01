@@ -1,0 +1,5 @@
+﻿particao,eventos_observados,classe_1_ate_365,classe_0_apos_365,duracao_mediana_dias,duracao_min_dias,duracao_max_dias
+coorte_2024_censurada,231,80,151,396.0,8,767
+test,595,286,309,385.0,1,1413
+train,2700,780,1920,585.5,1,3813
+validation,947,299,648,485.0,5,1817

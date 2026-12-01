@@ -1,0 +1,518 @@
+﻿codigo_ibge,modalidade,tipologia,n_original,n_transicao_valida,n_main_5p,comparabilidade
+2500106,CONTRATO DE REPASSE,T9 — Indeterminado,21,20,19,suporte descritivo
+2500106,CONVENIO,T9 — Indeterminado,7,4,4,amostra pequena
+2500205,CONTRATO DE REPASSE,T9 — Indeterminado,18,18,14,suporte descritivo
+2500205,CONVENIO,T9 — Indeterminado,14,8,7,suporte descritivo
+2500205,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2500304,CONTRATO DE REPASSE,T9 — Indeterminado,23,21,20,suporte descritivo
+2500304,CONVENIO,T9 — Indeterminado,3,2,2,amostra pequena
+2500403,CONTRATO DE REPASSE,T9 — Indeterminado,28,26,23,suporte descritivo
+2500403,CONVENIO,T9 — Indeterminado,13,7,6,suporte descritivo
+2500502,CONTRATO DE REPASSE,T9 — Indeterminado,15,14,13,suporte descritivo
+2500502,CONVENIO,T9 — Indeterminado,10,8,8,suporte descritivo
+2500502,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2500536,CONTRATO DE REPASSE,T9 — Indeterminado,18,16,16,suporte descritivo
+2500536,CONVENIO,T9 — Indeterminado,8,5,5,suporte descritivo
+2500577,CONTRATO DE REPASSE,T9 — Indeterminado,5,5,5,suporte descritivo
+2500577,CONVENIO,T9 — Indeterminado,2,0,0,amostra pequena
+2500577,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2500601,CONTRATO DE REPASSE,T9 — Indeterminado,12,11,10,suporte descritivo
+2500601,CONVENIO,T9 — Indeterminado,1,0,0,amostra pequena
+2500700,CONTRATO DE REPASSE,T9 — Indeterminado,18,18,17,suporte descritivo
+2500700,CONVENIO,T9 — Indeterminado,10,8,7,suporte descritivo
+2500734,CONTRATO DE REPASSE,T9 — Indeterminado,12,12,11,suporte descritivo
+2500734,CONVENIO,T9 — Indeterminado,4,3,3,amostra pequena
+2500775,CONTRATO DE REPASSE,T9 — Indeterminado,19,18,18,suporte descritivo
+2500775,CONVENIO,T9 — Indeterminado,10,6,6,suporte descritivo
+2500775,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2500809,CONTRATO DE REPASSE,T9 — Indeterminado,9,8,8,suporte descritivo
+2500809,CONVENIO,T9 — Indeterminado,2,2,1,amostra pequena
+2500809,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2500908,CONTRATO DE REPASSE,T9 — Indeterminado,8,8,8,suporte descritivo
+2500908,CONVENIO,T9 — Indeterminado,1,0,0,amostra pequena
+2501005,CONTRATO DE REPASSE,T9 — Indeterminado,18,17,17,suporte descritivo
+2501005,CONVENIO,T9 — Indeterminado,9,6,4,amostra pequena
+2501104,CONTRATO DE REPASSE,T9 — Indeterminado,16,13,11,suporte descritivo
+2501104,CONVENIO,T9 — Indeterminado,8,5,5,suporte descritivo
+2501153,CONTRATO DE REPASSE,T9 — Indeterminado,7,7,7,suporte descritivo
+2501153,CONVENIO,T9 — Indeterminado,3,3,2,amostra pequena
+2501203,CONTRATO DE REPASSE,T9 — Indeterminado,13,12,11,suporte descritivo
+2501203,CONVENIO,T9 — Indeterminado,2,0,0,amostra pequena
+2501302,CONTRATO DE REPASSE,T9 — Indeterminado,17,16,15,suporte descritivo
+2501302,CONVENIO,T9 — Indeterminado,9,5,5,suporte descritivo
+2501302,TERMO DE COMPROMISSO,T9 — Indeterminado,3,3,0,amostra pequena
+2501351,CONTRATO DE REPASSE,T9 — Indeterminado,17,16,16,suporte descritivo
+2501351,CONVENIO,T9 — Indeterminado,4,3,3,amostra pequena
+2501401,CONTRATO DE REPASSE,T9 — Indeterminado,9,9,8,suporte descritivo
+2501401,CONVENIO,T9 — Indeterminado,4,3,3,amostra pequena
+2501500,CONTRATO DE REPASSE,T9 — Indeterminado,23,21,21,suporte descritivo
+2501500,CONVENIO,T9 — Indeterminado,12,6,6,suporte descritivo
+2501534,CONTRATO DE REPASSE,T9 — Indeterminado,24,20,16,suporte descritivo
+2501534,CONVENIO,T9 — Indeterminado,8,3,3,amostra pequena
+2501575,CONTRATO DE REPASSE,T9 — Indeterminado,11,8,7,suporte descritivo
+2501575,CONVENIO,T9 — Indeterminado,5,3,3,amostra pequena
+2501609,CONTRATO DE REPASSE,T9 — Indeterminado,13,12,12,suporte descritivo
+2501609,CONVENIO,T9 — Indeterminado,6,5,4,amostra pequena
+2501708,CONTRATO DE REPASSE,T9 — Indeterminado,23,20,20,suporte descritivo
+2501708,CONVENIO,T9 — Indeterminado,7,5,4,amostra pequena
+2501708,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2501807,CONTRATO DE REPASSE,T9 — Indeterminado,12,11,11,suporte descritivo
+2501807,CONVENIO,T9 — Indeterminado,2,0,0,amostra pequena
+2501906,CONTRATO DE REPASSE,T9 — Indeterminado,12,10,10,suporte descritivo
+2501906,CONVENIO,T9 — Indeterminado,6,5,5,suporte descritivo
+2502003,CONTRATO DE REPASSE,T9 — Indeterminado,26,22,22,suporte descritivo
+2502003,CONVENIO,T9 — Indeterminado,11,6,4,amostra pequena
+2502052,CONTRATO DE REPASSE,T9 — Indeterminado,12,12,12,suporte descritivo
+2502052,CONVENIO,T9 — Indeterminado,9,8,8,suporte descritivo
+2502102,CONTRATO DE REPASSE,T9 — Indeterminado,13,13,13,suporte descritivo
+2502102,CONVENIO,T9 — Indeterminado,9,4,4,amostra pequena
+2502102,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2502151,CONTRATO DE REPASSE,T9 — Indeterminado,18,12,12,suporte descritivo
+2502151,CONVENIO,T9 — Indeterminado,7,3,3,amostra pequena
+2502201,CONTRATO DE REPASSE,T9 — Indeterminado,15,15,13,suporte descritivo
+2502201,CONVENIO,T9 — Indeterminado,3,3,2,amostra pequena
+2502300,CONTRATO DE REPASSE,T9 — Indeterminado,20,19,17,suporte descritivo
+2502300,CONVENIO,T9 — Indeterminado,10,7,6,suporte descritivo
+2502409,CONTRATO DE REPASSE,T9 — Indeterminado,9,8,7,suporte descritivo
+2502409,CONVENIO,T9 — Indeterminado,6,4,4,amostra pequena
+2502409,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2502508,CONTRATO DE REPASSE,T9 — Indeterminado,23,23,22,suporte descritivo
+2502508,CONVENIO,T9 — Indeterminado,8,6,6,suporte descritivo
+2502607,CONTRATO DE REPASSE,T9 — Indeterminado,20,20,20,suporte descritivo
+2502607,CONVENIO,T9 — Indeterminado,9,6,6,suporte descritivo
+2502706,CONTRATO DE REPASSE,T9 — Indeterminado,18,15,14,suporte descritivo
+2502706,CONVENIO,T9 — Indeterminado,4,4,3,amostra pequena
+2502805,CONTRATO DE REPASSE,T9 — Indeterminado,24,24,22,suporte descritivo
+2502805,CONVENIO,T9 — Indeterminado,9,7,6,suporte descritivo
+2502805,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2502904,CONTRATO DE REPASSE,T9 — Indeterminado,17,15,13,suporte descritivo
+2502904,CONVENIO,T9 — Indeterminado,6,4,4,amostra pequena
+2503001,CONTRATO DE REPASSE,T9 — Indeterminado,14,10,9,suporte descritivo
+2503001,CONVENIO,T9 — Indeterminado,2,2,2,amostra pequena
+2503001,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2503100,CONTRATO DE REPASSE,T9 — Indeterminado,37,34,33,suporte descritivo
+2503100,CONVENIO,T9 — Indeterminado,8,6,6,suporte descritivo
+2503100,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2503209,CONTRATO DE REPASSE,T9 — Indeterminado,22,22,20,suporte descritivo
+2503209,CONVENIO,T9 — Indeterminado,6,6,5,suporte descritivo
+2503209,TERMO DE COMPROMISSO,T9 — Indeterminado,3,3,0,amostra pequena
+2503308,CONTRATO DE REPASSE,T9 — Indeterminado,5,4,3,amostra pequena
+2503308,CONVENIO,T9 — Indeterminado,6,5,5,suporte descritivo
+2503407,CONTRATO DE REPASSE,T9 — Indeterminado,12,12,12,suporte descritivo
+2503407,CONVENIO,T9 — Indeterminado,5,2,2,amostra pequena
+2503506,CONTRATO DE REPASSE,T9 — Indeterminado,29,28,27,suporte descritivo
+2503506,CONVENIO,T9 — Indeterminado,7,5,4,amostra pequena
+2503506,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2503555,CONTRATO DE REPASSE,T9 — Indeterminado,21,19,18,suporte descritivo
+2503555,CONVENIO,T9 — Indeterminado,13,8,5,suporte descritivo
+2503605,CONTRATO DE REPASSE,T9 — Indeterminado,17,16,15,suporte descritivo
+2503605,CONVENIO,T9 — Indeterminado,9,7,6,suporte descritivo
+2503704,CONTRATO DE REPASSE,T9 — Indeterminado,28,28,28,suporte descritivo
+2503704,CONVENIO,T9 — Indeterminado,13,8,7,suporte descritivo
+2503704,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2503753,CONTRATO DE REPASSE,T9 — Indeterminado,17,15,15,suporte descritivo
+2503753,CONVENIO,T9 — Indeterminado,10,6,6,suporte descritivo
+2503803,CONTRATO DE REPASSE,T9 — Indeterminado,8,6,6,suporte descritivo
+2503803,CONVENIO,T9 — Indeterminado,1,1,1,amostra pequena
+2503902,CONTRATO DE REPASSE,T9 — Indeterminado,15,15,15,suporte descritivo
+2503902,CONVENIO,T9 — Indeterminado,12,7,7,suporte descritivo
+2503902,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2504009,CONTRATO DE REPASSE,T9 — Indeterminado,36,30,25,suporte descritivo
+2504009,CONVENIO,T9 — Indeterminado,45,32,28,suporte descritivo
+2504009,TERMO DE COMPROMISSO,T9 — Indeterminado,3,3,0,amostra pequena
+2504033,CONTRATO DE REPASSE,T9 — Indeterminado,16,13,12,suporte descritivo
+2504033,CONVENIO,T9 — Indeterminado,5,4,3,amostra pequena
+2504033,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2504074,CONTRATO DE REPASSE,T9 — Indeterminado,18,13,10,suporte descritivo
+2504074,CONVENIO,T9 — Indeterminado,9,5,4,amostra pequena
+2504074,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2504108,CONTRATO DE REPASSE,T9 — Indeterminado,8,8,7,suporte descritivo
+2504108,CONVENIO,T9 — Indeterminado,12,9,8,suporte descritivo
+2504157,CONTRATO DE REPASSE,T9 — Indeterminado,18,16,15,suporte descritivo
+2504157,CONVENIO,T9 — Indeterminado,9,5,4,amostra pequena
+2504207,CONTRATO DE REPASSE,T9 — Indeterminado,13,13,13,suporte descritivo
+2504207,CONVENIO,T9 — Indeterminado,12,9,6,suporte descritivo
+2504306,CONTRATO DE REPASSE,T9 — Indeterminado,30,30,28,suporte descritivo
+2504306,CONVENIO,T9 — Indeterminado,5,3,3,amostra pequena
+2504355,CONTRATO DE REPASSE,T9 — Indeterminado,26,24,23,suporte descritivo
+2504355,CONVENIO,T9 — Indeterminado,4,1,1,amostra pequena
+2504405,CONTRATO DE REPASSE,T9 — Indeterminado,34,33,32,suporte descritivo
+2504405,CONVENIO,T9 — Indeterminado,7,4,3,amostra pequena
+2504504,CONTRATO DE REPASSE,T9 — Indeterminado,21,20,20,suporte descritivo
+2504504,CONVENIO,T9 — Indeterminado,10,9,8,suporte descritivo
+2504603,CONTRATO DE REPASSE,T9 — Indeterminado,24,23,22,suporte descritivo
+2504603,CONVENIO,T9 — Indeterminado,3,2,2,amostra pequena
+2504603,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2504702,CONTRATO DE REPASSE,T9 — Indeterminado,19,16,14,suporte descritivo
+2504702,CONVENIO,T9 — Indeterminado,7,4,3,amostra pequena
+2504801,CONTRATO DE REPASSE,T9 — Indeterminado,18,17,17,suporte descritivo
+2504801,CONVENIO,T9 — Indeterminado,4,4,4,amostra pequena
+2504850,CONTRATO DE REPASSE,T9 — Indeterminado,8,8,7,suporte descritivo
+2504850,CONVENIO,T9 — Indeterminado,5,4,2,amostra pequena
+2504900,CONTRATO DE REPASSE,T9 — Indeterminado,8,5,4,amostra pequena
+2504900,CONVENIO,T9 — Indeterminado,5,1,1,amostra pequena
+2504900,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2505006,CONTRATO DE REPASSE,T9 — Indeterminado,14,11,9,suporte descritivo
+2505006,CONVENIO,T9 — Indeterminado,7,3,2,amostra pequena
+2505006,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2505105,CONTRATO DE REPASSE,T9 — Indeterminado,32,27,27,suporte descritivo
+2505105,CONVENIO,T9 — Indeterminado,9,5,4,amostra pequena
+2505105,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2505204,CONTRATO DE REPASSE,T9 — Indeterminado,12,12,11,suporte descritivo
+2505204,CONVENIO,T9 — Indeterminado,1,0,0,amostra pequena
+2505238,CONTRATO DE REPASSE,T9 — Indeterminado,11,11,11,suporte descritivo
+2505238,CONVENIO,T9 — Indeterminado,7,6,6,suporte descritivo
+2505279,CONTRATO DE REPASSE,T9 — Indeterminado,16,15,15,suporte descritivo
+2505279,CONVENIO,T9 — Indeterminado,6,2,1,amostra pequena
+2505303,CONTRATO DE REPASSE,T9 — Indeterminado,17,17,14,suporte descritivo
+2505303,CONVENIO,T9 — Indeterminado,3,1,1,amostra pequena
+2505352,CONTRATO DE REPASSE,T9 — Indeterminado,7,7,6,suporte descritivo
+2505352,CONVENIO,T9 — Indeterminado,6,2,1,amostra pequena
+2505352,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2505402,CONTRATO DE REPASSE,T9 — Indeterminado,12,12,12,suporte descritivo
+2505402,CONVENIO,T9 — Indeterminado,10,8,7,suporte descritivo
+2505501,CONTRATO DE REPASSE,T9 — Indeterminado,28,26,26,suporte descritivo
+2505501,CONVENIO,T9 — Indeterminado,8,6,6,suporte descritivo
+2505501,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2505600,CONTRATO DE REPASSE,T9 — Indeterminado,8,8,7,suporte descritivo
+2505600,CONVENIO,T9 — Indeterminado,8,5,5,suporte descritivo
+2505709,CONTRATO DE REPASSE,T9 — Indeterminado,19,17,15,suporte descritivo
+2505709,CONVENIO,T9 — Indeterminado,6,5,5,suporte descritivo
+2505808,CONTRATO DE REPASSE,T9 — Indeterminado,10,9,8,suporte descritivo
+2505808,CONVENIO,T9 — Indeterminado,3,2,1,amostra pequena
+2505808,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2505907,CONTRATO DE REPASSE,T9 — Indeterminado,15,13,12,suporte descritivo
+2505907,CONVENIO,T9 — Indeterminado,13,8,8,suporte descritivo
+2505907,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2506004,CONTRATO DE REPASSE,T9 — Indeterminado,37,36,33,suporte descritivo
+2506004,CONVENIO,T9 — Indeterminado,6,1,1,amostra pequena
+2506004,TERMO DE COMPROMISSO,T9 — Indeterminado,3,3,0,amostra pequena
+2506103,CONTRATO DE REPASSE,T9 — Indeterminado,16,14,13,suporte descritivo
+2506103,CONVENIO,T9 — Indeterminado,4,4,4,amostra pequena
+2506103,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2506202,CONTRATO DE REPASSE,T9 — Indeterminado,11,11,8,suporte descritivo
+2506202,CONVENIO,T9 — Indeterminado,8,6,6,suporte descritivo
+2506251,CONTRATO DE REPASSE,T9 — Indeterminado,19,16,16,suporte descritivo
+2506251,CONVENIO,T9 — Indeterminado,6,4,2,amostra pequena
+2506251,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2506301,CONTRATO DE REPASSE,T9 — Indeterminado,37,35,32,suporte descritivo
+2506301,CONVENIO,T9 — Indeterminado,3,2,2,amostra pequena
+2506400,CONTRATO DE REPASSE,T9 — Indeterminado,11,10,9,suporte descritivo
+2506400,CONVENIO,T9 — Indeterminado,7,6,6,suporte descritivo
+2506400,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2506509,CONTRATO DE REPASSE,T9 — Indeterminado,19,16,15,suporte descritivo
+2506509,CONVENIO,T9 — Indeterminado,7,5,5,suporte descritivo
+2506608,CONTRATO DE REPASSE,T9 — Indeterminado,14,13,12,suporte descritivo
+2506608,CONVENIO,T9 — Indeterminado,7,5,4,amostra pequena
+2506707,CONTRATO DE REPASSE,T9 — Indeterminado,16,16,14,suporte descritivo
+2506707,CONVENIO,T9 — Indeterminado,6,3,3,amostra pequena
+2506806,CONTRATO DE REPASSE,T9 — Indeterminado,11,11,11,suporte descritivo
+2506806,CONVENIO,T9 — Indeterminado,9,8,8,suporte descritivo
+2506806,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2506905,CONTRATO DE REPASSE,T9 — Indeterminado,16,14,12,suporte descritivo
+2506905,CONVENIO,T9 — Indeterminado,6,4,4,amostra pequena
+2506905,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2507002,CONTRATO DE REPASSE,T9 — Indeterminado,22,21,21,suporte descritivo
+2507002,CONVENIO,T9 — Indeterminado,11,5,5,suporte descritivo
+2507101,CONTRATO DE REPASSE,T9 — Indeterminado,18,18,17,suporte descritivo
+2507101,CONVENIO,T9 — Indeterminado,3,2,2,amostra pequena
+2507101,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2507200,CONTRATO DE REPASSE,T9 — Indeterminado,13,13,13,suporte descritivo
+2507200,CONVENIO,T9 — Indeterminado,8,7,6,suporte descritivo
+2507309,CONTRATO DE REPASSE,T9 — Indeterminado,13,13,12,suporte descritivo
+2507309,CONVENIO,T9 — Indeterminado,4,4,4,amostra pequena
+2507309,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2507408,CONTRATO DE REPASSE,T9 — Indeterminado,15,14,13,suporte descritivo
+2507408,CONVENIO,T9 — Indeterminado,7,5,5,suporte descritivo
+2507507,CONTRATO DE REPASSE,T9 — Indeterminado,69,65,57,suporte descritivo
+2507507,CONVENIO,T9 — Indeterminado,42,30,28,suporte descritivo
+2507507,TERMO DE COMPROMISSO,T9 — Indeterminado,10,10,0,amostra pequena
+2507606,CONTRATO DE REPASSE,T9 — Indeterminado,9,7,5,suporte descritivo
+2507606,CONVENIO,T9 — Indeterminado,5,5,3,amostra pequena
+2507705,CONTRATO DE REPASSE,T9 — Indeterminado,14,12,11,suporte descritivo
+2507705,CONVENIO,T9 — Indeterminado,10,3,2,amostra pequena
+2507705,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2507804,CONTRATO DE REPASSE,T9 — Indeterminado,15,13,13,suporte descritivo
+2507804,CONVENIO,T9 — Indeterminado,6,3,3,amostra pequena
+2507903,CONTRATO DE REPASSE,T9 — Indeterminado,14,13,11,suporte descritivo
+2507903,CONVENIO,T9 — Indeterminado,8,4,4,amostra pequena
+2507903,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2508000,CONTRATO DE REPASSE,T9 — Indeterminado,11,11,11,suporte descritivo
+2508000,CONVENIO,T9 — Indeterminado,7,5,3,amostra pequena
+2508000,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2508109,CONTRATO DE REPASSE,T9 — Indeterminado,14,12,11,suporte descritivo
+2508109,CONVENIO,T9 — Indeterminado,6,4,4,amostra pequena
+2508208,CONTRATO DE REPASSE,T9 — Indeterminado,18,17,17,suporte descritivo
+2508208,CONVENIO,T9 — Indeterminado,9,7,7,suporte descritivo
+2508208,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2508307,CONTRATO DE REPASSE,T9 — Indeterminado,23,21,20,suporte descritivo
+2508307,CONVENIO,T9 — Indeterminado,9,4,4,amostra pequena
+2508406,CONTRATO DE REPASSE,T9 — Indeterminado,14,12,10,suporte descritivo
+2508406,CONVENIO,T9 — Indeterminado,11,10,8,suporte descritivo
+2508505,CONTRATO DE REPASSE,T9 — Indeterminado,23,20,18,suporte descritivo
+2508505,CONVENIO,T9 — Indeterminado,16,8,8,suporte descritivo
+2508554,CONTRATO DE REPASSE,T9 — Indeterminado,13,10,9,suporte descritivo
+2508554,CONVENIO,T9 — Indeterminado,7,4,3,amostra pequena
+2508604,CONTRATO DE REPASSE,T9 — Indeterminado,12,11,10,suporte descritivo
+2508604,CONVENIO,T9 — Indeterminado,7,4,4,amostra pequena
+2508703,CONTRATO DE REPASSE,T9 — Indeterminado,15,15,14,suporte descritivo
+2508703,CONVENIO,T9 — Indeterminado,7,6,6,suporte descritivo
+2508802,CONTRATO DE REPASSE,T9 — Indeterminado,13,12,11,suporte descritivo
+2508802,CONVENIO,T9 — Indeterminado,4,3,2,amostra pequena
+2508901,CONTRATO DE REPASSE,T9 — Indeterminado,19,19,19,suporte descritivo
+2508901,CONVENIO,T9 — Indeterminado,7,5,4,amostra pequena
+2508901,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2509008,CONTRATO DE REPASSE,T9 — Indeterminado,18,17,15,suporte descritivo
+2509008,CONVENIO,T9 — Indeterminado,10,5,4,amostra pequena
+2509057,CONTRATO DE REPASSE,T9 — Indeterminado,8,6,5,suporte descritivo
+2509057,CONVENIO,T9 — Indeterminado,4,4,4,amostra pequena
+2509107,CONTRATO DE REPASSE,T9 — Indeterminado,19,19,19,suporte descritivo
+2509107,CONVENIO,T9 — Indeterminado,6,2,2,amostra pequena
+2509107,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2509156,CONTRATO DE REPASSE,T9 — Indeterminado,14,14,14,suporte descritivo
+2509156,CONVENIO,T9 — Indeterminado,6,5,5,suporte descritivo
+2509156,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2509206,CONTRATO DE REPASSE,T9 — Indeterminado,12,9,7,suporte descritivo
+2509206,CONVENIO,T9 — Indeterminado,1,1,0,amostra pequena
+2509305,CONTRATO DE REPASSE,T9 — Indeterminado,7,7,5,suporte descritivo
+2509305,CONVENIO,T9 — Indeterminado,6,4,4,amostra pequena
+2509339,CONTRATO DE REPASSE,T9 — Indeterminado,11,9,9,suporte descritivo
+2509339,CONVENIO,T9 — Indeterminado,8,3,3,amostra pequena
+2509370,CONTRATO DE REPASSE,T9 — Indeterminado,12,10,10,suporte descritivo
+2509370,CONVENIO,T9 — Indeterminado,7,3,2,amostra pequena
+2509396,CONTRATO DE REPASSE,T9 — Indeterminado,19,17,15,suporte descritivo
+2509396,CONVENIO,T9 — Indeterminado,5,2,2,amostra pequena
+2509404,CONTRATO DE REPASSE,T9 — Indeterminado,22,20,20,suporte descritivo
+2509404,CONVENIO,T9 — Indeterminado,19,15,12,suporte descritivo
+2509404,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2509503,CONTRATO DE REPASSE,T9 — Indeterminado,10,10,8,suporte descritivo
+2509503,CONVENIO,T9 — Indeterminado,4,2,2,amostra pequena
+2509602,CONTRATO DE REPASSE,T9 — Indeterminado,17,15,15,suporte descritivo
+2509602,CONVENIO,T9 — Indeterminado,8,5,4,amostra pequena
+2509602,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2509701,CONTRATO DE REPASSE,T9 — Indeterminado,38,36,34,suporte descritivo
+2509701,CONVENIO,T9 — Indeterminado,20,15,13,suporte descritivo
+2509701,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2509800,CONTRATO DE REPASSE,T9 — Indeterminado,12,10,10,suporte descritivo
+2509800,CONVENIO,T9 — Indeterminado,9,5,5,suporte descritivo
+2509909,CONTRATO DE REPASSE,T9 — Indeterminado,20,20,17,suporte descritivo
+2509909,CONVENIO,T9 — Indeterminado,7,4,4,amostra pequena
+2509909,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2510006,CONTRATO DE REPASSE,T9 — Indeterminado,7,6,5,suporte descritivo
+2510006,CONVENIO,T9 — Indeterminado,9,6,5,suporte descritivo
+2510105,CONTRATO DE REPASSE,T9 — Indeterminado,12,10,9,suporte descritivo
+2510105,CONVENIO,T9 — Indeterminado,5,4,4,amostra pequena
+2510204,CONTRATO DE REPASSE,T9 — Indeterminado,16,15,15,suporte descritivo
+2510204,CONVENIO,T9 — Indeterminado,6,5,3,amostra pequena
+2510303,CONTRATO DE REPASSE,T9 — Indeterminado,7,7,7,suporte descritivo
+2510303,CONVENIO,T9 — Indeterminado,6,3,2,amostra pequena
+2510402,CONTRATO DE REPASSE,T9 — Indeterminado,9,8,8,suporte descritivo
+2510402,CONVENIO,T9 — Indeterminado,11,8,5,suporte descritivo
+2510501,CONTRATO DE REPASSE,T9 — Indeterminado,9,8,8,suporte descritivo
+2510501,CONVENIO,T9 — Indeterminado,4,4,3,amostra pequena
+2510600,CONTRATO DE REPASSE,T9 — Indeterminado,15,14,14,suporte descritivo
+2510600,CONVENIO,T9 — Indeterminado,7,7,7,suporte descritivo
+2510659,CONTRATO DE REPASSE,T9 — Indeterminado,20,18,18,suporte descritivo
+2510659,CONVENIO,T9 — Indeterminado,9,7,7,suporte descritivo
+2510709,CONTRATO DE REPASSE,T9 — Indeterminado,7,5,4,amostra pequena
+2510709,CONVENIO,T9 — Indeterminado,4,1,1,amostra pequena
+2510808,CONTRATO DE REPASSE,T9 — Indeterminado,59,57,52,suporte descritivo
+2510808,CONVENIO,T9 — Indeterminado,23,18,17,suporte descritivo
+2510808,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2510907,CONTRATO DE REPASSE,T9 — Indeterminado,24,20,18,suporte descritivo
+2510907,CONVENIO,T9 — Indeterminado,13,7,6,suporte descritivo
+2511004,CONTRATO DE REPASSE,T9 — Indeterminado,25,19,19,suporte descritivo
+2511004,CONVENIO,T9 — Indeterminado,11,10,9,suporte descritivo
+2511103,CONTRATO DE REPASSE,T9 — Indeterminado,12,12,8,suporte descritivo
+2511103,CONVENIO,T9 — Indeterminado,10,6,6,suporte descritivo
+2511103,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2511202,CONTRATO DE REPASSE,T9 — Indeterminado,23,21,20,suporte descritivo
+2511202,CONVENIO,T9 — Indeterminado,8,5,5,suporte descritivo
+2511301,CONTRATO DE REPASSE,T9 — Indeterminado,33,31,27,suporte descritivo
+2511301,CONVENIO,T9 — Indeterminado,8,5,5,suporte descritivo
+2511301,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2511400,CONTRATO DE REPASSE,T9 — Indeterminado,13,11,11,suporte descritivo
+2511400,CONVENIO,T9 — Indeterminado,9,7,6,suporte descritivo
+2511509,CONTRATO DE REPASSE,T9 — Indeterminado,23,21,21,suporte descritivo
+2511509,CONVENIO,T9 — Indeterminado,3,2,2,amostra pequena
+2511509,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2511608,CONTRATO DE REPASSE,T9 — Indeterminado,14,9,9,suporte descritivo
+2511608,CONVENIO,T9 — Indeterminado,6,1,1,amostra pequena
+2511707,CONTRATO DE REPASSE,T9 — Indeterminado,9,7,5,suporte descritivo
+2511707,CONVENIO,T9 — Indeterminado,3,3,3,amostra pequena
+2511806,CONTRATO DE REPASSE,T9 — Indeterminado,12,12,11,suporte descritivo
+2511806,CONVENIO,T9 — Indeterminado,6,6,5,suporte descritivo
+2511905,CONTRATO DE REPASSE,T9 — Indeterminado,9,7,7,suporte descritivo
+2511905,CONVENIO,T9 — Indeterminado,1,1,1,amostra pequena
+2512002,CONTRATO DE REPASSE,T9 — Indeterminado,24,21,19,suporte descritivo
+2512002,CONVENIO,T9 — Indeterminado,9,6,5,suporte descritivo
+2512002,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2512036,CONTRATO DE REPASSE,T9 — Indeterminado,23,21,19,suporte descritivo
+2512036,CONVENIO,T9 — Indeterminado,15,9,9,suporte descritivo
+2512077,CONTRATO DE REPASSE,T9 — Indeterminado,10,9,9,suporte descritivo
+2512077,CONVENIO,T9 — Indeterminado,6,4,2,amostra pequena
+2512077,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2512101,CONTRATO DE REPASSE,T9 — Indeterminado,37,36,33,suporte descritivo
+2512101,CONVENIO,T9 — Indeterminado,11,7,7,suporte descritivo
+2512101,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2512200,CONTRATO DE REPASSE,T9 — Indeterminado,14,14,14,suporte descritivo
+2512200,CONVENIO,T9 — Indeterminado,16,12,10,suporte descritivo
+2512309,CONTRATO DE REPASSE,T9 — Indeterminado,11,11,11,suporte descritivo
+2512309,CONVENIO,T9 — Indeterminado,6,5,3,amostra pequena
+2512408,CONTRATO DE REPASSE,T9 — Indeterminado,13,12,10,suporte descritivo
+2512408,CONVENIO,T9 — Indeterminado,1,0,0,amostra pequena
+2512507,CONTRATO DE REPASSE,T9 — Indeterminado,20,17,15,suporte descritivo
+2512507,CONVENIO,T9 — Indeterminado,7,4,3,amostra pequena
+2512507,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2512606,CONTRATO DE REPASSE,T9 — Indeterminado,11,11,9,suporte descritivo
+2512606,CONVENIO,T9 — Indeterminado,6,2,2,amostra pequena
+2512705,CONTRATO DE REPASSE,T9 — Indeterminado,14,14,13,suporte descritivo
+2512705,CONVENIO,T9 — Indeterminado,3,3,3,amostra pequena
+2512721,CONTRATO DE REPASSE,T9 — Indeterminado,10,9,9,suporte descritivo
+2512721,CONVENIO,T9 — Indeterminado,8,5,5,suporte descritivo
+2512747,CONTRATO DE REPASSE,T9 — Indeterminado,15,15,14,suporte descritivo
+2512747,CONVENIO,T9 — Indeterminado,5,3,3,amostra pequena
+2512754,CONTRATO DE REPASSE,T9 — Indeterminado,13,13,10,suporte descritivo
+2512754,CONVENIO,T9 — Indeterminado,7,6,6,suporte descritivo
+2512762,CONTRATO DE REPASSE,T9 — Indeterminado,9,7,7,suporte descritivo
+2512762,CONVENIO,T9 — Indeterminado,3,2,2,amostra pequena
+2512788,CONTRATO DE REPASSE,T9 — Indeterminado,7,7,7,suporte descritivo
+2512788,CONVENIO,T9 — Indeterminado,11,8,8,suporte descritivo
+2512804,CONTRATO DE REPASSE,T9 — Indeterminado,30,27,24,suporte descritivo
+2512804,CONVENIO,T9 — Indeterminado,6,4,4,amostra pequena
+2512804,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2512903,CONTRATO DE REPASSE,T9 — Indeterminado,28,23,23,suporte descritivo
+2512903,CONVENIO,T9 — Indeterminado,5,4,4,amostra pequena
+2513000,CONTRATO DE REPASSE,T9 — Indeterminado,22,19,19,suporte descritivo
+2513000,CONVENIO,T9 — Indeterminado,7,6,6,suporte descritivo
+2513109,CONTRATO DE REPASSE,T9 — Indeterminado,23,21,20,suporte descritivo
+2513109,CONVENIO,T9 — Indeterminado,7,3,1,amostra pequena
+2513109,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2513158,CONTRATO DE REPASSE,T9 — Indeterminado,9,9,9,suporte descritivo
+2513158,CONVENIO,T9 — Indeterminado,6,4,3,amostra pequena
+2513208,CONTRATO DE REPASSE,T9 — Indeterminado,15,15,14,suporte descritivo
+2513208,CONVENIO,T9 — Indeterminado,9,6,5,suporte descritivo
+2513307,CONTRATO DE REPASSE,T9 — Indeterminado,12,11,10,suporte descritivo
+2513307,CONVENIO,T9 — Indeterminado,3,1,0,amostra pequena
+2513356,CONTRATO DE REPASSE,T9 — Indeterminado,7,6,6,suporte descritivo
+2513356,CONVENIO,T9 — Indeterminado,4,3,2,amostra pequena
+2513406,CONTRATO DE REPASSE,T9 — Indeterminado,22,21,20,suporte descritivo
+2513406,CONVENIO,T9 — Indeterminado,20,13,13,suporte descritivo
+2513406,TERMO DE COMPROMISSO,T9 — Indeterminado,1,0,0,amostra pequena
+2513505,CONTRATO DE REPASSE,T9 — Indeterminado,4,4,4,amostra pequena
+2513505,CONVENIO,T9 — Indeterminado,4,2,2,amostra pequena
+2513604,CONTRATO DE REPASSE,T9 — Indeterminado,13,13,12,suporte descritivo
+2513604,CONVENIO,T9 — Indeterminado,6,4,4,amostra pequena
+2513653,CONTRATO DE REPASSE,T9 — Indeterminado,23,23,23,suporte descritivo
+2513653,CONVENIO,T9 — Indeterminado,18,13,10,suporte descritivo
+2513653,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2513703,CONTRATO DE REPASSE,T9 — Indeterminado,10,10,10,suporte descritivo
+2513703,CONVENIO,T9 — Indeterminado,4,1,1,amostra pequena
+2513703,TERMO DE COMPROMISSO,T9 — Indeterminado,3,3,0,amostra pequena
+2513802,CONTRATO DE REPASSE,T9 — Indeterminado,14,14,13,suporte descritivo
+2513802,CONVENIO,T9 — Indeterminado,11,6,6,suporte descritivo
+2513851,CONTRATO DE REPASSE,T9 — Indeterminado,10,8,7,suporte descritivo
+2513851,CONVENIO,T9 — Indeterminado,3,3,2,amostra pequena
+2513901,CONTRATO DE REPASSE,T9 — Indeterminado,40,39,38,suporte descritivo
+2513901,CONVENIO,T9 — Indeterminado,21,17,15,suporte descritivo
+2513901,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2513927,CONTRATO DE REPASSE,T9 — Indeterminado,10,9,7,suporte descritivo
+2513927,CONVENIO,T9 — Indeterminado,2,2,1,amostra pequena
+2513943,CONTRATO DE REPASSE,T9 — Indeterminado,14,12,11,suporte descritivo
+2513943,CONVENIO,T9 — Indeterminado,2,2,2,amostra pequena
+2513968,CONTRATO DE REPASSE,T9 — Indeterminado,15,15,15,suporte descritivo
+2513968,CONVENIO,T9 — Indeterminado,4,3,3,amostra pequena
+2513968,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2513984,CONTRATO DE REPASSE,T9 — Indeterminado,11,11,10,suporte descritivo
+2513984,CONVENIO,T9 — Indeterminado,8,7,7,suporte descritivo
+2514008,CONTRATO DE REPASSE,T9 — Indeterminado,9,8,8,suporte descritivo
+2514008,CONVENIO,T9 — Indeterminado,6,3,3,amostra pequena
+2514107,CONTRATO DE REPASSE,T9 — Indeterminado,22,21,21,suporte descritivo
+2514107,CONVENIO,T9 — Indeterminado,9,4,4,amostra pequena
+2514206,CONTRATO DE REPASSE,T9 — Indeterminado,22,22,22,suporte descritivo
+2514206,CONVENIO,T9 — Indeterminado,13,8,5,suporte descritivo
+2514305,CONTRATO DE REPASSE,T9 — Indeterminado,16,12,10,suporte descritivo
+2514305,CONVENIO,T9 — Indeterminado,14,10,10,suporte descritivo
+2514404,CONTRATO DE REPASSE,T9 — Indeterminado,18,16,15,suporte descritivo
+2514404,CONVENIO,T9 — Indeterminado,6,5,3,amostra pequena
+2514453,CONTRATO DE REPASSE,T9 — Indeterminado,13,11,9,suporte descritivo
+2514453,CONVENIO,T9 — Indeterminado,4,1,0,amostra pequena
+2514503,CONTRATO DE REPASSE,T9 — Indeterminado,8,7,6,suporte descritivo
+2514503,CONVENIO,T9 — Indeterminado,5,4,4,amostra pequena
+2514503,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2514552,CONTRATO DE REPASSE,T9 — Indeterminado,11,11,11,suporte descritivo
+2514552,CONVENIO,T9 — Indeterminado,11,5,3,amostra pequena
+2514552,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2514602,CONTRATO DE REPASSE,T9 — Indeterminado,7,6,6,suporte descritivo
+2514602,CONVENIO,T9 — Indeterminado,5,2,2,amostra pequena
+2514651,CONTRATO DE REPASSE,T9 — Indeterminado,15,14,14,suporte descritivo
+2514651,CONVENIO,T9 — Indeterminado,6,4,4,amostra pequena
+2514701,CONTRATO DE REPASSE,T9 — Indeterminado,10,9,8,suporte descritivo
+2514701,CONVENIO,T9 — Indeterminado,12,8,7,suporte descritivo
+2514800,CONTRATO DE REPASSE,T9 — Indeterminado,31,26,23,suporte descritivo
+2514800,CONVENIO,T9 — Indeterminado,7,3,3,amostra pequena
+2514909,CONTRATO DE REPASSE,T9 — Indeterminado,13,12,12,suporte descritivo
+2514909,CONVENIO,T9 — Indeterminado,16,11,10,suporte descritivo
+2515005,CONTRATO DE REPASSE,T9 — Indeterminado,15,11,11,suporte descritivo
+2515005,CONVENIO,T9 — Indeterminado,5,3,3,amostra pequena
+2515104,CONTRATO DE REPASSE,T9 — Indeterminado,24,19,19,suporte descritivo
+2515104,CONVENIO,T9 — Indeterminado,5,3,2,amostra pequena
+2515203,CONTRATO DE REPASSE,T9 — Indeterminado,10,9,9,suporte descritivo
+2515203,CONVENIO,T9 — Indeterminado,9,6,6,suporte descritivo
+2515302,CONTRATO DE REPASSE,T9 — Indeterminado,15,14,12,suporte descritivo
+2515302,CONVENIO,T9 — Indeterminado,7,2,2,amostra pequena
+2515401,CONTRATO DE REPASSE,T9 — Indeterminado,12,12,12,suporte descritivo
+2515401,CONVENIO,T9 — Indeterminado,10,7,6,suporte descritivo
+2515500,CONTRATO DE REPASSE,T9 — Indeterminado,8,8,8,suporte descritivo
+2515500,CONVENIO,T9 — Indeterminado,3,3,3,amostra pequena
+2515500,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2515609,CONTRATO DE REPASSE,T9 — Indeterminado,19,16,15,suporte descritivo
+2515609,CONVENIO,T9 — Indeterminado,6,4,3,amostra pequena
+2515708,CONTRATO DE REPASSE,T9 — Indeterminado,16,15,14,suporte descritivo
+2515708,CONVENIO,T9 — Indeterminado,10,5,4,amostra pequena
+2515807,CONTRATO DE REPASSE,T9 — Indeterminado,17,16,14,suporte descritivo
+2515807,CONVENIO,T9 — Indeterminado,8,7,6,suporte descritivo
+2515906,CONTRATO DE REPASSE,T9 — Indeterminado,11,7,7,suporte descritivo
+2515906,CONVENIO,T9 — Indeterminado,4,1,1,amostra pequena
+2515930,CONTRATO DE REPASSE,T9 — Indeterminado,8,7,6,suporte descritivo
+2515930,CONVENIO,T9 — Indeterminado,5,1,1,amostra pequena
+2515971,CONTRATO DE REPASSE,T9 — Indeterminado,13,12,10,suporte descritivo
+2515971,CONVENIO,T9 — Indeterminado,6,3,3,amostra pequena
+2516003,CONTRATO DE REPASSE,T9 — Indeterminado,22,20,18,suporte descritivo
+2516003,CONVENIO,T9 — Indeterminado,9,6,6,suporte descritivo
+2516102,CONTRATO DE REPASSE,T9 — Indeterminado,27,22,19,suporte descritivo
+2516102,CONVENIO,T9 — Indeterminado,6,3,2,amostra pequena
+2516151,CONTRATO DE REPASSE,T9 — Indeterminado,15,14,13,suporte descritivo
+2516151,CONVENIO,T9 — Indeterminado,8,6,4,amostra pequena
+2516201,CONTRATO DE REPASSE,T9 — Indeterminado,27,26,26,suporte descritivo
+2516201,CONVENIO,T9 — Indeterminado,5,4,4,amostra pequena
+2516201,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2516300,CONTRATO DE REPASSE,T9 — Indeterminado,32,28,26,suporte descritivo
+2516300,CONVENIO,T9 — Indeterminado,22,17,16,suporte descritivo
+2516300,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2516409,CONTRATO DE REPASSE,T9 — Indeterminado,17,17,17,suporte descritivo
+2516409,CONVENIO,T9 — Indeterminado,6,6,5,suporte descritivo
+2516508,CONTRATO DE REPASSE,T9 — Indeterminado,20,17,15,suporte descritivo
+2516508,CONVENIO,T9 — Indeterminado,7,5,5,suporte descritivo
+2516508,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2516607,CONTRATO DE REPASSE,T9 — Indeterminado,23,23,23,suporte descritivo
+2516607,CONVENIO,T9 — Indeterminado,8,6,5,suporte descritivo
+2516706,CONTRATO DE REPASSE,T9 — Indeterminado,29,27,25,suporte descritivo
+2516706,CONVENIO,T9 — Indeterminado,11,8,7,suporte descritivo
+2516706,TERMO DE COMPROMISSO,T9 — Indeterminado,2,2,0,amostra pequena
+2516755,CONTRATO DE REPASSE,T9 — Indeterminado,10,10,10,suporte descritivo
+2516755,CONVENIO,T9 — Indeterminado,7,4,3,amostra pequena
+2516805,CONTRATO DE REPASSE,T9 — Indeterminado,16,16,14,suporte descritivo
+2516805,CONVENIO,T9 — Indeterminado,5,4,4,amostra pequena
+2516904,CONTRATO DE REPASSE,T9 — Indeterminado,19,18,17,suporte descritivo
+2516904,CONVENIO,T9 — Indeterminado,14,10,8,suporte descritivo
+2516904,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2517001,CONTRATO DE REPASSE,T9 — Indeterminado,19,18,18,suporte descritivo
+2517001,CONVENIO,T9 — Indeterminado,6,3,3,amostra pequena
+2517001,TERMO DE COMPROMISSO,T9 — Indeterminado,1,1,0,amostra pequena
+2517100,CONTRATO DE REPASSE,T9 — Indeterminado,10,10,10,suporte descritivo
+2517100,CONVENIO,T9 — Indeterminado,9,5,5,suporte descritivo
+2517209,CONTRATO DE REPASSE,T9 — Indeterminado,11,11,11,suporte descritivo
+2517209,CONVENIO,T9 — Indeterminado,1,1,1,amostra pequena
+2517407,CONTRATO DE REPASSE,T9 — Indeterminado,15,14,13,suporte descritivo
+2517407,CONVENIO,T9 — Indeterminado,2,1,1,amostra pequena

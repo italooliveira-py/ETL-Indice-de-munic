@@ -1,0 +1,39 @@
+{
+  "etapa": "5E.1",
+  "version": "5e1a9e3b7d5f0c2e6a8b",
+  "source_package": "experimentos_multibase_5e/versoes/5e1b9e3b7d5f0c2e6a8b",
+  "source_protocol_sha256": "edd261dc33b4044a70db15b712f0356353e3b875a47a7bf5caebe3012fa518c7",
+  "read_only": true,
+  "training_executed": false,
+  "dependencies_installed": false,
+  "git_operations": false,
+  "source_predictions_modified": false,
+  "main_experiments": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5_C5a",
+    "E6_C5b"
+  ],
+  "siconfi_scenarios": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "main_rows": 48,
+  "sensitivity_rows": 96,
+  "modality_rows": 96,
+  "source_test_reused": true,
+  "production_model": null,
+  "generated_at_utc": "2026-11-27T12:28:34.081526+00:00",
+  "artifacts": [
+    "RELATORIO_ETAPA5E1_SINTESE_RESULTADOS.md",
+    "TABELA_COMPARATIVA_E1_E6.csv",
+    "SENSIBILIDADE_SICONFI.csv",
+    "AUDITORIA_COMPARABILIDADE.csv",
+    "CHECKPOINT_CONTINUIDADE_5E1.md",
+    "manifesto.json",
+    "checksums.sha256"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "aptidao": "descritiva; não preditiva",
+  "aptidao_descritiva": true,
+  "aptidao_preditiva": false,
+  "caminhos_absolutos": false,
+  "config_sha256": "54c91e678ffde5a5158eea49f801eb05421ff58d1f98980d8681790d8ed9a92d",
+  "cortes": "31/12 de cada ano",
+  "formulas": {
+    "beta_binomial": "(atrasados + 1) / (maduros + 2)",
+    "shrinkage": "n/(n+5)*taxa + 5/(n+5)*media_estadual",
+    "taxa_atraso_365": "atrasados_365 / denominador_maduro"
+  },
+  "gold_manifest_sha": "28E24585431DC29B0DA53B10FD0811B91A02BA79BD00484EA6297D9ABB84F5B5",
+  "gold_version": "65260a170ee18cd79501",
+  "hashes_saidas": {
+    "censura_municipio_ano": "828f588a048b4efb05229baa14c0ddc6406d486d2033b7114c1b3423c640980d",
+    "elegibilidade_variaveis": "6f6d041868cbd85dea964a81b17fe62608c733dd3ebe1268539c902f7be9eb1f",
+    "especiais": "e99019ea41b0726cc8e9fe44c1f3e869fd1baccc016c78d1e76e5e815c09313a",
+    "eventos_financeiros": "634c7933cc230f04380b614128719ee469c8dee89fb22c3bad42028d159115df",
+    "instrumentos": "46bde6312e958655e089665d5293d8c2ba8cffe3d795ee3d1d4fa285ac169fcc",
+    "municipio_ano_historico": "45368bd94b8aa6a7e8b32bef23c5a86ff5c7b9f82bf532217769ff8365fc3321",
+    "sensibilidade_maturidade": "041d93890e8365303da3b4b628e8dd86dac9aaa357f7897f518f1f0e9842980d"
+  },
+  "linhas": {
+    "censura_municipio_ano": 1115,
+    "elegibilidade_variaveis": 2,
+    "especiais": 5596,
+    "eventos_financeiros": 9411,
+    "instrumentos": 24662,
+    "municipio_ano_historico": 1115,
+    "sensibilidade_maturidade": 1115
+  },
+  "modalidades": [
+    "discricionaria",
+    "legal",
+    "especial"
+  ],
+  "parametros_sensibilidade": {
+    "beta_alpha": 1,
+    "beta_beta": 1,
+    "minimo_denominador": 5,
+    "shrinkage_k": 5
+  },
+  "periodo": [
+    2020,
+    2024
+  ],
+  "regras_maturidade": {
+    "dia_365": "no_prazo_365",
+    "dia_366": "atrasado_apos_365",
+    "dias": 365,
+    "valor": "> 0"
+  },
+  "versao_analitica": "8f17775e6ae83dd503f3",
+  "versao_contrato": "transferegov-historico-temporal-v0"
+}

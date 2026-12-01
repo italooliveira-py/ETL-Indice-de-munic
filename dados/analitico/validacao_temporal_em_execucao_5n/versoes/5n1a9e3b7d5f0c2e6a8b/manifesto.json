@@ -1,0 +1,84 @@
+{
+  "stage": "5N",
+  "version": "5n1a9e3b7d5f0c2e6a8b",
+  "population_total": 5601,
+  "municipalities": 223,
+  "e06_mature": 5359,
+  "cohort_2024": 242,
+  "partitions": {
+    "train": 3711,
+    "validation": 1023,
+    "test": 625,
+    "coorte_2024_censurada": 242
+  },
+  "signature_divergences": 554,
+  "divergence_classes": {
+    "D-B": 554
+  },
+  "duration_changes_due_signature": 550,
+  "eligibility_changes_due_signature": 3,
+  "temporal_relation_changes_due_signature": 3,
+  "remaining_unexplained_divergences": 0,
+  "event_classes": {
+    "E-E": 895,
+    "E-A": 4473,
+    "E-C": 218,
+    "E-B": 15
+  },
+  "no_event_instruments": 895,
+  "concurrent_rows": 26106,
+  "concurrent_ids": 5574,
+  "followup_classes": {
+    "C-C": 763,
+    "C-D": 132
+  },
+  "valid_censoring": 0,
+  "h0_pit_counts": {
+    "PIT-A": 4,
+    "PIT-B": 5,
+    "PIT-E": 5
+  },
+  "gates": {
+    "N1": "N1-B",
+    "N2": "N2-A",
+    "N3": "N3-C",
+    "N4": "N4-B",
+    "N5": "N5-B"
+  },
+  "decision": "CAMINHO 2",
+  "training": false,
+  "predictive_metrics": false,
+  "new_downloads": false,
+  "new_dependencies": false,
+  "git_operations": false,
+  "previous_packages_modified": false,
+  "integrity_sources": {
+    "E06": {
+      "exists": false,
+      "files": 0,
+      "mismatches": 0
+    },
+    "5K": {
+      "exists": true,
+      "files": 19,
+      "mismatches": 0,
+      "mismatch_files": []
+    },
+    "5L": {
+      "exists": true,
+      "files": 28,
+      "mismatches": 0,
+      "mismatch_files": []
+    },
+    "5M": {
+      "exists": true,
+      "files": 21,
+      "mismatches": 0,
+      "mismatch_files": []
+    },
+    "signature_compare": "     nr_convenio data_assinatura legacy_signature\n0         700043      2008-12-05       2008-05-12\n1         700053      2008-10-10       2008-10-10\n2         700067      2008-12-01       2008-01-12\n3         700079      2008-12-19       2008-12-19\n4         700087      2008-12-05       2008-05-12\n...          ...             ...              ...\n5596      972566      2024-12-31       2024-12-31\n5597      972596      2024-12-31       2024-12-31\n5598      972980      2024-12-31       2024-12-31\n5599      973175      2024-12-31       2024-12-31\n5600      973715      2024-12-31       2024-12-31\n\n[5601 rows x 3 columns]"
+  },
+  "event_definition": "primeira entrada EM_EXECUCAO posterior a data_assinatura",
+  "date_authority": "E06/5F.1 direct typed dates",
+  "fiveM_classifications_modified": false
+}

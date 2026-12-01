@@ -1,0 +1,5 @@
+﻿particao,instrumentos_evento_observado,ano_assinatura_min,ano_assinatura_max,duracao_mediana_dias,duracao_min_dias,duracao_max_dias,eventos_ate_365,eventos_apos_365,corte_documental,avaliacao_operacional_PIT,risco_truncamento_coortes_recentes
+coorte_2024_censurada,231,2024,2024,396.0,8,767,80,151,2026-11-19; extração retrospectiva,não comprovada,alto na coorte 2024; separada
+test,595,2022,2023,385.0,1,1413,286,309,2026-11-19; extração retrospectiva,não comprovada,alto na coorte 2024; separada
+train,2700,2008,2019,585.5,1,3813,780,1920,2026-11-19; extração retrospectiva,não comprovada,alto na coorte 2024; separada
+validation,947,2020,2021,485.0,5,1817,299,648,2026-11-19; extração retrospectiva,não comprovada,alto na coorte 2024; separada

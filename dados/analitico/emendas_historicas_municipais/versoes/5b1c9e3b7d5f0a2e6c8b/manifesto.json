@@ -1,0 +1,36 @@
+{
+  "etapa": "5B",
+  "version": "5b1c9e3b7d5f0a2e6c8b",
+  "training_executed": false,
+  "territorial_scope": "Paraíba",
+  "source_version": "d545c0e8c00c957e2763",
+  "population_rows": 5359,
+  "municipios": 223,
+  "relations_previous": 1684,
+  "documents_financial_rows": 24662,
+  "censored_preserved_separately": 242,
+  "e0_status": "bloqueado_sem_datas",
+  "e1_status": "nao_criado",
+  "e2_status": "nao_criado",
+  "e3_status": "segregado_nao_pit",
+  "territorial_counts": {
+    "R1": 1684,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0
+  },
+  "e06_modified": false,
+  "fiscal_4v_modified": false,
+  "new_collection": false,
+  "git_operations": false,
+  "source_years_observed": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "financial_events_after_signature_excluded": 15833
+}

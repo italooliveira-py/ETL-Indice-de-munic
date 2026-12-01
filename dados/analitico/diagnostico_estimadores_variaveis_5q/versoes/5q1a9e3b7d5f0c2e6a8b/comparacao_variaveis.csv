@@ -1,0 +1,2 @@
+﻿comparacao,modelo,mae_s0,mae_s2,delta_mae,interpretacao
+S2_vs_S0,RandomForest,185.21366897320104,181.5022632583697,-3.7114057148313293,ganho

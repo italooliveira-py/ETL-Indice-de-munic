@@ -1,0 +1,5 @@
+variavel,definicao,unidade,evidencia_temporal,status
+quantidade_emendas_janela_t_3,"relações de emenda identificadas na janela [t-3,t] do artefato anterior",contagem de relações,D,retrospectiva não-PIT
+quantidade_emendas_janela_anterior,"relações de emenda identificadas na janela [t-4,t-1] do artefato anterior",contagem de relações,D,retrospectiva não-PIT
+valor_emendas_janela_t_3,"valor agregado preservado do artefato anterior, sem imputação",não qualificada,D,sem valores observados
+valor_emendas_janela_anterior,"valor agregado preservado do artefato anterior, sem imputação",não qualificada,D,sem valores observados

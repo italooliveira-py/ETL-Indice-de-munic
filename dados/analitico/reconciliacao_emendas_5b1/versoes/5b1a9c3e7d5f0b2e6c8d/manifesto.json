@@ -1,0 +1,54 @@
+{
+  "etapa": "5B.1",
+  "version": "5b1a9c3e7d5f0b2e6c8d",
+  "training_executed": false,
+  "new_collection": false,
+  "territorial_scope": "Paraiba",
+  "previous_5b_preserved": true,
+  "e06_preserved": true,
+  "fiscal_4v_preserved": true,
+  "tse_5a_preserved": true,
+  "period_declared": "2020-2024",
+  "period_observed_relations": "2020-2026",
+  "territorial_counts_revised": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 1684
+  },
+  "financial_counts": {
+    "linhas_relacao_evento_instrumento": 24662,
+    "eventos_fingerprint_unicos": 7695,
+    "instrumentos_unicos": 5601,
+    "eventos_posteriores_linhas": 15833,
+    "eventos_posteriores_fingerprints": 4663,
+    "eventos_mesmo_dia": 0,
+    "eventos_anteriores": 0,
+    "linhas_sem_data_evento": 8829,
+    "anulados": 3920,
+    "contas_rejeitadas": 332,
+    "prorrogados": 17757
+  },
+  "training_support": {
+    "treino_total": 3711,
+    "treino_suporte_financeiro_municipal_parcial": 1576,
+    "percentual_suporte_parcial": 42.468337,
+    "y1_suporte_parcial": 1310,
+    "y0_suporte_parcial": 266,
+    "treino_emendas_pit_elegiveis": 0
+  },
+  "source_hashes": {
+    "5b_emendas": "04e892bdb11dcc1d6bdb7d1873454bc98b6e05aff4c0769aad6948742070098d",
+    "5b_pagamentos": "3e0757d58037bef9bc6eb5a81c69c44207639efa1816afdbb06731a4cffb698a",
+    "tesouro_raw": "84c20f0de6e51e8b41168d7b47666d0d31a58c8558c92b9a7efdae6650efaae7"
+  },
+  "reference_hashes": {
+    "e06_train": "2db3a39490c969be59fb567899076a744d5df7dbb85f907efdcc6e0ce9ffe2a4",
+    "e06_validation": "7daa8bee194fb94af9d558223be096d9eca864f991e462ee0070c53db040fd80",
+    "e06_test": "a04bb175471352becc7b107a90a46fe740942ba8a91de951621547470c05f3b5",
+    "fiscal_s1": "342526e3d3ebe1f109e26e9677dafd0d0a887fcabcf636d9098790dd5441d09f",
+    "fiscal_s2": "8dedb995485dbff3e1c457dde9743feb2db9242765656db46acb153c5f4fe19c",
+    "fiscal_s3": "259a100d901b677267879ab515508345fee7376de49de8025b14facd09a3fcfa",
+    "tse_matrix": "052f22ae9575388c6a11c5b6f78315ad7c3c669b9849a21929ea346ab1389e70"
+  }
+}

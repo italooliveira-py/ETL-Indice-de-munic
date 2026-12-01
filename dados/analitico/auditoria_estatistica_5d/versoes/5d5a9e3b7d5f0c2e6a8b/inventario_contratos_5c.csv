@@ -1,0 +1,17 @@
+contrato,cenario,matriz,populacao,preditores,evidencia_temporal,status_integracao,decisao_previa,cobertura_estrutural
+M0,NA,matrizes/M0.parquet,5359,7,A,referencia,APTO_PARA_PROTOCOLO_FUTURO,sim
+M1,NA,matrizes/M1.parquet,5359,14,B/C,experimental,APTO_CONDICIONADO,nao
+M2,NA,matrizes/M2.parquet,5359,4,B,experimental,APTO_CONDICIONADO,nao
+M5,NA,matrizes/M5.parquet,5359,18,B/C,experimental,APTO_CONDICIONADO,nao
+M3,S1,matrizes/M3_S1.parquet,5359,5,B/D,experimental,EXPLORATORIO,nao
+M3,S2,matrizes/M3_S2.parquet,5359,5,B/D,experimental,EXPLORATORIO,nao
+M3,S3,matrizes/M3_S3.parquet,5359,5,B/D,experimental,EXPLORATORIO,nao
+M4,S1,matrizes/M4_S1.parquet,5359,9,B/D,experimental,EXPLORATORIO,nao
+M4,S2,matrizes/M4_S2.parquet,5359,9,B/D,experimental,EXPLORATORIO,nao
+M4,S3,matrizes/M4_S3.parquet,5359,9,B/D,experimental,EXPLORATORIO,nao
+M6,S1,matrizes/M6_S1.parquet,5359,19,B/C/D,experimental,EXPLORATORIO,nao
+M6,S2,matrizes/M6_S2.parquet,5359,19,B/C/D,experimental,EXPLORATORIO,nao
+M6,S3,matrizes/M6_S3.parquet,5359,19,B/C/D,experimental,EXPLORATORIO,nao
+M7,S1,matrizes/M7_S1.parquet,5359,23,B/C/D,experimental,EXPLORATORIO,nao
+M7,S2,matrizes/M7_S2.parquet,5359,23,B/C/D,experimental,EXPLORATORIO,nao
+M7,S3,matrizes/M7_S3.parquet,5359,23,B/C/D,experimental,EXPLORATORIO,nao

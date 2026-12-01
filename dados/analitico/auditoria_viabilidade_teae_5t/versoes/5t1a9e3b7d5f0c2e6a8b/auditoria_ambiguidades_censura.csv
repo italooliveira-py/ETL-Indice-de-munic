@@ -1,0 +1,7 @@
+definition,phase,n_completos_validos,n_ambiguidade_intradiaria,n_interrompidos_ambiguidade,n_sem_saida_observada,n_datas_inconsistentes,n_termino_administrativo_documentado,n_censura_potencial,n_censura_defensavel,censura_potencial_avaliada,classificacao_censura
+D1,TEAE-P,4016,20545,5448,49,0,56,,0,False,não avaliada; ausência de saída não é censura válida por si só
+D1,TEAE-PC,4013,6387,2836,339,0,16,,0,False,não avaliada; ausência de saída não é censura válida por si só
+D1,TEAE-PT,3029,7327,1267,4,0,3,,0,False,não avaliada; ausência de saída não é censura válida por si só
+D2,TEAE-P,2897,20545,5448,49,0,56,,0,False,não avaliada; ausência de saída não é censura válida por si só
+D2,TEAE-PC,1609,6387,2836,339,0,16,,0,False,não avaliada; ausência de saída não é censura válida por si só
+D2,TEAE-PT,2836,7327,1267,4,0,3,,0,False,não avaliada; ausência de saída não é censura válida por si só

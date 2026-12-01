@@ -1,0 +1,5 @@
+contrato,descricao,integridade_tecnica,validade_temporal_historica,decisao,treinamento_autorizado,condicao
+F0,Transferegov,aprovada,parcial,homologado_condicionalmente,False,usar somente como experimento retrospectivo condicionado; não declarar PIT comprovado
+F1,Transferegov + CAPAG,aprovada,parcial,homologado_condicionalmente,False,usar somente como experimento retrospectivo condicionado; não declarar PIT comprovado
+F2,Transferegov + SICONFI,aprovada,parcial,homologado_condicionalmente,False,usar somente como experimento retrospectivo condicionado; não declarar PIT comprovado
+F3,Transferegov + CAPAG + SICONFI,aprovada,parcial,homologado_condicionalmente,False,usar somente como experimento retrospectivo condicionado; não declarar PIT comprovado

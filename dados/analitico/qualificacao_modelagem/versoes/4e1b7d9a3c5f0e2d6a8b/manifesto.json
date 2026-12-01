@@ -1,0 +1,32 @@
+{
+  "hashes": {
+    "comparacao_4d_vs_4e.csv": "91d9e41f8e2cc14d448d9f94d318b80d41e9acfef39cc822dd53be1f3e0324b5",
+    "diagnostico_lacunas.csv": "885b793179e0992114068582151a1ea688c428b7330a67314b566c63b17887d7",
+    "diagnostico_qualidade.json": "72666e23b2fb3d9879529a070ee32a56c7e0ffc707a3c89e9aa240f103ac8a1c",
+    "dicionario_variaveis.csv": "d56c0159dcc66501665dcc030a9e55e63fdde7b0562d9498085d610a7ae6fb1d",
+    "instrumentos_excluidos.csv": "14c270bca4dfff817dda05f39012cdad6d4b40421a8ac30b553dc8a74068978e",
+    "matriz_disponibilidade_variaveis.csv": "93e4439d6e5420afff7b9f953094dd2514a88f9fcfe35e22b5969731f50d7e6c",
+    "matriz_exploratoria.parquet": "badc0276c85dae6998c89c4ffee4958085e5eafe9dc2f35c25ffd80be54d846a",
+    "matriz_point_in_time.parquet": "61a57395b7c7ba49729b584f6effa947c5fa74f7ccde829465cf11e8a1da7eca",
+    "particoes_validadas.csv": "555198b2c99d392cefb6d23358d5627316cd45aa2eefc34ef6a8dd07c57d4ec3",
+    "preditores_elegiveis.csv": "7b3da9d7ee9cd691f070a3153e3b150bc29485c9090c0d09cef99efeec3338f8"
+  },
+  "metadata": {
+    "n_instrumentos": 5359,
+    "source_4d": "4d1a7c3e9f0b2d6a8c5e",
+    "source_capag": "04ecd89636b8fd9832d7",
+    "strict_features": [
+      "ano_origem",
+      "modalidade",
+      "historico_instrumentos_maduros",
+      "historico_atrasados",
+      "historico_eventos_financeiros",
+      "historico_valor_desembolsado"
+    ],
+    "training_executed": false,
+    "version": "4e1b7d9a3c5f0e2d6a8b"
+  },
+  "relative_paths_only": true,
+  "schema": "qualificacao_modelagem.v1",
+  "training_executed": false
+}

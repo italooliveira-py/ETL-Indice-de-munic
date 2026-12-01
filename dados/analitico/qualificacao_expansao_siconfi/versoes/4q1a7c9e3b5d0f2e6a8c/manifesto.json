@@ -1,0 +1,12 @@
+{
+  "etapa": "4Q",
+  "version": "4q1a7c9e3b5d0f2e6a8c",
+  "consultas_4p_reconciliadas": 408,
+  "observacoes_4p": 407,
+  "municipios_priorizados": 20,
+  "consultas_poc": 40,
+  "http_200": 40,
+  "itens_poc": 25189,
+  "training_executed": false,
+  "e06_modified": false
+}

@@ -1,0 +1,107 @@
+{
+  "S1": {
+    "test": {
+      "total": 625,
+      "siconfi_any": 625,
+      "capag": 625,
+      "siconfi_capag": 625,
+      "municipios_siconfi_any": 196,
+      "y1_siconfi_any": 520,
+      "y0_siconfi_any": 105,
+      "f0_y1": 520,
+      "f0_y0": 105
+    },
+    "train": {
+      "total": 3711,
+      "siconfi_any": 1574,
+      "capag": 720,
+      "siconfi_capag": 718,
+      "municipios_siconfi_any": 219,
+      "y1_siconfi_any": 1313,
+      "y0_siconfi_any": 261,
+      "f0_y1": 2840,
+      "f0_y0": 871
+    },
+    "validation": {
+      "total": 1023,
+      "siconfi_any": 1023,
+      "capag": 1023,
+      "siconfi_capag": 1023,
+      "municipios_siconfi_any": 217,
+      "y1_siconfi_any": 955,
+      "y0_siconfi_any": 68,
+      "f0_y1": 955,
+      "f0_y0": 68
+    }
+  },
+  "S2": {
+    "test": {
+      "total": 625,
+      "siconfi_any": 625,
+      "capag": 625,
+      "siconfi_capag": 625,
+      "municipios_siconfi_any": 196,
+      "y1_siconfi_any": 520,
+      "y0_siconfi_any": 105,
+      "f0_y1": 520,
+      "f0_y0": 105
+    },
+    "train": {
+      "total": 3711,
+      "siconfi_any": 1574,
+      "capag": 720,
+      "siconfi_capag": 718,
+      "municipios_siconfi_any": 219,
+      "y1_siconfi_any": 1313,
+      "y0_siconfi_any": 261,
+      "f0_y1": 2840,
+      "f0_y0": 871
+    },
+    "validation": {
+      "total": 1023,
+      "siconfi_any": 1023,
+      "capag": 1023,
+      "siconfi_capag": 1023,
+      "municipios_siconfi_any": 217,
+      "y1_siconfi_any": 955,
+      "y0_siconfi_any": 68,
+      "f0_y1": 955,
+      "f0_y0": 68
+    }
+  },
+  "S3": {
+    "test": {
+      "total": 625,
+      "siconfi_any": 625,
+      "capag": 625,
+      "siconfi_capag": 625,
+      "municipios_siconfi_any": 196,
+      "y1_siconfi_any": 520,
+      "y0_siconfi_any": 105,
+      "f0_y1": 520,
+      "f0_y0": 105
+    },
+    "train": {
+      "total": 3711,
+      "siconfi_any": 1554,
+      "capag": 720,
+      "siconfi_capag": 718,
+      "municipios_siconfi_any": 219,
+      "y1_siconfi_any": 1295,
+      "y0_siconfi_any": 259,
+      "f0_y1": 2840,
+      "f0_y0": 871
+    },
+    "validation": {
+      "total": 1023,
+      "siconfi_any": 1023,
+      "capag": 1023,
+      "siconfi_capag": 1023,
+      "municipios_siconfi_any": 217,
+      "y1_siconfi_any": 955,
+      "y0_siconfi_any": 68,
+      "f0_y1": 955,
+      "f0_y0": 68
+    }
+  }
+}

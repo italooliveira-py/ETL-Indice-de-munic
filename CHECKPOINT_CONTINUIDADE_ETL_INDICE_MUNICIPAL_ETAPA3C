@@ -1,0 +1,10 @@
+# Checkpoint — Etapa 3C
+
+- Referência: `20eae22`, branch `feature/transferegov-historico-execucao`.
+- Entradas: Transferegov `95534890b62018db9922`, CAPAG `04ecd89636b8fd9832d7`, reconciliação `3b9f4c1e7d2a6b8c9f10`.
+- Versão produzida: `3c7a1e2b4d6f8a9c0e12`.
+- Extrato SICONFI local: 5.196 registros; prova de conceito oficial: 4 respostas.
+- Evidência: A=0, B=1.881, C=3.720 instrumentos.
+- Matrizes: M0=3.711, M1=3.711, M2=720, M3=M4=M5=0.
+- Nenhum modelo treinado; emendas e IBGE MUNIC permanecem fora.
+- Próxima autorização: benchmark restrito M0/M1/M2 ou nova recuperação de snapshots de valores fiscais.

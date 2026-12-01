@@ -1,0 +1,13 @@
+contrato,cenario,split,ids,status
+F0,S1,train,3711,referência
+F1,S1,train,720,condicionado
+F2,S1,train,1574,condicionado; proxies temporais
+F3,S1,train,718,condicionado; sem PIT certificado
+F0,S2,train,3711,referência
+F1,S2,train,720,condicionado
+F2,S2,train,1574,condicionado; proxies temporais
+F3,S2,train,718,condicionado; sem PIT certificado
+F0,S3,train,3711,referência
+F1,S3,train,720,condicionado
+F2,S3,train,1554,condicionado; proxies temporais
+F3,S3,train,718,condicionado; sem PIT certificado

@@ -1,0 +1,24 @@
+fonte,versao,caminho,existe,arquivo_hash_alvo,hash,preservada,papel
+E06,4h1a7c9e3b5d0f2e6a8c,dados\analitico\pacote_final_modelagem_e06\versoes\4h1a7c9e3b5d0f2e6a8c,True,dados\analitico\pacote_final_modelagem_e06\versoes\4h1a7c9e3b5d0f2e6a8c\audit\manifesto.json,d015a9eb055b9df53c34c33b8525026e5ff02d496ea005e5408130fb23ff2d7f,True,fonte somente leitura
+4V,4v1a7c9e3b5d0f2e6a8c,dados\analitico\pacote_fiscal_experimental\versoes\4v1a7c9e3b5d0f2e6a8c,True,dados\analitico\pacote_fiscal_experimental\versoes\4v1a7c9e3b5d0f2e6a8c\manifesto.json,257c2a1fd7faa9969503a6381b696cbeb2adcbadf123b13b1bdc9d052de393a5,True,fonte somente leitura
+4S,4s1a7c9e3b5d0f2e6a8c,dados\analitico\otimizacao_fiscal_4s\versoes\4s1a7c9e3b5d0f2e6a8c,True,dados\analitico\otimizacao_fiscal_4s\versoes\4s1a7c9e3b5d0f2e6a8c\README.md,5e53f8744512e4c9ac04d17067437cf6ecd6d3e32d2924369448ad85b224106f,True,fonte somente leitura
+5A,5a1c9e3b7d5f0a2e6c8b,dados\analitico\tse_historico_municipal\versoes\5a1c9e3b7d5f0a2e6c8b,True,dados\analitico\tse_historico_municipal\versoes\5a1c9e3b7d5f0a2e6c8b\manifesto.json,6f08ecd76c690ab0e95a4c8487dafff10a5c6b2e7655705ff2ef9fb6d0957b2a,True,fonte somente leitura
+5B.1,5b1a9c3e7d5f0b2e6c8d,dados\analitico\reconciliacao_emendas_5b1\versoes\5b1a9c3e7d5f0b2e6c8d,True,,,True,fonte somente leitura
+5C,5c1a9e3b7d5f0c2e6a8b,dados\analitico\integracao_multibase_5c\versoes\5c1a9e3b7d5f0c2e6a8b,True,dados\analitico\integracao_multibase_5c\versoes\5c1a9e3b7d5f0c2e6a8b\manifesto.json,934ddd200b33ec18c98e8b3eec3fc46a08598331dd369e5b1441462b7cf13981,True,fonte somente leitura
+5D,5d5a9e3b7d5f0c2e6a8b,dados\analitico\auditoria_estatistica_5d\versoes\5d5a9e3b7d5f0c2e6a8b,True,dados\analitico\auditoria_estatistica_5d\versoes\5d5a9e3b7d5f0c2e6a8b\manifesto.json,2db7aa0a34b8c8c7ec792baaf08d54084c983547cd57762ecdcf586f89cb33ff,True,fonte somente leitura
+5C_M0_NA,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M0.parquet,True,,,True,matriz 5359 linhas; contrato M0
+5C_M1_NA,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M1.parquet,True,,,True,matriz 5359 linhas; contrato M1
+5C_M2_NA,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M2.parquet,True,,,True,matriz 5359 linhas; contrato M2
+5C_M3_S1,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M3_S1.parquet,True,,,True,matriz 5359 linhas; contrato M3
+5C_M3_S2,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M3_S2.parquet,True,,,True,matriz 5359 linhas; contrato M3
+5C_M3_S3,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M3_S3.parquet,True,,,True,matriz 5359 linhas; contrato M3
+5C_M4_S1,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M4_S1.parquet,True,,,True,matriz 5359 linhas; contrato M4
+5C_M4_S2,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M4_S2.parquet,True,,,True,matriz 5359 linhas; contrato M4
+5C_M4_S3,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M4_S3.parquet,True,,,True,matriz 5359 linhas; contrato M4
+5C_M5_NA,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M5.parquet,True,,,True,matriz 5359 linhas; contrato M5
+5C_M6_S1,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M6_S1.parquet,True,,,True,matriz 5359 linhas; contrato M6
+5C_M6_S2,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M6_S2.parquet,True,,,True,matriz 5359 linhas; contrato M6
+5C_M6_S3,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M6_S3.parquet,True,,,True,matriz 5359 linhas; contrato M6
+5C_M7_S1,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M7_S1.parquet,True,,,True,matriz 5359 linhas; contrato M7
+5C_M7_S2,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M7_S2.parquet,True,,,True,matriz 5359 linhas; contrato M7
+5C_M7_S3,5c1a9e3b7d5f0c2e6a8b,dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/matrizes/M7_S3.parquet,True,,,True,matriz 5359 linhas; contrato M7

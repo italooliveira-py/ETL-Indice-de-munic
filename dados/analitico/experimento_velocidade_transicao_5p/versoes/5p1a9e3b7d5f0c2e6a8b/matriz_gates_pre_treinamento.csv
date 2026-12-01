@@ -1,0 +1,4 @@
+﻿gate,status,evidencia,bloqueia_treinamento
+P1,PASS,4473 candidatos; durações positivas; classes reconciliadas,False
+P2,PASS,"modalidade, codigo_ibge e ano_assinatura; valores não nulos=True; origem consistente=True; ano consistente=True; sem H0-B/CAPAG/SICONFI/TSE/PNCP",False
+P3,PASS,partições 2700/947/595; teste cronológico reutilizado; coorte 2024 separada,False

@@ -1,0 +1,17 @@
+{
+  "etapa": "4K",
+  "version": "4k1a7c9e3b5d0f2e6a8c",
+  "siconfi_rows": 5196,
+  "capag_rows": 5566,
+  "e06_rows": 5359,
+  "training_executed": false,
+  "e06_modified": false,
+  "source_hashes": {
+    "dados\\analitico\\siconfi_temporal\\versoes\\3c7a1e2b4d6f8a9c0e12\\extrato_entregas_evidencia.csv": "b30ae926f5406a874264e105ca90cb109e1c4c3bb8d5a95a73c85377fae7c14d",
+    "dados\\analitico\\fiscal_capag\\versoes\\04ecd89636b8fd9832d7\\capag_municipios_pb.parquet": "8dcc9cbbb8bc71f732a5e88d7eee657588914d9f60f925567ad55c672c6930aa",
+    "dados\\analitico\\recuperacao_historica\\versoes\\4j1a7c9e3b5d0f2e6a8c\\capag_evidencia.csv": "c1ff22ae04d242393f80e3e2ea3917f2887a5dd11656524787028f2b4ac2e825",
+    "dados\\analitico\\pacote_final_modelagem_e06\\versoes\\4h1a7c9e3b5d0f2e6a8c\\data\\train.parquet": "2db3a39490c969be59fb567899076a744d5df7dbb85f907efdcc6e0ce9ffe2a4",
+    "dados\\analitico\\pacote_final_modelagem_e06\\versoes\\4h1a7c9e3b5d0f2e6a8c\\data\\validation.parquet": "7daa8bee194fb94af9d558223be096d9eca864f991e462ee0070c53db040fd80",
+    "dados\\analitico\\pacote_final_modelagem_e06\\versoes\\4h1a7c9e3b5d0f2e6a8c\\data\\test.parquet": "a04bb175471352becc7b107a90a46fe740942ba8a91de951621547470c05f3b5"
+  }
+}

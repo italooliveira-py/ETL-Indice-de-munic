@@ -1,0 +1,43 @@
+{
+  "etapa": "5D.1",
+  "versao": "5d1b9e3b7d5f0c2e6a8b",
+  "tipo": "revisao_temporal_dirigida",
+  "fonte_5d": "5d5a9e3b7d5f0c2e6a8b",
+  "fonte_5d_manifest_sha256": "2db7aa0a34b8c8c7ec792baaf08d54084c983547cd57762ecdcf586f89cb33ff",
+  "fonte_4v_real": "4v1a7c9e3b5d0f2e6a8c",
+  "fontes_hashes": {
+    "dados\\analitico\\auditoria_estatistica_5d\\versoes\\5d5a9e3b7d5f0c2e6a8b\\manifesto.json": "2db7aa0a34b8c8c7ec792baaf08d54084c983547cd57762ecdcf586f89cb33ff",
+    "dados\\analitico\\auditoria_estatistica_5d\\versoes\\5d5a9e3b7d5f0c2e6a8b\\checksums.sha256": "4cb3956dce5fc64b92435db17e08b2ef505caf422ee0cee9801541714566637d",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\manifesto.json": "934ddd200b33ec18c98e8b3eec3fc46a08598331dd369e5b1441462b7cf13981",
+    "dados\\analitico\\pacote_fiscal_experimental\\versoes\\4v1a7c9e3b5d0f2e6a8c\\manifesto.json": "257c2a1fd7faa9969503a6381b696cbeb2adcbadf123b13b1bdc9d052de393a5",
+    "dados\\analitico\\pacote_fiscal_experimental\\versoes\\4v1a7c9e3b5d0f2e6a8c\\checksums.sha256": "6a45320a254d6e6e47eb5a43de241e5bdebdc3215e76cf9d989a1bcff7deb88d",
+    "dados\\analitico\\tse_historico_municipal\\versoes\\5a1c9e3b7d5f0a2e6c8b\\manifesto.json": "6f08ecd76c690ab0e95a4c8487dafff10a5c6b2e7655705ff2ef9fb6d0957b2a",
+    "dados\\analitico\\otimizacao_fiscal_4s\\versoes\\4s1a7c9e3b5d0f2e6a8c\\matriz_experimental_S1.parquet": "342526e3d3ebe1f109e26e9677dafd0d0a887fcabcf636d9098790dd5441d09f",
+    "dados\\analitico\\otimizacao_fiscal_4s\\versoes\\4s1a7c9e3b5d0f2e6a8c\\matriz_experimental_S2.parquet": "8dedb995485dbff3e1c457dde9743feb2db9242765656db46acb153c5f4fe19c",
+    "dados\\analitico\\otimizacao_fiscal_4s\\versoes\\4s1a7c9e3b5d0f2e6a8c\\matriz_experimental_S3.parquet": "259a100d901b677267879ab515508345fee7376de49de8025b14facd09a3fcfa",
+    "dados\\analitico\\otimizacao_fiscal_4s\\versoes\\4s1a7c9e3b5d0f2e6a8c\\dicionario_contabil_2015_2018.csv": "4ffd0791a99933cf3168f6caf25d114704eeecace809f92a7cdd7023371acdad"
+  },
+  "populacao": {
+    "instrumentos": 5359,
+    "municipios": 223,
+    "treino": 3711,
+    "validacao": 1023,
+    "teste": 625,
+    "censurados": 242
+  },
+  "siconfi_observacoes_auditadas": 37436,
+  "matrizes_5c_preservadas": true,
+  "e06_preservado": true,
+  "fiscal_4v_preservado": true,
+  "tse_5a_preservado": true,
+  "emendas_5b1_preservadas": true,
+  "auditoria_5d_preservada": true,
+  "matrizes_corrigidas": false,
+  "treinamento_executado": false,
+  "coleta_adicional": false,
+  "dependencias_instaladas": false,
+  "operacoes_git": false,
+  "expansao_territorial": false,
+  "pytest": "nao_executado_se_indisponivel",
+  "decisao": "autorizacao_humana_pendente"
+}

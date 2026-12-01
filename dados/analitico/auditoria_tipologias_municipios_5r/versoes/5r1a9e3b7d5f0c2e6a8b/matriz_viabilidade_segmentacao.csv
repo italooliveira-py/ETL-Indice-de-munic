@@ -1,0 +1,4 @@
+﻿modelo,descricao,classificacao,suporte,treinamento_executado
+M1,modelo geral com modalidade e município,descritiva/condicionada,modalidade PIT-A e municípios cobertos; histórico municipal PIT não comprovado,False
+M2,modelo geral com tipologia de projeto,insuficiente,0 campos de objeto; 5.601 T9,False
+M3,modelo hierárquico/segmentado por modalidade e tipo,insuficiente/condicionada,sem tipos observados e sem demonstração de generalização por segmento,False

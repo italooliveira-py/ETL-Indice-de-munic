@@ -1,0 +1,12 @@
+﻿variavel,fonte,significado,classificacao_PIT,data_referencia,risco_atualizacao,cobertura,uso_5q
+modalidade,5P/E06/5N,categoria do instrumento,PIT-A,assinatura,baixo,completa,modelo principal
+codigo_ibge,5P/E06/5N,identificador municipal,PIT-A,assinatura,baixo,completa,modelo principal
+ano_assinatura,5P/E06,ano da assinatura,PIT-A,assinatura,baixo,completa,modelo principal
+mes_assinatura,derivada de data_assinatura 5P,mês da assinatura,PIT-A,assinatura,baixo,completa,S2
+trimestre_assinatura,derivada de data_assinatura 5P,trimestre da assinatura,PIT-A,assinatura,baixo,completa,S2
+tipo_instrumento,modalidade,alias redundante,PIT-A,assinatura,baixo,completa,não duplicar
+valor_global_assinatura,E06/5P,valor original pactuado,PIT-B,assinatura declarada; snapshot PIT independente ausente,médio/alto,4242/4242,S3 exploratório
+orgao_concedente,E06 censurado/5O,órgão concedente,PIT-B,coorte censurada; sem cobertura principal,alto,0/4242,excluído por cobertura
+prazo_vigencia_inicial,E06 censurado/5O,vigência inicial,PIT-B,coorte censurada; sem cobertura principal,alto,0/4242,excluído por cobertura
+duracao_dias,5N,alvo,PIT-D,posterior à assinatura,alto,alvo,proibido em X
+data_primeiro_EM_EXECUCAO,5N,alvo/futuro,PIT-D,posterior à assinatura,alto,alvo,proibido em X

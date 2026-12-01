@@ -1,0 +1,50 @@
+{
+  "etapa": "5D",
+  "versao": "5d5a9e3b7d5f0c2e6a8b",
+  "tipo": "auditoria_estatistica_pre_treinamento",
+  "populacao": {
+    "instrumentos": 5359,
+    "treino": 3711,
+    "validacao": 1023,
+    "teste": 625,
+    "censurados": 242,
+    "municipios": 223
+  },
+  "matrizes_auditadas": 16,
+  "contratos": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7"
+  ],
+  "fontes": {
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M0.parquet": "9c6e3300c99e2765ffc435d01b2322c75dcd7a9ae0065cda22ccdcfa410f684e",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M1.parquet": "ee0a02a245856ee487c9001d43770976f58675fa7d514290d5ea2e3795f3175a",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M2.parquet": "7f8bd9e1e02e7e0e90275b660f2357691ee73b12eb225d8dcded4b51a9a1c944",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M5.parquet": "44e1f85eb0c65ab72c7c161c56502bdbeb79cd89de43c72804655f0fa3bd8c1d",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M3_S1.parquet": "90431b1c59a513e537cb31f8e731e818c12fcec5e7745857241338c0072a2aef",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M3_S2.parquet": "bfe82f84ebb5b81a7c4378ce61abff78ab07056be435dc5068ca3fdaf2aeaf29",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M3_S3.parquet": "2b8c94a6f6a99963a6a38de21a8ff8c9be3794bf11586d6cd27c02d488b72366",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M4_S1.parquet": "ea4616c5b013e692b8f384b4dafa4aea788cf0fdcb6d22793c72d787147ba4ef",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M4_S2.parquet": "ebb938a24b1cc987bcf5658a67eec868ebe20bacf8662ddb7ae9f6bfc5b23f26",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M4_S3.parquet": "37aace73afb97cbcbeb5210679ad7d93b86d9f3e349e3b00437f62a2909d2973",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M6_S1.parquet": "a5c098360b6a33bbc031a453715aeadbc0e8c9250a20df73b53a10088c11157c",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M6_S2.parquet": "1b4a33bdc60fef8b8ea8425b790ef2666eb79f1edf6e6b35f7292b252488e365",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M6_S3.parquet": "3b246ec4c4be4924172399c9d39d7f1848f14926498d94bbd53715ed6b551843",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M7_S1.parquet": "c116aedb636acb19e89d6eb4b11af7b62a7d618069fcb5fd1dabb2bf806206d4",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M7_S2.parquet": "0e2810b191c6a5d5c73ee3be2be7753b75448f4978ef55e53018bf28c47b90b8",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\matrizes\\M7_S3.parquet": "fb9bcd336fef2617a7a3398c38cad7cae08be64a619603faa6357caabef47827",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\contratos\\populacoes_comuns.csv": "c0015979938c270076db9c75e7bb4fd1dcafeef53b7010cd1c84fdbdd1287699",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\auditoria\\integridade_fontes.json": "7254ab7ba3a2632a47fda0babd9c91349e1e0a813574e8b4a26563ff940a1455"
+  },
+  "treinamento_executado": false,
+  "novas_coletas": false,
+  "operacoes_git": false,
+  "artefatos_origem_modificados": false,
+  "pytest": "nao_executado; modulo ausente",
+  "decisao": "M0 referencia; M1/M2/M5 condicionados; M3/M4/M6/M7 exploratorios"
+}

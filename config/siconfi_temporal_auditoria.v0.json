@@ -1,0 +1,11 @@
+{
+  "schema": "siconfi_temporal_auditoria.v1",
+  "endpoint": "/extrato_entregas",
+  "parametros_obrigatorios": ["id_ente", "an_referencia"],
+  "limite_requisicoes_por_segundo": 1,
+  "nivel_A_exige_valor_e_versao_historica": true,
+  "nivel_B_nao_entra_na_visao_principal": true,
+  "sem_treinamento": true,
+  "emendas_no_benchmark": false,
+  "ibge_munic_no_benchmark": false
+}

@@ -1,0 +1,7 @@
+auditoria,n_fonte,n_reconstruido,n_correspondencias,n_nao_correspondentes,n_chaves_duplicadas_fonte,status,observacao
+5L_transicoes_seis_campos,148966,148966,148966,0,0,conferido,"comparação por instrumento, ordem, datas e estados; source_row não decide estados distintos"
+5M_inventario,29,29,29,0,0,conferido,junção por nome original do estado
+5M_semantica,29,29,29,0,0,conferido,junção por nome original do estado
+5M_fases,29,29,29,0,0,conferido,junção por nome original do estado
+5N_auditoria_duracoes,4706,5601,4706,0,0,conferido,contexto temporal 5N; não define semântica dos estados
+5N_divergencias_datas,554,5601,554,0,0,conferido,contexto temporal 5N; não define semântica dos estados

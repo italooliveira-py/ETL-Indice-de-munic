@@ -1,0 +1,26 @@
+{
+  "fontes": {
+    "capag": "04ecd89636b8fd9832d7",
+    "experimentacao_base": "f8a9894666b48088ba77",
+    "transferegov": "95534890b62018db9922"
+  },
+  "hashes": {
+    "diagnostico_cobertura.csv": "e18a9cffd7345d70ec135bcd36356afdfbcd162977ef4d58c3afeb58597e77ee",
+    "dicionario_variaveis.csv": "c40424d571973d6d65be3ac7aa1997aa381460b69347b0156dda45827dc739a3",
+    "instrumentos_point_in_time.parquet": "c387ebf897311b1b34bbbafdaffd2507ade26c5b8d4b3bb00cf97ae7e8e03a04",
+    "matriz_disponibilidade_temporal.csv": "02eafb48abf691cda6a3e7afe7f1b1361ebdef4e094c0860f0a4b7863f76ee40",
+    "observacoes_excluidas.parquet": "3bc168fc077118ae533b7db1aaa7e01c9237fe797a4fd182773fc5965547050a",
+    "proposta_blocos_modelos.json": "f49949e05fbf4e5ac87f332a38088eff01af60eb06281a24da7d0d61ea8d31b2",
+    "proposta_splits_temporais.json": "3cc10155815c5e0e12f02031ff00e01f932e226993777fbcea755807c6c77ba3",
+    "semantica_desfecho.json": "7995977ac4a18c1c968884aee6ea7743270c9802caf1776c4a5b482209769639"
+  },
+  "linhas_elegiveis_m0_m1": 3711,
+  "linhas_total": 5601,
+  "outcome_classes": {
+    "False": 871,
+    "True": 2840
+  },
+  "schema": "reconciliacao_point_in_time.v1",
+  "sem_treinamento": true,
+  "versao": "3b9f4c1e7d2a6b8c9f10"
+}

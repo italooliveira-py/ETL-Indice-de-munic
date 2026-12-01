@@ -1,0 +1,6 @@
+indicador,demonstrativo,quadro,conta,natureza,regra,comparabilidade
+receita_corrente_bruta_realizada,DCA,Anexo I-C,RO1.0.0.0.00.0.0,fluxo anual,selecionar coluna Receitas Brutas Realizadas; não RCL,condicionada
+despesa_corrente_liquidada,DCA,Anexo I-D,DO3.0.00.00.00.00,fluxo anual,selecionar Despesas Liquidadas; excluir empenhadas/pagas,condicionada
+caixa_equivalentes,DCA,Anexo I-AB,P1.1.1.0.0.00.00,estoque em 31/12,selecionar conta-raiz; não somar filhas,condicionada
+restos_pagar_processados_inscritos,DCA,Anexo I-D,DO3.0.00.00.00.00,inscrição anual,coluna Restos a Pagar Processados; separado,condicionada
+restos_pagar_nao_processados_inscritos,DCA,Anexo I-D,DO3.0.00.00.00.00,inscrição anual,coluna Restos a Pagar Não Processados; separado,condicionada

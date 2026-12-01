@@ -1,0 +1,20 @@
+{
+  "fontes": {
+    "capag": "04ecd89636b8fd9832d7",
+    "execucao_emendas": "d545c0e8c00c957e2763",
+    "transferegov": "95534890b62018db9922"
+  },
+  "hashes": {
+    "diagnostico_cobertura.csv": "c416fdcf40ef9e51ab495a54e21242e01676d72e29a2370c07372dfe645d31c8",
+    "diagnostico_estatistico.json": "8d1ea850a460c5dd16d8c4cdbcf3661320038e4401677376ab229fd3bf97e2d3",
+    "dicionario_variaveis.csv": "cd1df775b7e2d4c4609c6fff2694af5e656f6a9e946cae78204bcaa52b9d973e",
+    "elegibilidade_variaveis.csv": "6ea772d573a59fa99d8234f26d089bc1f2e2d6cb89bb58443e2c05a79415c51b",
+    "instrumentos_elegiveis.parquet": "2bcc912a635928faa27cd4a8b7da4eb0b4eb41761de6fa09e6e8ebd169c0dfdd",
+    "municipio_ano_experimentacao.parquet": "8d7225220b19f2e88d1ed11843765b828af2350c0ae4672258cb5cbe69fea84b",
+    "proposta_splits_temporais.json": "1f18ecd0a4a3da488f4ccf5b9b86ee8cf6f92eb3c7d13981b6e840a8006ce3f6"
+  },
+  "linhas_instrumentos": 5601,
+  "linhas_municipio_ano": 1115,
+  "schema": "experimentacao.v1",
+  "versao": "f8a9894666b48088ba77"
+}

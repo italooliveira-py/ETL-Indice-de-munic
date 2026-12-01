@@ -1,0 +1,3 @@
+﻿variavel,significado,tipo,cobertura,cobertura_percentual,n_distintos,n_nulos,classificacao_PIT,disponibilidade_PIT_comprovada,limitacao
+valor_global_assinatura,valor global original declarado,float64,5601,100.0,2286,0,PIT-B,False,sem versão histórica independente comprovada
+data_fim_vigencia_original,data final de vigência original,datetime64[ns],242,4.320657025531155,90,5359,PIT-B,False,campo original disponível; validade histórica não comprovada

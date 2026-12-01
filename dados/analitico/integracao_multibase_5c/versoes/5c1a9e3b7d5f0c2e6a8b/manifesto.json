@@ -1,0 +1,189 @@
+{
+  "etapa": "5C",
+  "version": "5c1a9e3b7d5f0c2e6a8b",
+  "training_executed": false,
+  "territorial_scope": "Paraiba",
+  "population_rows": 5359,
+  "municipios": 223,
+  "splits": {
+    "train": 3711,
+    "validation": 1023,
+    "test": 625
+  },
+  "censored_separate": 242,
+  "contracts": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7"
+  ],
+  "scenarios_fiscais": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "tse_scenarios": [
+    "T0",
+    "T1"
+  ],
+  "emendas_included": false,
+  "previous_artifacts_modified": false,
+  "git_operations": false,
+  "source_integrity": {
+    "actual": {
+      "e06_train": "2db3a39490c969be59fb567899076a744d5df7dbb85f907efdcc6e0ce9ffe2a4",
+      "e06_validation": "7daa8bee194fb94af9d558223be096d9eca864f991e462ee0070c53db040fd80",
+      "e06_test": "a04bb175471352becc7b107a90a46fe740942ba8a91de951621547470c05f3b5",
+      "fiscal_s1": "342526e3d3ebe1f109e26e9677dafd0d0a887fcabcf636d9098790dd5441d09f",
+      "fiscal_s2": "8dedb995485dbff3e1c457dde9743feb2db9242765656db46acb153c5f4fe19c",
+      "fiscal_s3": "259a100d901b677267879ab515508345fee7376de49de8025b14facd09a3fcfa",
+      "tse_matrix": "052f22ae9575388c6a11c5b6f78315ad7c3c669b9849a21929ea346ab1389e70",
+      "emendas_manifest": "49c30293c3f202b729b49a3ca6f82696b03061d5ed7206e6c15344e71505c3d1"
+    },
+    "expected_previous": {
+      "e06_train": "2db3a39490c969be59fb567899076a744d5df7dbb85f907efdcc6e0ce9ffe2a4",
+      "e06_validation": "7daa8bee194fb94af9d558223be096d9eca864f991e462ee0070c53db040fd80",
+      "e06_test": "a04bb175471352becc7b107a90a46fe740942ba8a91de951621547470c05f3b5",
+      "fiscal_s1": "342526e3d3ebe1f109e26e9677dafd0d0a887fcabcf636d9098790dd5441d09f",
+      "fiscal_s2": "8dedb995485dbff3e1c457dde9743feb2db9242765656db46acb153c5f4fe19c",
+      "fiscal_s3": "259a100d901b677267879ab515508345fee7376de49de8025b14facd09a3fcfa",
+      "tse_matrix": "052f22ae9575388c6a11c5b6f78315ad7c3c669b9849a21929ea346ab1389e70"
+    },
+    "previous_hashes_match": true,
+    "emendas_5b1_exists": true
+  },
+  "matrices": [
+    {
+      "contrato": "M0",
+      "cenario": "NA",
+      "arquivo": "matrizes/M0.parquet",
+      "linhas": 5359,
+      "preditores": "",
+      "evidencia": "A"
+    },
+    {
+      "contrato": "M1",
+      "cenario": "NA",
+      "arquivo": "matrizes/M1.parquet",
+      "linhas": 5359,
+      "preditores": "tse_ano_mandato,tse_ano_eleicao_municipal,tse_dias_desde_ultima_eleicao,tse_dias_ate_proxima_eleicao_ordinaria_prevista,tse_janela_pre_eleitoral,tse_janela_pos_eleitoral,tse_data_eleicao_anterior,tse_data_proxima_eleicao_prevista,tse_resultado_elegivel,tse_alternancia_eleitoral,tse_continuidade_eleito,tse_reeleicao_eleito,tse_margem_votos_eleicao_anterior,tse_quantidade_candidaturas_prefeito",
+      "evidencia": "B/C"
+    },
+    {
+      "contrato": "M2",
+      "cenario": "NA",
+      "arquivo": "matrizes/M2.parquet",
+      "linhas": 5359,
+      "preditores": "proxy_capag_classificacao,proxy_endividamento_classificacao,proxy_poupanca_corrente_classificacao,proxy_liquidez_classificacao",
+      "evidencia": "B"
+    },
+    {
+      "contrato": "M5",
+      "cenario": "NA",
+      "arquivo": "matrizes/M5.parquet",
+      "linhas": 5359,
+      "preditores": "tse_ano_mandato,tse_ano_eleicao_municipal,tse_dias_desde_ultima_eleicao,tse_dias_ate_proxima_eleicao_ordinaria_prevista,tse_janela_pre_eleitoral,tse_janela_pos_eleitoral,tse_data_eleicao_anterior,tse_data_proxima_eleicao_prevista,tse_resultado_elegivel,tse_alternancia_eleitoral,tse_continuidade_eleito,tse_reeleicao_eleito,tse_margem_votos_eleicao_anterior,tse_quantidade_candidaturas_prefeito,proxy_capag_classificacao,proxy_endividamento_classificacao,proxy_poupanca_corrente_classificacao,proxy_liquidez_classificacao",
+      "evidencia": "B/C"
+    },
+    {
+      "contrato": "M3",
+      "cenario": "S1",
+      "arquivo": "matrizes/M3_S1.parquet",
+      "linhas": 5359,
+      "preditores": "receita_corrente_bruta_realizada,despesa_corrente_liquidada,caixa_equivalentes,restos_pagar_processados_inscritos,restos_pagar_nao_processados_inscritos",
+      "evidencia": "B/D"
+    },
+    {
+      "contrato": "M3",
+      "cenario": "S2",
+      "arquivo": "matrizes/M3_S2.parquet",
+      "linhas": 5359,
+      "preditores": "receita_corrente_bruta_realizada,despesa_corrente_liquidada,caixa_equivalentes,restos_pagar_processados_inscritos,restos_pagar_nao_processados_inscritos",
+      "evidencia": "B/D"
+    },
+    {
+      "contrato": "M3",
+      "cenario": "S3",
+      "arquivo": "matrizes/M3_S3.parquet",
+      "linhas": 5359,
+      "preditores": "receita_corrente_bruta_realizada,despesa_corrente_liquidada,caixa_equivalentes,restos_pagar_processados_inscritos,restos_pagar_nao_processados_inscritos",
+      "evidencia": "B/D"
+    },
+    {
+      "contrato": "M4",
+      "cenario": "S1",
+      "arquivo": "matrizes/M4_S1.parquet",
+      "linhas": 5359,
+      "preditores": "proxy_capag_classificacao,proxy_endividamento_classificacao,proxy_poupanca_corrente_classificacao,proxy_liquidez_classificacao,receita_corrente_bruta_realizada,despesa_corrente_liquidada,caixa_equivalentes,restos_pagar_processados_inscritos,restos_pagar_nao_processados_inscritos",
+      "evidencia": "B/D"
+    },
+    {
+      "contrato": "M4",
+      "cenario": "S2",
+      "arquivo": "matrizes/M4_S2.parquet",
+      "linhas": 5359,
+      "preditores": "proxy_capag_classificacao,proxy_endividamento_classificacao,proxy_poupanca_corrente_classificacao,proxy_liquidez_classificacao,receita_corrente_bruta_realizada,despesa_corrente_liquidada,caixa_equivalentes,restos_pagar_processados_inscritos,restos_pagar_nao_processados_inscritos",
+      "evidencia": "B/D"
+    },
+    {
+      "contrato": "M4",
+      "cenario": "S3",
+      "arquivo": "matrizes/M4_S3.parquet",
+      "linhas": 5359,
+      "preditores": "proxy_capag_classificacao,proxy_endividamento_classificacao,proxy_poupanca_corrente_classificacao,proxy_liquidez_classificacao,receita_corrente_bruta_realizada,despesa_corrente_liquidada,caixa_equivalentes,restos_pagar_processados_inscritos,restos_pagar_nao_processados_inscritos",
+      "evidencia": "B/D"
+    },
+    {
+      "contrato": "M6",
+      "cenario": "S1",
+      "arquivo": "matrizes/M6_S1.parquet",
+      "linhas": 5359,
+      "preditores": "tse_ano_mandato,tse_ano_eleicao_municipal,tse_dias_desde_ultima_eleicao,tse_dias_ate_proxima_eleicao_ordinaria_prevista,tse_janela_pre_eleitoral,tse_janela_pos_eleitoral,tse_data_eleicao_anterior,tse_data_proxima_eleicao_prevista,tse_resultado_elegivel,tse_alternancia_eleitoral,tse_continuidade_eleito,tse_reeleicao_eleito,tse_margem_votos_eleicao_anterior,tse_quantidade_candidaturas_prefeito,receita_corrente_bruta_realizada,despesa_corrente_liquidada,caixa_equivalentes,restos_pagar_processados_inscritos,restos_pagar_nao_processados_inscritos",
+      "evidencia": "B/C/D"
+    },
+    {
+      "contrato": "M6",
+      "cenario": "S2",
+      "arquivo": "matrizes/M6_S2.parquet",
+      "linhas": 5359,
+      "preditores": "tse_ano_mandato,tse_ano_eleicao_municipal,tse_dias_desde_ultima_eleicao,tse_dias_ate_proxima_eleicao_ordinaria_prevista,tse_janela_pre_eleitoral,tse_janela_pos_eleitoral,tse_data_eleicao_anterior,tse_data_proxima_eleicao_prevista,tse_resultado_elegivel,tse_alternancia_eleitoral,tse_continuidade_eleito,tse_reeleicao_eleito,tse_margem_votos_eleicao_anterior,tse_quantidade_candidaturas_prefeito,receita_corrente_bruta_realizada,despesa_corrente_liquidada,caixa_equivalentes,restos_pagar_processados_inscritos,restos_pagar_nao_processados_inscritos",
+      "evidencia": "B/C/D"
+    },
+    {
+      "contrato": "M6",
+      "cenario": "S3",
+      "arquivo": "matrizes/M6_S3.parquet",
+      "linhas": 5359,
+      "preditores": "tse_ano_mandato,tse_ano_eleicao_municipal,tse_dias_desde_ultima_eleicao,tse_dias_ate_proxima_eleicao_ordinaria_prevista,tse_janela_pre_eleitoral,tse_janela_pos_eleitoral,tse_data_eleicao_anterior,tse_data_proxima_eleicao_prevista,tse_resultado_elegivel,tse_alternancia_eleitoral,tse_continuidade_eleito,tse_reeleicao_eleito,tse_margem_votos_eleicao_anterior,tse_quantidade_candidaturas_prefeito,receita_corrente_bruta_realizada,despesa_corrente_liquidada,caixa_equivalentes,restos_pagar_processados_inscritos,restos_pagar_nao_processados_inscritos",
+      "evidencia": "B/C/D"
+    },
+    {
+      "contrato": "M7",
+      "cenario": "S1",
+      "arquivo": "matrizes/M7_S1.parquet",
+      "linhas": 5359,
+      "preditores": "tse_ano_mandato,tse_ano_eleicao_municipal,tse_dias_desde_ultima_eleicao,tse_dias_ate_proxima_eleicao_ordinaria_prevista,tse_janela_pre_eleitoral,tse_janela_pos_eleitoral,tse_data_eleicao_anterior,tse_data_proxima_eleicao_prevista,tse_resultado_elegivel,tse_alternancia_eleitoral,tse_continuidade_eleito,tse_reeleicao_eleito,tse_margem_votos_eleicao_anterior,tse_quantidade_candidaturas_prefeito,proxy_capag_classificacao,proxy_endividamento_classificacao,proxy_poupanca_corrente_classificacao,proxy_liquidez_classificacao,receita_corrente_bruta_realizada,despesa_corrente_liquidada,caixa_equivalentes,restos_pagar_processados_inscritos,restos_pagar_nao_processados_inscritos",
+      "evidencia": "B/C/D"
+    },
+    {
+      "contrato": "M7",
+      "cenario": "S2",
+      "arquivo": "matrizes/M7_S2.parquet",
+      "linhas": 5359,
+      "preditores": "tse_ano_mandato,tse_ano_eleicao_municipal,tse_dias_desde_ultima_eleicao,tse_dias_ate_proxima_eleicao_ordinaria_prevista,tse_janela_pre_eleitoral,tse_janela_pos_eleitoral,tse_data_eleicao_anterior,tse_data_proxima_eleicao_prevista,tse_resultado_elegivel,tse_alternancia_eleitoral,tse_continuidade_eleito,tse_reeleicao_eleito,tse_margem_votos_eleicao_anterior,tse_quantidade_candidaturas_prefeito,proxy_capag_classificacao,proxy_endividamento_classificacao,proxy_poupanca_corrente_classificacao,proxy_liquidez_classificacao,receita_corrente_bruta_realizada,despesa_corrente_liquidada,caixa_equivalentes,restos_pagar_processados_inscritos,restos_pagar_nao_processados_inscritos",
+      "evidencia": "B/C/D"
+    },
+    {
+      "contrato": "M7",
+      "cenario": "S3",
+      "arquivo": "matrizes/M7_S3.parquet",
+      "linhas": 5359,
+      "preditores": "tse_ano_mandato,tse_ano_eleicao_municipal,tse_dias_desde_ultima_eleicao,tse_dias_ate_proxima_eleicao_ordinaria_prevista,tse_janela_pre_eleitoral,tse_janela_pos_eleitoral,tse_data_eleicao_anterior,tse_data_proxima_eleicao_prevista,tse_resultado_elegivel,tse_alternancia_eleitoral,tse_continuidade_eleito,tse_reeleicao_eleito,tse_margem_votos_eleicao_anterior,tse_quantidade_candidaturas_prefeito,proxy_capag_classificacao,proxy_endividamento_classificacao,proxy_poupanca_corrente_classificacao,proxy_liquidez_classificacao,receita_corrente_bruta_realizada,despesa_corrente_liquidada,caixa_equivalentes,restos_pagar_processados_inscritos,restos_pagar_nao_processados_inscritos",
+      "evidencia": "B/C/D"
+    }
+  ]
+}

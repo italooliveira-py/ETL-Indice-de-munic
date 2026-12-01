@@ -1,0 +1,30 @@
+﻿descricao_original,codigo_original,classe_evidencia,fase,interpretacao,evidencia_id,pode_ser_alvo_positivo
+AGUARDANDO_PRESTACAO_CONTAS,40,S-A,FASE 5,aguardando prestacao de contas,D5,condicional; exige desenho temporal
+ASSINADA,31,S-A,FASE 3,"instrumento assinado; usado como evidencia historica, nao como data final isolada",D4,condicional; exige desenho temporal
+ASSINATURA_PENDENTE_REGISTRO_TV_SIAFI,30,S-D,FASE I,sem significado comprovado nos documentos consultados,,False
+CONVENIO_ANULADO,34,S-B,FASE 5,convenio anulado; situacao terminal/exception,D7,condicional; exige desenho temporal
+CONVENIO_RESCINDIDO,35,S-B,FASE 5,convenio rescindido; situacao terminal/exception,D7,condicional; exige desenho temporal
+EM_EXECUCAO,32,S-A,FASE 4,instrumento em execucao,D5,condicional; exige desenho temporal
+INADIMPLENTE,33,S-A,FASE 5,instrumento inadimplente,D5,condicional; exige desenho temporal
+PLANO_TRABALHO_APROVADO,24,S-A,FASE 3,plano de trabalho aprovado,D3,condicional; exige desenho temporal
+PLANO_TRABALHO_COMPLEMENTADO_EM_ANALISE,23,S-B,FASE 2,plano de trabalho complementado em analise,D3,condicional; exige desenho temporal
+PLANO_TRABALHO_COMPLEMENTADO_ENVIADO_ANALISE,22,S-B,FASE 2,plano de trabalho complementado enviado para analise,D3,condicional; exige desenho temporal
+PLANO_TRABALHO_EM_ANALISE,20,S-B,FASE 2,plano de trabalho em analise,D3,condicional; exige desenho temporal
+PLANO_TRABALHO_EM_COMPLEMENTACAO,21,S-B,FASE 2,plano de trabalho em complementacao,D3,condicional; exige desenho temporal
+PRESTACAO_CONTAS_APROVADA,44,S-B,FASE 5,prestacao de contas aprovada,D7,condicional; exige desenho temporal
+PRESTACAO_CONTAS_APROVADA_COM_RESSALVAS,45,S-B,FASE 5,prestacao de contas aprovada com ressalvas,D7,condicional; exige desenho temporal
+PRESTACAO_CONTAS_COMPROVADA_EM_ANALISE,-1,S-A,FASE 5,prestacao de contas comprovada em analise,D5,condicional; exige desenho temporal
+PRESTACAO_CONTAS_CONCLUIDA,-1,S-B,FASE 5,prestacao de contas concluida,D7,condicional; exige desenho temporal
+PRESTACAO_CONTAS_EM_ANALISE,42,S-A,FASE 5,prestacao de contas em analise,D5,condicional; exige desenho temporal
+PRESTACAO_CONTAS_EM_COMPLEMENTACAO,43,S-A,FASE 5,prestacao de contas em complementacao,D5,condicional; exige desenho temporal
+PRESTACAO_CONTAS_ENVIADA_ANALISE,41,S-A,FASE 5,prestacao de contas enviada para analise,D5,condicional; exige desenho temporal
+PRESTACAO_CONTAS_REJEITADA,46,S-B,FASE 5,prestacao de contas rejeitada,D7,condicional; exige desenho temporal
+PROPOSTA_APROVADA_AGUARDANDO_PLANO_TRABALHO,54,S-B,FASE 3,proposta aprovada aguardando plano de trabalho,D3,condicional; exige desenho temporal
+PROPOSTA_CADASTRADA,10,S-B,FASE 1,"proposta cadastrada; interpretacao sustentada por manual, sem prova de timestamp de cadastro",D2,condicional; exige desenho temporal
+PROPOSTA_COMPLEMENTADA_EM_ANALISE,15,S-B,FASE 2,proposta complementada em analise,D3,condicional; exige desenho temporal
+PROPOSTA_COMPLEMENTADA_ENVIADA_ANALISE,14,S-B,FASE 2,proposta complementada enviada para analise,D3,condicional; exige desenho temporal
+PROPOSTA_EM_ANALISE,12,S-B,FASE 2,proposta em analise,D3,condicional; exige desenho temporal
+PROPOSTA_EM_COMPLEMENTACAO,13,S-B,FASE 2,proposta em complementacao,D3,condicional; exige desenho temporal
+PROPOSTA_ENVIADA_ANALISE,11,S-A,FASE 2,proposta enviada para analise do concedente,D2,condicional; exige desenho temporal
+PROPOSTA_REJEITADA_IMPEDIMENTO_TECNICO,16,S-B,FASE 2,proposta rejeitada por impedimento tecnico,D3,condicional; exige desenho temporal
+PROPOSTA_REPROVADA,17,S-B,FASE 2,proposta reprovada; evento terminal pre-celebracao,D3,condicional; exige desenho temporal

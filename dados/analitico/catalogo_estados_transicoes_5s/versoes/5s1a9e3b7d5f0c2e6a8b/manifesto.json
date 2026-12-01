@@ -1,0 +1,182 @@
+{
+  "stage": "5S",
+  "version": "5s1a9e3b7d5f0c2e6a8b",
+  "source_versions": {
+    "5L": "5l1a9e3b7d5f0c2e6a8b",
+    "5M": "5m1a9e3b7d5f0c2e6a8b",
+    "5N": "5n1a9e3b7d5f0c2e6a8b",
+    "5R": "5r1a9e3b7d5f0c2e6a8b"
+  },
+  "population_total": 5601,
+  "municipalities": 223,
+  "state_count": 29,
+  "states": [
+    "AGUARDANDO_PRESTACAO_CONTAS",
+    "ASSINADA",
+    "ASSINATURA_PENDENTE_REGISTRO_TV_SIAFI",
+    "CONVENIO_ANULADO",
+    "CONVENIO_RESCINDIDO",
+    "EM_EXECUCAO",
+    "INADIMPLENTE",
+    "PLANO_TRABALHO_APROVADO",
+    "PLANO_TRABALHO_COMPLEMENTADO_EM_ANALISE",
+    "PLANO_TRABALHO_COMPLEMENTADO_ENVIADO_ANALISE",
+    "PLANO_TRABALHO_EM_ANALISE",
+    "PLANO_TRABALHO_EM_COMPLEMENTACAO",
+    "PRESTACAO_CONTAS_APROVADA",
+    "PRESTACAO_CONTAS_APROVADA_COM_RESSALVAS",
+    "PRESTACAO_CONTAS_COMPROVADA_EM_ANALISE",
+    "PRESTACAO_CONTAS_CONCLUIDA",
+    "PRESTACAO_CONTAS_EM_ANALISE",
+    "PRESTACAO_CONTAS_EM_COMPLEMENTACAO",
+    "PRESTACAO_CONTAS_ENVIADA_ANALISE",
+    "PRESTACAO_CONTAS_REJEITADA",
+    "PROPOSTA_APROVADA_AGUARDANDO_PLANO_TRABALHO",
+    "PROPOSTA_CADASTRADA",
+    "PROPOSTA_COMPLEMENTADA_EM_ANALISE",
+    "PROPOSTA_COMPLEMENTADA_ENVIADA_ANALISE",
+    "PROPOSTA_EM_ANALISE",
+    "PROPOSTA_EM_COMPLEMENTACAO",
+    "PROPOSTA_ENVIADA_ANALISE",
+    "PROPOSTA_REJEITADA_IMPEDIMENTO_TECNICO",
+    "PROPOSTA_REPROVADA"
+  ],
+  "modalities": [
+    "CONTRATO DE REPASSE",
+    "CONVENIO",
+    "TERMO DE COMPROMISSO"
+  ],
+  "event_records": 154567,
+  "date_groups": 105076,
+  "raw_transition_reference_rows": 148966,
+  "same_day_ambiguous_reference_5l": 35018,
+  "same_day_distinct_states_reconstructed": 35018,
+  "same_day_same_state_reconstructed": 14473,
+  "same_state_repetitions_between_dates": 24381,
+  "same_state_repetition_group_rows": 33539,
+  "reconstructed_transition_counts": {
+    "ambiguous": 38794,
+    "effective": 36300,
+    "same_state_repetition": 33539
+  },
+  "effective_transitions": 36300,
+  "complete_durations": 36300,
+  "terminal_duration_rows": 4794,
+  "interrupted_ambiguity_duration_rows": 13495,
+  "interrupted_invalid_date_duration_rows": 0,
+  "ambiguous_duration_rows": 58943,
+  "duration_status_counts": {
+    "ambiguous": 58943,
+    "complete": 36300,
+    "interrompido_ambiguidade": 13495,
+    "sem_saida_observada": 4794
+  },
+  "training_executed": false,
+  "new_downloads": false,
+  "new_dependencies": false,
+  "git_operations": false,
+  "previous_packages_modified": false,
+  "operational_state_selection": false,
+  "risk_indicator_created": false,
+  "target_redefined": false,
+  "pit_claim": "não aplicável; histórico administrativo descritivo",
+  "source_integrity": {
+    "event_log_5l": {
+      "path": "dados\\analitico\\auditoria_populacional_transicoes_5l\\versoes\\5l1a9e3b7d5f0c2e6a8b\\event_log_populacional.parquet",
+      "sha256": "dfad0f09059e43a489fbf55be0642b31dd03bb1640919607e5942f5f040b2ed2",
+      "bytes": 1852056
+    },
+    "transition_reference_5l": {
+      "path": "dados\\analitico\\auditoria_populacional_transicoes_5l\\versoes\\5l1a9e3b7d5f0c2e6a8b\\transicoes_observadas.parquet",
+      "sha256": "913d608dae44249b6091681a54b52ef2789c2b2866066d04c161b61ca693c6fa",
+      "bytes": 1016405
+    },
+    "inventory_5m": {
+      "path": "dados\\analitico\\avaliacao_eventos_administrativos_5m\\versoes\\5m1a9e3b7d5f0c2e6a8b\\inventario_29_estados.csv",
+      "sha256": "93c976f437dc942efeb32d8d4cb3a12242d83c2778a70cf4b5a092a1cee20684",
+      "bytes": 18414
+    },
+    "semantic_5m": {
+      "path": "dados\\analitico\\avaliacao_eventos_administrativos_5m\\versoes\\5m1a9e3b7d5f0c2e6a8b\\dicionario_semantico_validado.csv",
+      "sha256": "a99af8f92aa5b6f711d4a747c912dc43d0a960e8ad6d3caa471a473908d901ea",
+      "bytes": 3632
+    },
+    "phases_5m": {
+      "path": "dados\\analitico\\avaliacao_eventos_administrativos_5m\\versoes\\5m1a9e3b7d5f0c2e6a8b\\classificacao_fases_administrativas.csv",
+      "sha256": "b166825efba5cea43b17ef8c346365541ba891314de28bcf4404b50eea82e42a",
+      "bytes": 2507
+    },
+    "durations_5n": {
+      "path": "dados\\analitico\\validacao_temporal_em_execucao_5n\\versoes\\5n1a9e3b7d5f0c2e6a8b\\auditoria_duracoes_execucao.csv",
+      "sha256": "7eb3c9f7dd9f7d237e427dd03b80db98a9680ce69d373d856c161e790356886c",
+      "bytes": 755437
+    },
+    "divergences_5n": {
+      "path": "dados\\analitico\\validacao_temporal_em_execucao_5n\\versoes\\5n1a9e3b7d5f0c2e6a8b\\classificacao_divergencias_datas.csv",
+      "sha256": "7194b21d9e388a4615c33ea21dbc1bd27ee940ec01e8f2fe784082a4ddabbafc",
+      "bytes": 139129
+    }
+  },
+  "source_reconciliation": [
+    {
+      "auditoria": "5L_transicoes_seis_campos",
+      "n_fonte": 148966,
+      "n_reconstruido": 148966,
+      "n_correspondencias": 148966,
+      "n_nao_correspondentes": 0,
+      "n_chaves_duplicadas_fonte": 0,
+      "status": "conferido",
+      "observacao": "comparação por instrumento, ordem, datas e estados; source_row não decide estados distintos"
+    },
+    {
+      "auditoria": "5M_inventario",
+      "n_fonte": 29,
+      "n_reconstruido": 29,
+      "n_correspondencias": 29,
+      "n_nao_correspondentes": 0,
+      "n_chaves_duplicadas_fonte": 0,
+      "status": "conferido",
+      "observacao": "junção por nome original do estado"
+    },
+    {
+      "auditoria": "5M_semantica",
+      "n_fonte": 29,
+      "n_reconstruido": 29,
+      "n_correspondencias": 29,
+      "n_nao_correspondentes": 0,
+      "n_chaves_duplicadas_fonte": 0,
+      "status": "conferido",
+      "observacao": "junção por nome original do estado"
+    },
+    {
+      "auditoria": "5M_fases",
+      "n_fonte": 29,
+      "n_reconstruido": 29,
+      "n_correspondencias": 29,
+      "n_nao_correspondentes": 0,
+      "n_chaves_duplicadas_fonte": 0,
+      "status": "conferido",
+      "observacao": "junção por nome original do estado"
+    },
+    {
+      "auditoria": "5N_auditoria_duracoes",
+      "n_fonte": 4706,
+      "n_reconstruido": 5601,
+      "n_correspondencias": 4706,
+      "n_nao_correspondentes": 0,
+      "n_chaves_duplicadas_fonte": 0,
+      "status": "conferido",
+      "observacao": "contexto temporal 5N; não define semântica dos estados"
+    },
+    {
+      "auditoria": "5N_divergencias_datas",
+      "n_fonte": 554,
+      "n_reconstruido": 5601,
+      "n_correspondencias": 554,
+      "n_nao_correspondentes": 0,
+      "n_chaves_duplicadas_fonte": 0,
+      "status": "conferido",
+      "observacao": "contexto temporal 5N; não define semântica dos estados"
+    }
+  ]
+}

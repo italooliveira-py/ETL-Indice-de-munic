@@ -1,0 +1,53 @@
+{
+  "etapa": "5F",
+  "version": "5f1a9e3b7d5f0c2e6a8b",
+  "audit_date": "2026-11-27",
+  "execution_timestamp": "2026-11-27T09:41:50.657384-03:00",
+  "read_only": true,
+  "training_executed": false,
+  "predictive_metrics_calculated": false,
+  "new_collection": false,
+  "git_operations": false,
+  "territorial_scope": "Paraiba; local files only",
+  "new_cohort": {
+    "rows": 242,
+    "years": {"2024": 242},
+    "municipalities": 122,
+    "unique_ids": 242
+  },
+  "maturity": {
+    "logical_mature": 242,
+    "documented_outcome": 1,
+    "classification_A": 1,
+    "classification_B": 241,
+    "classification_C": 0,
+    "classification_D": 0
+  },
+  "id_overlap_with_e06_mature": 0,
+  "id_overlap_with_5e_predictions": 0,
+  "decision": "VIAVEL_CONDICIONADA",
+  "source_manifests": {
+    "dados/analitico/pacote_final_modelagem_e06/versoes/4h1a7c9e3b5d0f2e6a8c/audit/manifesto.json": "d015a9eb055b9df53c34c33b8525026e5ff02d496ea005e5408130fb23ff2d7f",
+    "dados/analitico/integracao_multibase_5c/versoes/5c1a9e3b7d5f0c2e6a8b/manifesto.json": "934ddd200b33ec18c98e8b3eec3fc46a08598331dd369e5b1441462b7cf13981",
+    "dados/analitico/experimentos_multibase_5e/versoes/5e1b9e3b7d5f0c2e6a8b/manifesto.json": "4afb4a6d1053b5798ce931bf6223f301fc2256b36bd6f9eac476d90a4322768b",
+    "dados/analitico/sintese_resultados_5e1/versoes/5e1a9e3b7d5f0c2e6a8b/manifesto.json": "1fe7ea9abbbcc9fbab042ac34ade0fed8b3c8fc0309d66d0010101182570bfce"
+  },
+  "artifacts": [
+    "inventario_nova_coorte.csv",
+    "auditoria_censurados.csv",
+    "auditoria_maturidade.csv",
+    "cobertura_preditores.csv",
+    "cobertura_tse.csv",
+    "cobertura_fiscal.csv",
+    "comparacao_ids_historicos.csv",
+    "diagnostico_modalidades_novas.csv",
+    "inventario_modelos_5e.csv",
+    "viabilidade_validacao_independente.csv",
+    "PLANO_VALIDACAO_5G.md",
+    "RELATORIO_ETAPA5F_VIABILIDADE_TEMPORAL.md",
+    "CHECKPOINT_CONTINUIDADE_ETL_INDICE_MUNICIPAL_ETAPA5F.md",
+    "manifesto.json",
+    "checksums.sha256"
+  ],
+  "publication_note": "Copia de continuidade com chaves relativas. O manifesto original e seu checksum permanecem preservados no pacote 5F; esta copia nao substitui o artefato cientifico congelado."
+}

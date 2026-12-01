@@ -1,0 +1,25 @@
+{
+  "etapa": "4T",
+  "version": "4t1a7c9e3b5d0f2e6a8c",
+  "training_executed": false,
+  "territorial_scope": "Paraíba",
+  "e06_modified": false,
+  "siconfi": {
+    "amostras_arquivos": 4,
+    "registros_extrato": 155,
+    "status_re": 8,
+    "primeira_homologacao_recuperada": false,
+    "valores_historicos_recuperados": false,
+    "classificacao": "C/D"
+  },
+  "capag_resources": 16,
+  "capag_revisions_catalogadas": 2,
+  "recalibration": "not_supported",
+  "source_hashes": {
+    "dados/analitico/reconciliacao_cobertura_fiscal/versoes/4s1c9e3b5d0f2e6a8c/cobertura_recalculada.csv": "6513a6f6c5cac41abe3fecd1f961466b77bcc8facb61c5aacd38705ea5deefa7",
+    "dados/analitico/calibracao_defasagens/versoes/4k1a7c9e3b5d0f2e6a8c/defasagens_observadas.parquet": "d4202edb83042e00119b22acec97e90bc50da243feb8a9fc8613360c1d227df4",
+    "dados/analitico/pacote_final_modelagem_e06/versoes/4h1a7c9e3b5d0f2e6a8c/data/train.parquet": "2db3a39490c969be59fb567899076a744d5df7dbb85f907efdcc6e0ce9ffe2a4",
+    "dados/analitico/pacote_final_modelagem_e06/versoes/4h1a7c9e3b5d0f2e6a8c/data/validation.parquet": "7daa8bee194fb94af9d558223be096d9eca864f991e462ee0070c53db040fd80",
+    "dados/analitico/pacote_final_modelagem_e06/versoes/4h1a7c9e3b5d0f2e6a8c/data/test.parquet": "a04bb175471352becc7b107a90a46fe740942ba8a91de951621547470c05f3b5"
+  }
+}

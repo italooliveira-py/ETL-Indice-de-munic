@@ -1,0 +1,16 @@
+{
+  "etapa": "4M",
+  "version": "4m1a7c9e3b5d0f2e6a8c",
+  "matrices_audited": 3,
+  "rows_reference": 5359,
+  "municipios_reference": 223,
+  "training_executed": false,
+  "e06_modified": false,
+  "source_hashes": {
+    "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_referencia_transferegov.parquet": "9c6e3300c99e2765ffc435d01b2322c75dcd7a9ae0065cda22ccdcfa410f684e",
+    "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_experimental_S1.parquet": "104138ad97f0c1269ec3703f8612305f1b89a895e50574253758fe15fa65b99a",
+    "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_experimental_S2.parquet": "64ef439bbd0864aad2a166d5103146f8970f2404ae199cbf8550d71b3a862652",
+    "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_experimental_S3.parquet": "3dee60c86831106a322709b61775fefa2d48cc96d808dde079d19c9f683be5a2",
+    "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\metadados_elegibilidade.parquet": "408b02a306348a4e6c0af249fed417cf5765124c2a5ac83c1ce652fc74616c96"
+  }
+}

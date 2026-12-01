@@ -1,0 +1,14 @@
+variavel,fonte,dtype,classe,risco_vazamento,motivo
+nr_convenio,Transferegov contrato,string,A,baixo,metadata ou controle temporal
+codigo_ibge,Transferegov contrato,string,A,baixo,metadata ou controle temporal
+data_assinatura,Transferegov contrato,datetime64[ns],A,baixo,metadata ou controle temporal
+data_previsao,Transferegov contrato,datetime64[ns],A,baixo,metadata ou controle temporal
+split,Transferegov contrato,object,A,baixo,metadata ou controle temporal
+ano_origem,Transferegov temporal,int32,A,baixo,histórico anterior à previsão
+modalidade,Transferegov temporal,object,A,baixo,histórico anterior à previsão
+historico_instrumentos_maduros,Transferegov temporal,int64,A,baixo,histórico anterior à previsão
+historico_atrasados,Transferegov temporal,int64,A,baixo,histórico anterior à previsão
+historico_eventos_financeiros,Transferegov temporal,int64,A,baixo,histórico anterior à previsão
+historico_valor_desembolsado,Transferegov temporal,float64,A,baixo,histórico anterior à previsão
+y_1_sem_desembolso_365,contrato temporal,boolean,C,alto,alvo ou informação pós-origem
+capag_classificacao,CAPAG oficial,string,B,médio,cobertura restrita; disponibilidade não conjunta

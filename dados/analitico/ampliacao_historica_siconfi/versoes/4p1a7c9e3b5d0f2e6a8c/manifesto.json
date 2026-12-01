@@ -1,0 +1,16 @@
+{
+  "etapa": "4P",
+  "version": "4p1a7c9e3b5d0f2e6a8c",
+  "municipios_prioritarios": 204,
+  "exercicios": [
+    2017,
+    2018
+  ],
+  "consultas": 408,
+  "http_200": 408,
+  "itens_brutos": 280991,
+  "valores_normalizados": 407,
+  "training_executed": false,
+  "e06_modified": false,
+  "source": "https://apidatalake.tesouro.gov.br/ords/cdwhprd/siconfi/tt/dca"
+}

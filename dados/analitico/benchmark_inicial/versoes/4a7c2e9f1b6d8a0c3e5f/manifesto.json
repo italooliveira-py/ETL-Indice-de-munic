@@ -1,0 +1,29 @@
+{
+  "dependencias": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "scikit_learn": "1.9.1"
+  },
+  "fontes_excluidas": [
+    "SICONFI",
+    "Indice Fiscal",
+    "emendas",
+    "IBGE MUNIC"
+  ],
+  "hashes": {
+    "amostra_capag_ids.csv": "7eee97fa045ceeb61c3b003e808ef8d2e9f7ea902e6f8af4fe738352640697d4",
+    "amostra_completa_ids.csv": "ac2bb4fbcd94f43fc0a6b21036374a37b0a87b2bd4134b973b0780821f304a6b",
+    "config_experimento.json": "6af78a6bea6019223fabe9996956d02d24847ea682ea48e73a2cdb4cfad3bbea",
+    "diagnostico_gate.json": "91df47e94ab769dbf2765647f6281cf3c4e61975e8370f41f5aa70e6f0d3ada9",
+    "dicionario_variaveis.csv": "fe8af68ea278bdf30ccb4530eb4bd3227178e1f4cc324677054bc5c0ef0ae088",
+    "interpretacoes_modelos.csv": "30941cdd0db87e625904e7e43a03ae1d1a13bb2d00be4a7af08dd2b26d0ba229",
+    "metricas.csv": "041a8bf851ff42276a567f09316375b41b6d2a0ff1dbd3f881c450d9c5967c38",
+    "particoes.json": "56c133c7b965c88bbfbadfa20a68000688c8be3fb6647d1a646f38aceb28497d",
+    "predicoes_fora_amostra.parquet": "c0c2ddc8fb0c9f6d42adc51fb67cdf76db37106220568d56387f9ed89a3dbd3f"
+  },
+  "schema": "benchmark_inicial.v1",
+  "seed": 42,
+  "sem_treinamento_producao": true,
+  "versao": "4a7c2e9f1b6d8a0c3e5f"
+}

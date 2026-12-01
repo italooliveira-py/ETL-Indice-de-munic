@@ -1,0 +1,44 @@
+{
+  "stage": "5J",
+  "version": "5j1a9e3b7d5f0c2e6a8b",
+  "source_versions": {
+    "E06": "4h1a7c9e3b5d0f2e6a8c",
+    "5F1": "5f1b9e3b7d5f0c2e6a8b",
+    "5H": "5h1a9e3b7d5f0c2e6a8b",
+    "5I": "5i1a9e3b7d5f0c2e6a8b"
+  },
+  "territory": "Paraiba only",
+  "pilot_instruments": 20,
+  "pilot_results": {
+    "P-A": 0,
+    "P-B": 0,
+    "P-C": 15,
+    "P-D": 5,
+    "P-E": 0
+  },
+  "new_directed_queries": 15,
+  "pilot_log_rows": 20,
+  "partnership_records_recovered": 0,
+  "historical_admin_events_validated": 0,
+  "positive_financial_events_inherited": 202,
+  "valid_censoring": 0,
+  "gates": {
+    "J1": "C",
+    "J2": "C",
+    "J3": "C",
+    "J4": {
+      "A": "V2",
+      "B": "V2",
+      "C": "V3",
+      "D": "V3",
+      "E": "V3"
+    }
+  },
+  "training": false,
+  "predictive_metrics": false,
+  "new_dependencies": false,
+  "git_operations": false,
+  "previous_packages_modified": false,
+  "mass_collection": false,
+  "status": "historical administrative linkage not proven"
+}

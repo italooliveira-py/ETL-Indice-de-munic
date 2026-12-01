@@ -1,0 +1,14 @@
+{
+  "hashes": {
+    "auditoria_identificadores.csv": "91e318e7d85073e32b875a24c1a36262b82c000101d2d0d85f925cfaadc2ebea",
+    "cenarios_temporais.csv": "80491b60481d12d3943ede2cb09a5f43c758cc8ac1d628bdb690b4ab788d3525",
+    "cobertura_capag_coorte.csv": "18584d041f5a4caead6813fa49ad3cbe245739098a311da22786e045595179d0",
+    "coortes_expandidas.csv": "1b6c7562ecbaf9c0ea274595eed0436ca052eff0382b7c6b359318441ffc52f8",
+    "coortes_snapshot.csv": "269dc30648cddab84eb5f1d4ae5352754c43c63163122d1384aeeb978a761622",
+    "recomendacao_app_descritivo.json": "cddffc8e26f8db3c08e2226441359fcfcbc0c66e5cac254a5f3716d7f564db39",
+    "reproducao_4a.csv": "4b1f39065a2fe8a9763a41a3e04d9b6e4c6b8affc79904e4c8589d9dddd63fcd",
+    "viabilidade_modelos.json": "49f68c30c0a20fbc0babd2124c16c1df35ddc9fea87c4cbca20af865beba7d69"
+  },
+  "schema": "auditoria_benchmark.v1",
+  "sem_treinamento": true
+}

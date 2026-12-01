@@ -1,0 +1,29 @@
+{
+  "stage": "5H",
+  "version": "5h1a9e3b7d5f0c2e6a8b",
+  "source_versions": {
+    "E06": "4h1a7c9e3b5d0f2e6a8c",
+    "5F1": "5f1b9e3b7d5f0c2e6a8b",
+    "events": "95534890b62018db9922"
+  },
+  "instrument_count": 242,
+  "municipalities": 122,
+  "financial_event_rows": 202,
+  "instruments_with_first_financial_event": 154,
+  "derived_classes": {
+    "L1_CONDICIONAL_REVISAR": 124,
+    "L2_PENDENTE": 88,
+    "L0_EVENTO_OBSERVADO": 30
+  },
+  "documentary_valid_censoring": 0,
+  "historical_situation_events_with_reliable_date": 0,
+  "training_executed": false,
+  "predictions_produced": false,
+  "predictive_metrics_calculated": false,
+  "new_mass_collection": false,
+  "git_operations": false,
+  "previous_versions_modified": false,
+  "decision": "reformulation_supported_as_scientific_planning; target_A_V2; target_B_V2; target_C_V4; target_D_V4; target_E_V3",
+  "tc_d_count": 114,
+  "artifacts_are_derived": true
+}

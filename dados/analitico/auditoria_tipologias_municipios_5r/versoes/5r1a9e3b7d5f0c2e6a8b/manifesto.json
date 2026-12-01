@@ -1,0 +1,75 @@
+{
+  "stage": "5R",
+  "version": "5r1a9e3b7d5f0c2e6a8b",
+  "source_versions": {
+    "E06": "4h1a7c9e3b5d0f2e6a8c",
+    "5P": "5p1a9e3b7d5f0c2e6a8b",
+    "5Q": "5q1a9e3b7d5f0c2e6a8b"
+  },
+  "population_original": 5601,
+  "population_5p_main": 4242,
+  "partitions_5p": {
+    "train": 2700,
+    "validation": 947,
+    "test": 595
+  },
+  "population_5q_effective": 4242,
+  "municipios": 223,
+  "modalidades": [
+    "CONTRATO DE REPASSE",
+    "CONVENIO",
+    "TERMO DE COMPROMISSO"
+  ],
+  "typologies": {
+    "T9": 5601
+  },
+  "gates": {
+    "R1": {
+      "status": "PARCIAL",
+      "evidence": "3 modalidades inventariadas; 2 atingem pelo menos 30 instrumentos elegíveis 5P.",
+      "limitation": "A cobertura de modalidades sem suporte não sustenta comparação equivalente."
+    },
+    "R2": {
+      "status": "FAIL",
+      "evidence": "0 instrumentos receberam T1-T8 de regras explícitas; 5601 permanecem T9.",
+      "limitation": "T9 domina quando não há objeto textual; revisão humana continua necessária."
+    },
+    "R3": {
+      "status": "PARCIAL",
+      "evidence": "223 municípios; fração com pelo menos cinco elegíveis=1.000; razão máximo/mínimo=17.0.",
+      "limitation": "Concentração municipal impede estimativas independentes uniformes."
+    },
+    "R4": {
+      "status": "PARCIAL",
+      "evidence": "IDs de validação/teste 5Q reconciliados com 5P; disponibilidade PIT de históricos e contratos não foi comprovada.",
+      "limitation": "Ordem temporal por ocorrência não equivale a snapshot PIT."
+    },
+    "R5": {
+      "status": "PARCIAL",
+      "evidence": "Integridade das fontes=aprovada; comparações descritivas são possíveis quando há suporte.",
+      "limitation": "Segmentação preditiva permanece condicionada a tipologia e PIT."
+    }
+  },
+  "decision_final": "Caminho B",
+  "training_executed": false,
+  "new_downloads": false,
+  "new_dependencies": false,
+  "git_operations": false,
+  "previous_packages_modified": false,
+  "pit_comprovada": false,
+  "module_independent_of_fiscal_panel": true,
+  "source_integrity": {
+    "E06": {
+      "checksums_exists": true,
+      "mismatches": []
+    },
+    "5P": {
+      "checksums_exists": true,
+      "mismatches": []
+    },
+    "5Q": {
+      "checksums_exists": true,
+      "mismatches": []
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "stage": "5K",
+  "version": "5k1a9e3b7d5f0c2e6a8b",
+  "source_versions": {
+    "E06": "4h1a7c9e3b5d0f2e6a8c",
+    "5F1": "5f1b9e3b7d5f0c2e6a8b",
+    "5H": "5h1a9e3b7d5f0c2e6a8b",
+    "5I": "5i1a9e3b7d5f0c2e6a8b",
+    "5J": "5j1a9e3b7d5f0c2e6a8b"
+  },
+  "territory": "Paraiba only",
+  "pilot_instruments": 20,
+  "history_rows_read": 9111714,
+  "history_instruments_found": 20,
+  "history_multi_dated": 20,
+  "history_transitions": 329,
+  "positive_transitions_validated": 0,
+  "local_financial_events_reconciled": 202,
+  "official_financial_pilot_rows": 26,
+  "valid_censoring": 0,
+  "schedule_pilot_rows": 115,
+  "valid_schedule_comparisons": 0,
+  "objectives": {
+    "A": "conditional_for_descriptive_blocked_for_population_modeling",
+    "B": "conditional",
+    "C": "conditional_positive_events_only",
+    "D": "blocked"
+  },
+  "scientific_path": 2,
+  "training": false,
+  "predictive_metrics": false,
+  "new_dependencies": false,
+  "git_operations": false,
+  "previous_packages_modified": false,
+  "mass_collection": false,
+  "raw_files_preserved": true,
+  "transition_rows_emitted": 406
+}

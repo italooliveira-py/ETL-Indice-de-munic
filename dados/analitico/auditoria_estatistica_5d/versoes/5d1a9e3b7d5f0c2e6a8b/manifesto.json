@@ -1,0 +1,34 @@
+{
+  "etapa": "5D",
+  "versao": "5d1a9e3b7d5f0c2e6a8b",
+  "tipo": "auditoria_estatistica_pre_treinamento",
+  "populacao": {
+    "instrumentos": 5359,
+    "treino": 3711,
+    "validacao": 1023,
+    "teste": 625,
+    "censurados": 242,
+    "municipios": 223
+  },
+  "matrizes_auditadas": 16,
+  "contratos": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7"
+  ],
+  "fontes": {
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\contratos\\populacoes_comuns.csv": "c0015979938c270076db9c75e7bb4fd1dcafeef53b7010cd1c84fdbdd1287699",
+    "dados\\analitico\\integracao_multibase_5c\\versoes\\5c1a9e3b7d5f0c2e6a8b\\auditoria\\integridade_fontes.json": "7254ab7ba3a2632a47fda0babd9c91349e1e0a813574e8b4a26563ff940a1455"
+  },
+  "treinamento_executado": false,
+  "novas_coletas": false,
+  "operacoes_git": false,
+  "artefatos_origem_modificados": false,
+  "pytest": "nao_executado; modulo ausente",
+  "decisao": "M0 referencia; M1/M2/M5 condicionados; M3/M4/M6/M7 exploratorios"
+}

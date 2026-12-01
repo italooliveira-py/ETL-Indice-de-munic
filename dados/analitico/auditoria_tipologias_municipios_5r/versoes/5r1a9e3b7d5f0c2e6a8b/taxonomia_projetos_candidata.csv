@@ -1,0 +1,10 @@
+﻿codigo,categoria,n_instrumentos,regra
+T1,Obras e infraestrutura,0,campo textual e termos explícitos
+T2,"Aquisição de máquinas, equipamentos e bens permanentes",0,campo textual e termos explícitos
+T3,"Capacitação, treinamento e formação",0,campo textual e termos explícitos
+T4,Prestação de serviços e apoio técnico,0,campo textual e termos explícitos
+T5,Eventos e atividades institucionais,0,campo textual e termos explícitos
+T6,"Desenvolvimento social, produtivo ou territorial",0,campo textual e termos explícitos
+T7,Projetos mistos,0,campo textual e termos explícitos
+T8,Outros objetos identificáveis,0,campo textual e termos explícitos
+T9,Indeterminado,5601,ausência de campo textual explícito

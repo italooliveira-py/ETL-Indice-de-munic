@@ -1,0 +1,4 @@
+modalidade,n_intervalos_completos,duracao_media_dias,duracao_mediana_dias,duracao_p25_dias,duracao_p75_dias,duracao_p90_dias,duracao_minima_dias,duracao_maxima_dias,observacao
+CONTRATO DE REPASSE,24019,228.96452808193513,39.0,6.0,340.0,719.0,1.0,3527.0,estatística descritiva; suporte não implica comparabilidade causal
+CONVENIO,11866,257.8665093544581,44.0,7.0,337.75,822.5,1.0,4344.0,estatística descritiva; suporte não implica comparabilidade causal
+TERMO DE COMPROMISSO,415,187.89156626506025,12.0,3.0,127.0,526.0,1.0,3389.0,estatística descritiva; suporte não implica comparabilidade causal

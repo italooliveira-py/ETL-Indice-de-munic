@@ -1,0 +1,6 @@
+﻿gate,status,evidence,limitation
+R1,PARCIAL,3 modalidades inventariadas; 2 atingem pelo menos 30 instrumentos elegíveis 5P.,A cobertura de modalidades sem suporte não sustenta comparação equivalente.
+R2,FAIL,0 instrumentos receberam T1-T8 de regras explícitas; 5601 permanecem T9.,T9 domina quando não há objeto textual; revisão humana continua necessária.
+R3,PARCIAL,223 municípios; fração com pelo menos cinco elegíveis=1.000; razão máximo/mínimo=17.0.,Concentração municipal impede estimativas independentes uniformes.
+R4,PARCIAL,IDs de validação/teste 5Q reconciliados com 5P; disponibilidade PIT de históricos e contratos não foi comprovada.,Ordem temporal por ocorrência não equivale a snapshot PIT.
+R5,PARCIAL,Integridade das fontes=aprovada; comparações descritivas são possíveis quando há suporte.,Segmentação preditiva permanece condicionada a tipologia e PIT.

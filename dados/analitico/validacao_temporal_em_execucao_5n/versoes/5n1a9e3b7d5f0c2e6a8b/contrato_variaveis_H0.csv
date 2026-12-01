@@ -1,0 +1,15 @@
+﻿variavel,tipo,existe_no_E06,classificacao_PIT,justificativa,admissivel_no_H0,cobertura
+modalidade,categoria,True,PIT-A,registrada na origem do instrumento,True,5601
+codigo_ibge,identificador municipal,True,PIT-A,"presente no E06; identificador, nao preditor automatico",True,5601
+ano_origem,ano,True,PIT-A,ano da assinatura,True,5601
+valor_global_assinatura,monetario,True,PIT-B,campo original da assinatura; falta snapshot independente,True,5601
+data_assinatura,data,True,PIT-A,marco de previsao/endpoint; proibida como preditor de A,False,5601
+data_previsao,data,True,PIT-E,metadata sem prova de disponibilidade independente,False,5601
+historico_instrumentos_maduros,contagem,True,PIT-B,"historico congelado declarado no E06, sem snapshot externo",True,5601
+historico_atrasados,contagem,True,PIT-B,"historico congelado declarado no E06, sem snapshot externo",True,5601
+historico_eventos_financeiros,contagem,True,PIT-B,"historico congelado declarado no E06, sem snapshot externo",True,5601
+historico_valor_desembolsado,monetario,True,PIT-B,"historico anterior declarado no E06, sem snapshot externo",True,5601
+capag,indicador municipal,False,PIT-E,nao presente na matriz E06 desta etapa; fonte anterior nao reintegrada,False,0
+siconfi,indicador municipal,False,PIT-E,nao presente na matriz E06 desta etapa; fonte anterior nao reintegrada,False,0
+tse,indicador municipal,False,PIT-E,nao presente na matriz E06 desta etapa; fonte anterior nao reintegrada,False,0
+pncp,indicador municipal,False,PIT-E,nao presente na matriz E06 desta etapa; fonte anterior nao reintegrada,False,0

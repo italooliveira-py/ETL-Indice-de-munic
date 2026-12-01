@@ -1,0 +1,2 @@
+﻿comparacao,modelo,mae_s0,mae_s4_log,delta_mae,interpretacao
+S4_log_vs_S0,RandomForest,185.21366897320104,171.30266667735745,-13.911002295843588,ganho

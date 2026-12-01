@@ -1,0 +1,51 @@
+{
+  "etapa": "5E",
+  "version": "5e1b9e3b7d5f0c2e6a8b",
+  "protocol_sha256": "edd261dc33b4044a70db15b712f0356353e3b875a47a7bf5caebe3012fa518c7",
+  "training_executed": true,
+  "experiments_main": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5_C5a",
+    "E6_C5b"
+  ],
+  "experiments_sensitivity": [
+    "S-E1-S1",
+    "S-E2-S1",
+    "S-E3-S1",
+    "S-E4-S1",
+    "S-E1-S2",
+    "S-E2-S2",
+    "S-E3-S2",
+    "S-E4-S2",
+    "S-E1-S3",
+    "S-E2-S3",
+    "S-E3-S3",
+    "S-E4-S3"
+  ],
+  "algorithms": [
+    "logistic",
+    "random_forest"
+  ],
+  "seeds": [
+    42,
+    2025
+  ],
+  "total_fits": 144,
+  "population": {
+    "rows": 5359,
+    "municipios": 223,
+    "train": 3711,
+    "validation": 1023,
+    "test": 625,
+    "censored": 242
+  },
+  "test_reused": true,
+  "production_model": null,
+  "sources_preserved": true,
+  "git_operations": false,
+  "dependencies_installed": false,
+  "siconfi_status": "sensitivity_non_pit"
+}

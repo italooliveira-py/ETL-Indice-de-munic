@@ -1,0 +1,15 @@
+{
+  "version": "5e1b9e3b7d5f0c2e6a8b",
+  "sha256": "edd261dc33b4044a70db15b712f0356353e3b875a47a7bf5caebe3012fa518c7",
+  "frozen_before_training": true,
+  "seeds": [
+    42,
+    2025
+  ],
+  "algorithms": [
+    "logistic",
+    "random_forest"
+  ],
+  "total_fits": 144,
+  "siconfi_separate": true
+}

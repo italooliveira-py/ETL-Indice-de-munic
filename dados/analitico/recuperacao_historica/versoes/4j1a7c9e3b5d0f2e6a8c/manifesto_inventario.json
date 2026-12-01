@@ -1,0 +1,50 @@
+{
+  "etapa": "4J",
+  "version": "4j1a7c9e3b5d0f2e6a8c",
+  "training_executed": false,
+  "e06_modified": false,
+  "source_hashes": [
+    {
+      "path": "dados\\bruto\\capag_historica\\originais\\catalogo_recursos.csv",
+      "exists": true,
+      "sha256": "10311b81fbf99a8b864221a4caf5c16db38d9cc0e0494b60ed1c291c8e7d7060"
+    },
+    {
+      "path": "dados\\analitico\\fiscal_capag\\versoes\\04ecd89636b8fd9832d7\\capag_municipios_pb.parquet",
+      "exists": true,
+      "sha256": "8dcc9cbbb8bc71f732a5e88d7eee657588914d9f60f925567ad55c672c6930aa"
+    },
+    {
+      "path": "dados\\analitico\\benchmark_ampliado\\versoes\\4c5e7a1b3d9f0c2e6a8b\\instrumentos_maduros.parquet",
+      "exists": true,
+      "sha256": "0ef61d7f25c1a9d04a5ad816bd9f396e4745b2b32b41e39324c7fa154bcfe787"
+    },
+    {
+      "path": "dados\\analitico\\integracao_multibase\\versoes\\4g1c7e9a2b5d0f3e6a8c\\matriz_candidata.parquet",
+      "exists": false,
+      "sha256": ""
+    },
+    {
+      "path": "dados\\analitico\\pacote_final_modelagem_e06\\versoes\\4h1a7c9e3b5d0f2e6a8c\\manifesto.json",
+      "exists": false,
+      "sha256": ""
+    },
+    {
+      "path": "data\\reference\\tse_eleitoral\\esquemas_tse.json",
+      "exists": true,
+      "sha256": "719ca23896b22a4e472c1c7ff5604ae41d49ca3319df698f3b941e1920b04c88"
+    },
+    {
+      "path": "data\\reference\\tse_eleitoral\\evidencias_posse.csv",
+      "exists": true,
+      "sha256": "b7e9eacc7bda9786146c3044d90d24122eb722682fb56f3722fd1a6dc51c7783"
+    },
+    {
+      "path": "data\\reference\\tse_eleitoral\\situacao_totalizacao.json",
+      "exists": true,
+      "sha256": "ae02d4a37a228f7c3ecf65cbf509332555960fbde5133818c1e54ecf2eced72b"
+    }
+  ],
+  "capag_rows": 5566,
+  "capag_asof_rows": 0
+}

@@ -1,0 +1,17 @@
+{
+  "versao": "capag-historica-v0",
+  "fonte_catalogo": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=capag-municipios",
+  "recorte": "municipios_da_paraiba",
+  "data_corte_padrao": "2026-11-24",
+  "preservar_categorias": true,
+  "nao_converter_classificacoes_em_pontos": true,
+  "campos_componentes_candidatos": [
+    "divida_consolidada_bruta",
+    "divida_consolidada_liquida",
+    "receita_corrente_liquida",
+    "disponibilidades",
+    "restos_a_pagar",
+    "receita_corrente",
+    "despesa_corrente"
+  ]
+}

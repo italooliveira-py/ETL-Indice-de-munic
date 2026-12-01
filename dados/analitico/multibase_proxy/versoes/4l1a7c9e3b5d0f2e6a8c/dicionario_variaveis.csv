@@ -1,0 +1,11 @@
+variavel,fonte,nivel_padrao,tipo,ausencia_preservada
+proxy_receita_total_realizada,SICONFI,C,numérica,True
+proxy_despesa_total_liquidada,SICONFI,C,numérica,True
+proxy_caixa_equivalentes,SICONFI,C,numérica,True
+proxy_restos_pagar_total,SICONFI,C,numérica,True
+proxy_capag_classificacao,CAPAG,C,categórica/númerica,True
+proxy_endividamento_classificacao,CAPAG,C,categórica/númerica,True
+proxy_poupanca_corrente_classificacao,CAPAG,C,categórica/númerica,True
+proxy_liquidez_classificacao,CAPAG,C,categórica/númerica,True
+proxy_divida_consolidada_bruta,CAPAG,C,categórica/númerica,True
+proxy_receita_corrente_liquida,CAPAG,C,categórica/númerica,True

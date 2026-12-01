@@ -1,0 +1,13 @@
+contrato,cenario,split,ids,suporte,status
+F0,S1,train,3711,referencia Transferegov,referencia
+F1,S1,train,720,CAPAG,condicionado temporalmente
+F2,S1,train,898,SICONFI,condicionado; proxy sem publicação certificada
+F3,S1,train,718,CAPAG + SICONFI,condicionado; não treinável sem qualificação PIT
+F0,S2,train,3711,referencia Transferegov,referencia
+F1,S2,train,720,CAPAG,condicionado temporalmente
+F2,S2,train,896,SICONFI,condicionado; proxy sem publicação certificada
+F3,S2,train,716,CAPAG + SICONFI,condicionado; não treinável sem qualificação PIT
+F0,S3,train,3711,referencia Transferegov,referencia
+F1,S3,train,720,CAPAG,condicionado temporalmente
+F2,S3,train,890,SICONFI,condicionado; proxy sem publicação certificada
+F3,S3,train,716,CAPAG + SICONFI,condicionado; não treinável sem qualificação PIT

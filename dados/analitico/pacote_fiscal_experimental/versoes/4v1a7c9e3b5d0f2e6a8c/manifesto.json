@@ -1,0 +1,29 @@
+{
+  "etapa": "4V",
+  "version": "4v1a7c9e3b5d0f2e6a8c",
+  "decision": "PACOTE FISCAL EXPERIMENTAL RETROSPECTIVO — HOMOLOGAÇÃO CONDICIONADA",
+  "training_executed": false,
+  "git_operations": false,
+  "territorial_scope": "Paraíba",
+  "e06_preserved": true,
+  "sources_copied": false,
+  "matrices_modified": false,
+  "temporal_validity": "parcial",
+  "contracts": [
+    "F0",
+    "F1",
+    "F2",
+    "F3"
+  ],
+  "source_hashes": {
+    "matriz_fiscal_S1": "342526e3d3ebe1f109e26e9677dafd0d0a887fcabcf636d9098790dd5441d09f",
+    "matriz_fiscal_S2": "8dedb995485dbff3e1c457dde9743feb2db9242765656db46acb153c5f4fe19c",
+    "matriz_fiscal_S3": "259a100d901b677267879ab515508345fee7376de49de8025b14facd09a3fcfa",
+    "cobertura_4s1": "6513a6f6c5cac41abe3fecd1f961466b77bcc8facb61c5aacd38705ea5deefa7",
+    "evidencias_4u_manifesto": "f8e2c88c2909d0916bdfb82f91117710d826ec7bbbfd478020bdd136b464a506",
+    "e06_train": "2db3a39490c969be59fb567899076a744d5df7dbb85f907efdcc6e0ce9ffe2a4",
+    "e06_validation": "7daa8bee194fb94af9d558223be096d9eca864f991e462ee0070c53db040fd80",
+    "e06_test": "a04bb175471352becc7b107a90a46fe740942ba8a91de951621547470c05f3b5",
+    "e06_censored": "e9986dc2573cc0bca229ec7832ffdcb298d1014e808e52b8190e1cf904f8f161"
+  }
+}

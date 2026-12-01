@@ -1,0 +1,32 @@
+{
+  "fontes": {
+    "api": "/extrato_entregas",
+    "evidencia_local": "docs/evidencias/siconfi_extrato_entregas_pb_2020_2025.csv",
+    "poc": "dados/bruto/siconfi_temporal_poc/originais"
+  },
+  "hashes": {
+    "benchmark_M0.parquet": "2cb38bc901b6fd0aeff69b066104bc1b07082d726d155b33573469df8df06433",
+    "benchmark_M1.parquet": "2cb38bc901b6fd0aeff69b066104bc1b07082d726d155b33573469df8df06433",
+    "benchmark_M2.parquet": "7b478a480f02dd0784f0743e4cd431b92b9841bc86ecfa2577f15b6c2e34c39a",
+    "benchmark_M3.parquet": "d000c125bee7c52a8306c8c811f15cb34bc410540f1a834f10293efe848ec536",
+    "benchmark_M4.parquet": "d000c125bee7c52a8306c8c811f15cb34bc410540f1a834f10293efe848ec536",
+    "benchmark_M5.parquet": "d000c125bee7c52a8306c8c811f15cb34bc410540f1a834f10293efe848ec536",
+    "diagnostico_matrizes.csv": "487ec06007ccca9bc618690d9f344b5acfd7855e8e71bae29fd8ea0a6ea8f05f",
+    "dicionario_variaveis.csv": "a5f4a55604ed37cae6bd017dd5109965c6ad9198478ab4056d182b44e9ff294b",
+    "extrato_entregas_evidencia.csv": "b30ae926f5406a874264e105ca90cb109e1c4c3bb8d5a95a73c85377fae7c14d",
+    "instrumentos_siconfi_auditoria.parquet": "42a10310cfc72b29c898ec8c1e2838b9aff7d8dc0d2f48666925ddab55ea8ada",
+    "poc_declaracoes.csv": "9d3ce7e365b335e8bfb7a57872c83373b8db87465bc2e55e7befa4e5c6a804d7",
+    "proveniencia_fontes.json": "c36bf220927a521a1b06b7804f825cfd229554a2c616176ef301c530e3625e6b"
+  },
+  "matrizes": {
+    "M0": 3711,
+    "M1": 3711,
+    "M2": 720,
+    "M3": 0,
+    "M4": 0,
+    "M5": 0
+  },
+  "schema": "siconfi_temporal_auditoria.v1",
+  "sem_treinamento": true,
+  "versao": "3c7a1e2b4d6f8a9c0e12"
+}

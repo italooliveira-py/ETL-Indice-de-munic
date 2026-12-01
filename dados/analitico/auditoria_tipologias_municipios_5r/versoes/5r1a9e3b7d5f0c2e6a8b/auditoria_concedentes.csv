@@ -1,0 +1,2 @@
+﻿variavel,significado,tipo,cobertura,cobertura_percentual,n_distintos,n_nulos,classificacao_PIT,disponibilidade_PIT_comprovada,limitacao
+concedente,órgão/concedente registrado retrospectivamente,object,5601,100.0,13,0,PIT-B,False,cobertura observada não prova snapshot na assinatura

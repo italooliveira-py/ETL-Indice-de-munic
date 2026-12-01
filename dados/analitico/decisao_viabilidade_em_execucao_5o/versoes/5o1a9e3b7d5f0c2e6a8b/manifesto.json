@@ -1,0 +1,101 @@
+{
+  "stage": "5O",
+  "version": "5o1a9e3b7d5f0c2e6a8b",
+  "population_total": 5601,
+  "municipalities": 223,
+  "eligible_B1": 5368,
+  "valid_events": 4473,
+  "no_event_observed": 895,
+  "audited_895": true,
+  "observability_classes": {
+    "O2": 763,
+    "O4": 132
+  },
+  "terminal_counts": {
+    "T1": 323,
+    "T2": 450,
+    "T3": 0,
+    "T4": 0
+  },
+  "concurrent_or_terminal_instruments": 763,
+  "horizon_rows": 4,
+  "negative_valid_total": 0,
+  "valid_censoring": 0,
+  "h0_counts": {
+    "PIT-A": 4,
+    "PIT-B": 3,
+    "PIT-D": 1
+  },
+  "h0_a": [
+    "modalidade",
+    "codigo_ibge",
+    "ano_assinatura",
+    "tipo_instrumento"
+  ],
+  "h0_b": [
+    "orgao_concedente",
+    "valor_original_pactuado",
+    "prazo_vigencia_inicial"
+  ],
+  "h0_cd": [
+    "programa_acao_origem"
+  ],
+  "gates": {
+    "O1": "O1-C",
+    "O2": "O2-B",
+    "O3": "O3-B",
+    "O4": "O4-C",
+    "O5": "NO-GO"
+  },
+  "decision": "NO-GO",
+  "training": false,
+  "predictive_metrics": false,
+  "new_downloads": false,
+  "new_dependencies": false,
+  "git_operations": false,
+  "previous_packages_modified": false,
+  "source_integrity": {
+    "5K": {
+      "exists": true,
+      "files": 19,
+      "mismatches": 0,
+      "bad": []
+    },
+    "5L": {
+      "exists": true,
+      "files": 28,
+      "mismatches": 0,
+      "bad": []
+    },
+    "5M": {
+      "exists": true,
+      "files": 21,
+      "mismatches": 0,
+      "bad": []
+    },
+    "5N": {
+      "exists": true,
+      "files": 20,
+      "mismatches": 0,
+      "bad": []
+    },
+    "E06_verify": {
+      "status": "OK",
+      "rows": 5359,
+      "municipios": 223,
+      "target_nulls": 0,
+      "hash_mismatches": 0,
+      "training_executed": false
+    },
+    "E06_verify_script": "C:\\Users\\italo\\Downloads\\etl_risco_municipal__worktrees\\feature-transferegov-historico-execucao\\dados\\analitico\\pacote_final_modelagem_e06\\versoes\\4h1a7c9e3b5d0f2e6a8c\\verify_package.py"
+  },
+  "source_versions": {
+    "E06": "4h1a7c9e3b5d0f2e6a8c",
+    "5L": "5l1a9e3b7d5f0c2e6a8b",
+    "5M": "5m1a9e3b7d5f0c2e6a8b",
+    "5N": "5n1a9e3b7d5f0c2e6a8b"
+  },
+  "no_event_instruments": 895,
+  "events_before_signature": 218,
+  "events_simultaneous_signature": 15
+}

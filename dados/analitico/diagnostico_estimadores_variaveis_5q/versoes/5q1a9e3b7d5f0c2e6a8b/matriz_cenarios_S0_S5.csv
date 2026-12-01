@@ -1,0 +1,7 @@
+﻿cenario,objetivo,preditores,PIT,exploratorio,selecao_permitida
+S0,reprodução RF 5P,modalidade;codigo_ibge;ano_assinatura,PIT-A,False,True
+S1,algoritmos H0-A,modalidade;codigo_ibge;ano_assinatura,PIT-A,False,True
+S2,H0-A ampliado,modalidade;codigo_ibge;ano_assinatura;mes_assinatura;trimestre_assinatura,PIT-A,False,True
+S3,PIT-B exploratório,modalidade;codigo_ibge;ano_assinatura;mes_assinatura;trimestre_assinatura;valor_global_assinatura,PIT-B,True,False
+S4,alvo log1p,modalidade;codigo_ibge;ano_assinatura,PIT-A,False,True
+S5,estimador robusto Huber,modalidade;codigo_ibge;ano_assinatura,PIT-A,False,True

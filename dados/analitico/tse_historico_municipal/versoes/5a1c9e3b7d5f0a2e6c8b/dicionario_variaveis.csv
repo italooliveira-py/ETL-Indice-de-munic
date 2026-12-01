@@ -1,0 +1,12 @@
+variavel,familia,evidencia,transformacao,risco
+tse_ano_mandato,T0_calendario,C,ano da eleição anterior + 4,calendário oficial; não é resultado
+tse_ano_eleicao_municipal,T0_calendario,B,eleição ordinária anterior à assinatura,disponibilidade histórica do arquivo não comprovada
+tse_dias_desde_ultima_eleicao,T0_calendario,C,data assinatura - data eleição anterior,proxy temporal
+tse_dias_ate_proxima_eleicao_ordinaria_prevista,T0_calendario,C,data da próxima eleição ordinária prevista - assinatura,não usa suplementar futura
+tse_janela_pre_eleitoral,T0_calendario,C,até 180 dias antes da eleição prevista,regra documentada
+tse_janela_pos_eleitoral,T0_calendario,C,até 180 dias após a eleição anterior,regra documentada
+tse_alternancia_eleitoral,T1_resultado,B,eleitos sucessivos com candidato normalizado diferente,não implica alternância de gestão
+tse_continuidade_eleito,T1_resultado,B,mesmo candidato normalizado em eleições sucessivas,não implica posse/exercício
+tse_reeleicao_eleito,T1_resultado,B,continuidade do candidato eleito,identidade nominal
+tse_margem_votos_eleicao_anterior,T1_resultado,B,(vencedor - segundo)/total de votos válidos no turno decisivo,retotalização
+tse_quantidade_candidaturas_prefeito,T1_resultado,B,candidatos distintos no turno decisivo,retotalização

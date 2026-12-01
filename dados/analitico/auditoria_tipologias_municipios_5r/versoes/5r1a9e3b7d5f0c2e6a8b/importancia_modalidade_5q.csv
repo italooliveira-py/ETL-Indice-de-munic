@@ -1,0 +1,2 @@
+﻿variavel,importancia_media_neg_mae,desvio_padrao,modelo,particao,fonte,interpretacao
+modalidade,0.0013040315451007,0.0014866111641162,S4_RandomForest_log1p,validation,5Q importancia_variaveis.csv,importância por permutação em MAE negativo; não causal e não prova irrelevância

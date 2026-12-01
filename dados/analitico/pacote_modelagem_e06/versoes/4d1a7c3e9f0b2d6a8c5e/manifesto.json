@@ -1,0 +1,57 @@
+{
+  "hashes": {
+    "CONTRATO_DESFECHO.md": "09d041dd41ae906ce783ec3f043c696fda5b9516667961e928f743de0ec5e2f8",
+    "CONTRIBUICOES_EQUIPE.md": "6f7a42b6cd17f67d2e848ce4950fe6ead4ab5de57c437ae8d9ea6c483d7d9704",
+    "GUIA_MODELAGEM_E06.md": "2825563e3fe5c4ce9aaf7d60df1c05eae119a0bf006cdc54e414ea8dbb95a3ca",
+    "LIMITACOES.md": "2fb4e8b309b797fc95cadbe76b8c22a17e79adef25f8ec3ecc6a891bac299c94",
+    "METODOLOGIA_TEMPORAL.md": "108a6467909cebba357f97dd65583464f4b2d2fcf7579f550c72d5d81c7324af",
+    "README.md": "36a2f40a4274a969315294c589bcf4e045429f3dfded42a97215ec44e38e354b",
+    "audit_report.md": "81e6dbc3fca39c1ad73999adba502db22440792f59b4452a0f0f367fbec1ead4",
+    "capag_subset.parquet": "badbfd0dd9c8bf705abae528e6ecb0184b98dbe22f98b084d323e50afa223a43",
+    "data_dictionary.csv": "1019ae6e3f8d18c4fda6fb23d630a0f7a5ac8e50b6c78bbca3f38f4fcedf091b",
+    "excluded_censored.parquet": "e9986dc2573cc0bca229ec7832ffdcb298d1014e808e52b8190e1cf904f8f161",
+    "feature_eligibility.csv": "79dc970cadad48eceda0b69572c4d4e4f965806a038699ad84c347eef97afc3b",
+    "quality_report.json": "2c0b3fa84c590b809f49bdc30bdd1b84dfc8ab1c3af55c9137ce082f532be868",
+    "split_manifest.csv": "30a46dd3b6693a4e1773db3aa008791b33be826eed04c64259b2261440191422",
+    "test.parquet": "4c3638c4d8544f1de3d50570172ccae56361718b5e81e77cffe80ea2666eafea",
+    "train.parquet": "1bf13078aca9482cc917ebb803a6ce4e20a59ec0665cbdd822bd188a21660e99",
+    "validation.parquet": "230b5484a7fcdfdc955ecef27f512fc4baff62bbdfd7dc5092c53a7b8a6e091e"
+  },
+  "metadata": {
+    "counts": {
+      "capag_subset": 720,
+      "excluded_censored": 242,
+      "test": 625,
+      "train": 3711,
+      "validation": 1023
+    },
+    "main_features": [
+      "ano_origem",
+      "modalidade",
+      "historico_instrumentos_maduros",
+      "historico_atrasados",
+      "historico_eventos_financeiros",
+      "historico_valor_desembolsado"
+    ],
+    "package_version": "4d1a7c3e9f0b2d6a8c5e",
+    "publication_status": "partial_point_in_time_gate",
+    "source_package": "benchmark_ampliado/versoes/4c5e7a1b3d9f0c2e6a8b",
+    "target": "y_1_sem_desembolso_365",
+    "training_executed": false
+  },
+  "relative_paths_only": true,
+  "schema": "pacote_modelagem_e06.v1",
+  "source_versions": {
+    "auditoria_4b": "4b8d1e2f6a9c0b3e5d7f",
+    "auditoria_emendas": "9e2b93537bfd713d51f6",
+    "auditoria_siconfi": "3c7a1e2b4d6f8a9c0e12",
+    "benchmark_4a": "4a7c2e9f1b6d8a0c3e5f",
+    "benchmark_4c": "4c5e7a1b3d9f0c2e6a8b",
+    "capag_siconfi": "04ecd89636b8fd9832d7",
+    "execucao_emendas": "d545c0e8c00c957e2763",
+    "experimento": "f8a9894666b48088ba77",
+    "reconciliacao": "3b9f4c1e7d2a6b8c9f10",
+    "transferegov": "95534890b62018db9922"
+  },
+  "training_executed": false
+}

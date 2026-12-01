@@ -1,0 +1,24 @@
+{
+  "caminhos_absolutos": false,
+  "classes": {
+    "A": 0,
+    "B": 1684,
+    "C": 0
+  },
+  "hashes_saidas": {
+    "emendas_elegibilidade": "b947d78d74e6cf71ebe54a3ce633a5933c241e65a85b08dd387af6f22ab6a2db",
+    "evidencias_fontes": "ed6578b615732a1aea184be9c201b9eab2ab91fb51a5f09e8bd426ae474088de",
+    "matriz_cobertura_temporal": "8617080aa6f5c9c95bdb5802a6368952adc901c12ed1ed5c17feab70bb6dc786",
+    "tesouro_pagamentos_pb": "e77c6955c5e2e4095c5431c3c9065bb0695c01a4d6eb0eae88afe30335b51a4a"
+  },
+  "linhas": {
+    "emendas_elegibilidade": 1684,
+    "evidencias_fontes": 3,
+    "matriz_cobertura_temporal": 10,
+    "tesouro_pagamentos_pb": 15439
+  },
+  "point_in_time": "nao_comprovado_para_emendas; pagamentos_tesouro_sao_execucao_financeira",
+  "versao_analitica": "9e2b93537bfd713d51f6",
+  "versao_contrato": "auditoria-disponibilidade-emendas-v0.1.0",
+  "versao_execucao_origem": "d545c0e8c00c957e2763"
+}

@@ -1,0 +1,16 @@
+{
+  "versao_contrato": "emendas-pagamentos-temporais-v0.1.0",
+  "versao_temporal_origem": "95534890b62018db9922",
+  "periodo": [2020, 2024],
+  "maturidade_dias": 365,
+  "janelas": {
+    "inclui_ano_referencia": "[t-3,t]",
+    "exercicios_completos_anteriores": "[t-4,t-1]"
+  },
+  "unidade_emenda": "numero_emenda_oficial_por_municipio_beneficiario",
+  "sem_chave_estavel": "nao_contar_e_registrar_como_nao_verificavel",
+  "disponibilidade_emenda": "data_evento_ou_ausente; ausencia nao e imputada",
+  "naturezas_pagamento": ["desembolso_federal"],
+  "nao_imputar_ausencia": true,
+  "nao_treinar_modelos": true
+}

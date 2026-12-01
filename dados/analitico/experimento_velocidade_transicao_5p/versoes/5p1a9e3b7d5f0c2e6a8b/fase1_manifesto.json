@@ -1,0 +1,23 @@
+{
+  "population_original": 5601,
+  "observed_event_candidates": 4473,
+  "main_model_population": 4242,
+  "simultaneous_sensitivity": 15,
+  "previous_event_excluded": 218,
+  "no_event_excluded": 895,
+  "class_1": 1445,
+  "class_0": 3028,
+  "main_class_1": 1365,
+  "main_class_0": 2877,
+  "gates": {
+    "P1": "PASS",
+    "P2": "PASS",
+    "P3": "PASS"
+  },
+  "h0_a": [
+    "modalidade",
+    "codigo_ibge",
+    "ano_assinatura"
+  ],
+  "training_allowed": true
+}

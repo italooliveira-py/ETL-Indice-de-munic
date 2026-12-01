@@ -1,0 +1,13 @@
+{
+  "versao": "entrega-1-capag-fiscal-v0",
+  "version_id": "2f440f89a8aad2cf53d6",
+  "catalogo": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=capag-municipios",
+  "recursos_coletados": 16,
+  "recursos_xlsx": 16,
+  "politica": "categorias textuais; sem pontuacao; ausencias preservadas",
+  "rows": 5566,
+  "municipios": 223,
+  "hashes": {
+    "capag_municipios_pb.csv": "34d660a2067afe46d4c3f1336c4ed7028bb0dbc21c6735aab97f3617bd8984ce"
+  }
+}

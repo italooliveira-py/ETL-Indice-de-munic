@@ -1,0 +1,17 @@
+{
+  "hashes": {
+    "comparacao_populacoes.csv": "6bb0621ddc404aa28e6f5706f881f03062e1c0cc3762fe262aae68cc705d5407",
+    "diagnostico_cobertura.csv": "2ae23e23b998ac511964e57e734e7b7fdb873233da72c74d5cfdee3de832338e",
+    "dicionario_variaveis.csv": "435bbac6d40a842c9f90f4923d66252d9cbaf5cff4702551afb307b7a08a2d27",
+    "instrumentos_censurados.parquet": "4f85aad8db0ba7975d9b071a9da33bdb2258996ac62b2652bee584c2e77099e6",
+    "instrumentos_maduros.parquet": "0ef61d7f25c1a9d04a5ad816bd9f396e4745b2b32b41e39324c7fa154bcfe787",
+    "instrumentos_snapshot_corrigido.parquet": "03f6343292cda1ddab02e26b6e002bdf7ffec6baf9a26c2230a76207d2ad8479",
+    "matriz_m0.parquet": "48893bb94667132c1b563d70315ba402b9101d619270a7075a030522524505dc",
+    "matriz_m1.parquet": "8dc8ffada21910941bec88ad3b155ef051f19b726f8250c0c9ca65fffdf90e97",
+    "matriz_m2_capag.parquet": "0154c92be7b63ccc3be101dcd806fbc0622c7dc53793d2028ea61da55bd456ca",
+    "particoes_temporais.csv": "9ba0dbe1c7f388b42f6047fc5adcdc645a804bbc38050ff1b14d4cc633a9825c"
+  },
+  "limite_observacao": "2024-12-31",
+  "schema": "benchmark_ampliado.v1",
+  "sem_treinamento": true
+}

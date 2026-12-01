@@ -1,0 +1,75 @@
+{
+  "stage": "5L",
+  "version": "5l1a9e3b7d5f0c2e6a8b",
+  "population_total": 5601,
+  "e06_mature": 5359,
+  "cohort_2024": 242,
+  "municipalities": 223,
+  "partitions": {
+    "train": 3711,
+    "validation": 1023,
+    "test": 625,
+    "coorte_2024_censurada": 242
+  },
+  "history_instruments_found": 5601,
+  "history_records": 154567,
+  "state_count": 29,
+  "transition_rows": 148966,
+  "transitions_by_class": {
+    "P": 0,
+    "R": 0,
+    "T": 0,
+    "A": 0,
+    "N": 148966
+  },
+  "trajectory_quality": {
+    "H-A": 27,
+    "H-B": 5574,
+    "H-C": 0,
+    "H-D": 0
+  },
+  "pit_coverage": "nao demonstrada",
+  "financial_instruments_with_events": 4483,
+  "financial_events": 9344,
+  "valid_censoring": 0,
+  "schedule_instruments": 5601,
+  "schedule_rows": 24847,
+  "valid_schedule_comparisons": 0,
+  "source_references": {
+    "historico": {
+      "file": "dados/analitico/poc_historico_siconv_5k/versoes/5k1a9e3b7d5f0c2e6a8b/coleta/brutos/siconv_historico_situacao.zip",
+      "sha256": "a69bd3c34809063b3210cb236baa530b40d350b380691c30f61528b3a7dd55c9",
+      "rows_read": 9111714,
+      "matches": 154567,
+      "members": 1,
+      "min_date": "1991-12-05",
+      "max_date": "2026-11-22"
+    },
+    "desembolso": {
+      "file": "dados/analitico/poc_historico_siconv_5k/versoes/5k1a9e3b7d5f0c2e6a8b/coleta/brutos/siconv_desembolso.zip",
+      "sha256": "38bdd8e9c1d56e878bffa465aa2bd5892da4fa858e4f09fd3951c6890d388b2e",
+      "rows_read": 388937,
+      "matches": 9344,
+      "members": 1,
+      "min_date": "1900-06-24",
+      "max_date": "2026-11-23"
+    },
+    "cronograma_desembolso": {
+      "file": "dados/analitico/poc_historico_siconv_5k/versoes/5k1a9e3b7d5f0c2e6a8b/coleta/brutos/siconv_cronograma_desembolso.zip",
+      "sha256": "b68ecc19d81c8df0bece408f9e5da078be39bc318feb12b174e30ee6fd4d8c4c",
+      "rows_read": 2749254,
+      "matches": 24847,
+      "members": 1,
+      "min_date": "0009-01-01",
+      "max_date": "2035-09-01"
+    }
+  },
+  "scientific_path": 2,
+  "training": false,
+  "predictive_metrics": false,
+  "new_downloads": false,
+  "new_dependencies": false,
+  "git_operations": false,
+  "previous_packages_modified": false,
+  "e06_preserved": true
+}

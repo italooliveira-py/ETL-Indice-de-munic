@@ -1,0 +1,69 @@
+{
+  "stage": "5Q",
+  "version": "5q1a9e3b7d5f0c2e6a8b",
+  "population_main": 4242,
+  "partitions": {
+    "train": 2700,
+    "validation": 947,
+    "test": 595
+  },
+  "class_1_main": 1365,
+  "class_0_main": 2877,
+  "scenarios": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+  ],
+  "pit_b_exploratory_only": true,
+  "selection_partition": "validation",
+  "test_reused_once": true,
+  "test_selection_used": false,
+  "selected_model": "S4_RandomForest_log1p",
+  "selected_model_PIT": "PIT-A",
+  "best_exploratory_PIT_B": "S3_ExtraTrees",
+  "s0_reproduced": true,
+  "tail_skewness": 1.6626566999707177,
+  "q_counts_top50": {
+    "Q-A": 39,
+    "Q-B": 0,
+    "Q-C": 0,
+    "Q-D": 61
+  },
+  "source_integrity": {
+    "E06": {
+      "checksums_exists": false,
+      "mismatches": []
+    },
+    "5M": {
+      "checksums_exists": true,
+      "mismatches": []
+    },
+    "5N": {
+      "checksums_exists": true,
+      "mismatches": []
+    },
+    "5O": {
+      "checksums_exists": true,
+      "mismatches": []
+    },
+    "5P": {
+      "checksums_exists": true,
+      "mismatches": []
+    }
+  },
+  "new_downloads": false,
+  "new_dependencies": false,
+  "git_operations": false,
+  "previous_packages_modified": false,
+  "previous_target_changed": false,
+  "no_event_used_as_negative": true,
+  "seeds": {
+    "all": 42
+  },
+  "training_executed": true,
+  "operational_application_demonstrated": false,
+  "test_reused_limitation": true
+}

@@ -1,0 +1,6 @@
+indicador,demonstrativo,conta,natureza,equivalencia_2015_2018,evidencia
+receita_corrente_bruta_realizada,DCA,RO1.0.0.0.00.0.0,fluxo_ou_inscricao_anual,condicionada,conta-raiz e coluna semântica preservadas nos JSONs oficiais
+despesa_corrente_liquidada,DCA,DO3.0.00.00.00.00,fluxo_ou_inscricao_anual,condicionada,conta-raiz e coluna semântica preservadas nos JSONs oficiais
+caixa_equivalentes,DCA,P1.1.1.0.0.00.00,estoque_31_12,condicionada,conta-raiz e coluna semântica preservadas nos JSONs oficiais
+restos_pagar_processados_inscritos,DCA,DO3.0.00.00.00.00,fluxo_ou_inscricao_anual,condicionada,conta-raiz e coluna semântica preservadas nos JSONs oficiais
+restos_pagar_nao_processados_inscritos,DCA,DO3.0.00.00.00.00,fluxo_ou_inscricao_anual,condicionada,conta-raiz e coluna semântica preservadas nos JSONs oficiais

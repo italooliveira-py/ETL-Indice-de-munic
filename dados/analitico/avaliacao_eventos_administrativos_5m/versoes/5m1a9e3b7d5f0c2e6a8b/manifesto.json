@@ -1,0 +1,83 @@
+{
+  "stage": "5M",
+  "version": "5m1a9e3b7d5f0c2e6a8b",
+  "population_total": 5601,
+  "municipalities": 223,
+  "state_count": 29,
+  "semantic_counts": {
+    "S-A": 10,
+    "S-D": 1,
+    "S-B": 18
+  },
+  "phase_counts": {
+    "FASE 5": 12,
+    "FASE 3": 3,
+    "FASE I": 1,
+    "FASE 4": 1,
+    "FASE 2": 11,
+    "FASE 1": 1
+  },
+  "a1_valid_intervals": 5526,
+  "a_negative_intervals": 3,
+  "a_missing_start": 72,
+  "a_selection_by_outcome": true,
+  "a1_viability": "V2",
+  "a2_viability": "V3",
+  "b_candidates": [
+    "EM_EXECUCAO",
+    "AGUARDANDO_PRESTACAO_CONTAS",
+    "INADIMPLENTE",
+    "PRESTACAO_CONTAS_CONCLUIDA",
+    "PRESTACAO_CONTAS_APROVADA"
+  ],
+  "b_priority": "EM_EXECUCAO",
+  "b_events_observed_sum_across_candidates": 13720,
+  "b_no_event_observed_sum_across_candidates": 13716,
+  "b_valid_censoring": 0,
+  "b_temporal_tie_sum": 2545,
+  "b_viability": "V2",
+  "pit": "partial_not_demonstrated",
+  "priority": "B",
+  "signature_source_discrepancies_vs_5l": 554,
+  "signature_source_authority": "E06/5F.1 direct typed dates",
+  "training": false,
+  "predictive_metrics": false,
+  "new_downloads": false,
+  "new_dependencies": false,
+  "git_operations": false,
+  "previous_packages_modified": false,
+  "source_versions": {
+    "E06": "4h1a7c9e3b5d0f2e6a8c",
+    "5K": "5k1a9e3b7d5f0c2e6a8b",
+    "5L": "5l1a9e3b7d5f0c2e6a8b"
+  },
+  "source_hashes_5l_manifest": {
+    "historico": {
+      "file": "dados/analitico/poc_historico_siconv_5k/versoes/5k1a9e3b7d5f0c2e6a8b/coleta/brutos/siconv_historico_situacao.zip",
+      "sha256": "a69bd3c34809063b3210cb236baa530b40d350b380691c30f61528b3a7dd55c9",
+      "rows_read": 9111714,
+      "matches": 154567,
+      "members": 1,
+      "min_date": "1991-12-05",
+      "max_date": "2026-11-22"
+    },
+    "desembolso": {
+      "file": "dados/analitico/poc_historico_siconv_5k/versoes/5k1a9e3b7d5f0c2e6a8b/coleta/brutos/siconv_desembolso.zip",
+      "sha256": "38bdd8e9c1d56e878bffa465aa2bd5892da4fa858e4f09fd3951c6890d388b2e",
+      "rows_read": 388937,
+      "matches": 9344,
+      "members": 1,
+      "min_date": "1900-06-24",
+      "max_date": "2026-11-23"
+    },
+    "cronograma_desembolso": {
+      "file": "dados/analitico/poc_historico_siconv_5k/versoes/5k1a9e3b7d5f0c2e6a8b/coleta/brutos/siconv_cronograma_desembolso.zip",
+      "sha256": "b68ecc19d81c8df0bece408f9e5da078be39bc318feb12b174e30ee6fd4d8c4c",
+      "rows_read": 2749254,
+      "matches": 24847,
+      "members": 1,
+      "min_date": "0009-01-01",
+      "max_date": "2035-09-01"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "aptidao": "descritiva; não preditiva",
+  "aptidao_descritiva": true,
+  "aptidao_preditiva": false,
+  "aptidao_tabelas": {
+    "especiais": "descritiva_temporal",
+    "eventos_financeiros": "descritiva_temporal",
+    "instrumentos": "descritiva_temporal",
+    "municipio_ano_historico": "descritiva_nao_preditiva",
+    "sensibilidade_maturidade": "diagnostica"
+  },
+  "caminhos_absolutos": false,
+  "config_raw_sha256": "614654650c5e701efec5c80028439d279b9ee01a0c6bd91e57eabb83028c74f5",
+  "config_sha256": "cfda36fab637394873c60f08b588dcdbe8b659130934d078bef79f30b8916ab4",
+  "cortes": "31/12 de cada ano",
+  "formulas": {
+    "beta_binomial": "(atrasados + 1) / (maduros + 2)",
+    "shrinkage": "n/(n+5)*taxa + 5/(n+5)*media_estadual",
+    "taxa_atraso_365": "atrasados_365 / denominador_maduro"
+  },
+  "gold_manifest_sha": "28E24585431DC29B0DA53B10FD0811B91A02BA79BD00484EA6297D9ABB84F5B5",
+  "gold_version": "65260a170ee18cd79501",
+  "hashes_entradas": {
+    "desembolsos": "916caaf39555845751dc2df302dcc996d63bb1a459d6bac5736575467cf96cc8",
+    "instrumentos": "60b0f4c80a1b235de72bc123decdff3b9807f278bc02891818de961d1ecea3fa"
+  },
+  "hashes_saidas": {
+    "censura_municipio_ano": "828f588a048b4efb05229baa14c0ddc6406d486d2033b7114c1b3423c640980d",
+    "elegibilidade_variaveis": "6f6d041868cbd85dea964a81b17fe62608c733dd3ebe1268539c902f7be9eb1f",
+    "especiais": "2a25776243f38af72d6c84f6bd0487c841ba1e637d7b8fcdebe7a93bcf049972",
+    "eventos_financeiros": "c3df6091a6d11c601b18dc2c64dd556362be8c61f0c190826067d3a4ccb1a90c",
+    "instrumentos": "fa58d95c1c5eb40bfa74f825d6adc165016d1300a75c4ac84bb969615195381e",
+    "instrumentos_auditoria": "cd5ab31817e3737538669a4eeca403535d318c6f3e539ac2776c042a27d3ee7e",
+    "municipio_ano_historico": "f0681b78fa5156c50bbf09b546cb8023c9e0413641e66876766dc791724dacf6",
+    "sensibilidade_maturidade": "98dbf6d94674c4057457a047f40ce93575444c8db55824887cde555df144a90e"
+  },
+  "linhas": {
+    "censura_municipio_ano": 1115,
+    "elegibilidade_variaveis": 2,
+    "especiais": 5596,
+    "eventos_financeiros": 9411,
+    "instrumentos": 24662,
+    "instrumentos_auditoria": 0,
+    "municipio_ano_historico": 1115,
+    "sensibilidade_maturidade": 1115
+  },
+  "modalidades": [
+    "discricionaria",
+    "legal",
+    "especial"
+  ],
+  "parametros_sensibilidade": {
+    "beta_alpha": 1,
+    "beta_beta": 1,
+    "minimo_denominador": 5,
+    "shrinkage_k": 5
+  },
+  "periodo": [
+    2020,
+    2024
+  ],
+  "regras_maturidade": {
+    "dia_365": "no_prazo_365",
+    "dia_366": "atrasado_apos_365",
+    "dias": 365,
+    "valor": "> 0"
+  },
+  "versao_analitica": "438dfeb8795e82c1e34c",
+  "versao_contrato": "transferegov-historico-temporal-v0.1"
+}

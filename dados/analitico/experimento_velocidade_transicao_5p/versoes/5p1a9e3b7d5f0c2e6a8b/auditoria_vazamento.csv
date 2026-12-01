@@ -1,0 +1,12 @@
+﻿variavel,incluida_no_X_principal,decisao,motivo
+modalidade,True,H0-A,disponível no marco de assinatura
+codigo_ibge,True,H0-A,disponível no marco de assinatura
+ano_assinatura,True,H0-A,disponível no marco de assinatura
+tipo_instrumento,False,excluida,"alvo, futuro, H0-B ou H0-D"
+orgao_concedente,False,excluida,"alvo, futuro, H0-B ou H0-D"
+valor_original_pactuado,False,excluida,"alvo, futuro, H0-B ou H0-D"
+prazo_vigencia_inicial,False,excluida,"alvo, futuro, H0-B ou H0-D"
+data_primeiro_EM_EXECUCAO,False,excluida,"alvo, futuro, H0-B ou H0-D"
+duracao_dias,False,excluida,"alvo, futuro, H0-B ou H0-D"
+data_desembolso,False,excluida,"alvo, futuro, H0-B ou H0-D"
+estado_atual,False,excluida,"alvo, futuro, H0-B ou H0-D"

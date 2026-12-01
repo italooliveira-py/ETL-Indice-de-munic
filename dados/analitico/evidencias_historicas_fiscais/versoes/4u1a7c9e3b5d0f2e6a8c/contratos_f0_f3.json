@@ -1,0 +1,18 @@
+{
+  "F0": {
+    "status": "condicional",
+    "reason": "E06 íntegro; PIT fiscal não demonstrado"
+  },
+  "F1": {
+    "status": "condicional",
+    "reason": "partições preservadas; datas históricas indisponíveis"
+  },
+  "F2": {
+    "status": "condicional",
+    "reason": "cobertura 4S.1 reproduzida; SICONFI histórico parcial"
+  },
+  "F3": {
+    "status": "condicional",
+    "reason": "interseção CAPAG/SICONFI de treino = 718 nos três cenários"
+  }
+}

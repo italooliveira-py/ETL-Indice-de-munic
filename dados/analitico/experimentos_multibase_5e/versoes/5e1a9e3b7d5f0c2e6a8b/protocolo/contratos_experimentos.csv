@@ -1,0 +1,19 @@
+experiment,base,comp,population,phase,category
+E1,"('M0', 'NA')","('M1', 'NA')",P1,tse,main
+E2,"('M0', 'NA')","('M1', 'NA')",P1,tse,main
+E3,"('M0', 'NA')","('M1', 'NA')",P1,tse,main
+E4,"('M0', 'NA')","('M2', 'NA')",P2,capag,main
+E5_C5a,"('M1', 'NA')","('M5', 'NA')",P1,capag,main
+E6_C5b,"('M2', 'NA')","('M5', 'NA')",P2,capag,main
+S-E1-S1,"('M0', 'NA')","('M3', 'S1')",P3,siconfi,sensitivity_non_pit
+S-E2-S1,"('M0', 'NA')","('M4', 'S1')",P3,siconfi,sensitivity_non_pit
+S-E3-S1,"('M3', 'S1')","('M6', 'S1')",P3,siconfi,sensitivity_non_pit
+S-E4-S1,"('M4', 'S1')","('M7', 'S1')",P3,siconfi,sensitivity_non_pit
+S-E1-S2,"('M0', 'NA')","('M3', 'S2')",P3,siconfi,sensitivity_non_pit
+S-E2-S2,"('M0', 'NA')","('M4', 'S2')",P3,siconfi,sensitivity_non_pit
+S-E3-S2,"('M3', 'S2')","('M6', 'S2')",P3,siconfi,sensitivity_non_pit
+S-E4-S2,"('M4', 'S2')","('M7', 'S2')",P3,siconfi,sensitivity_non_pit
+S-E1-S3,"('M0', 'NA')","('M3', 'S3')",P3,siconfi,sensitivity_non_pit
+S-E2-S3,"('M0', 'NA')","('M4', 'S3')",P3,siconfi,sensitivity_non_pit
+S-E3-S3,"('M3', 'S3')","('M6', 'S3')",P3,siconfi,sensitivity_non_pit
+S-E4-S3,"('M4', 'S3')","('M7', 'S3')",P3,siconfi,sensitivity_non_pit

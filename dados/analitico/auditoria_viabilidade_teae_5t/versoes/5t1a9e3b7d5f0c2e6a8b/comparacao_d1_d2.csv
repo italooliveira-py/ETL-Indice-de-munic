@@ -1,0 +1,22 @@
+phase,metric,D1,D2,interpretation
+TEAE-P,episodios_identificados,30058.0,28939.0,alternatives descriptive; no definitive selection
+TEAE-P,instrumentos_cobertos,5567.0,5567.0,alternatives descriptive; no definitive selection
+TEAE-P,mediana_duracao,7.0,12.0,alternatives descriptive; no definitive selection
+TEAE-P,p90,103.0,166.4000000000001,alternatives descriptive; no definitive selection
+TEAE-P,tempo_acumulado,312388.0,305792.0,alternatives descriptive; no definitive selection
+TEAE-P,ambiguidades,20545.0,20545.0,alternatives descriptive; no definitive selection
+TEAE-P,casos_sem_saida,49.0,49.0,alternatives descriptive; no definitive selection
+TEAE-PT,episodios_identificados,11627.0,11434.0,alternatives descriptive; no definitive selection
+TEAE-PT,instrumentos_cobertos,4200.0,4200.0,alternatives descriptive; no definitive selection
+TEAE-PT,mediana_duracao,7.0,8.0,alternatives descriptive; no definitive selection
+TEAE-PT,p90,54.0,56.0,alternatives descriptive; no definitive selection
+TEAE-PT,tempo_acumulado,68582.0,67936.0,alternatives descriptive; no definitive selection
+TEAE-PT,ambiguidades,7327.0,7327.0,alternatives descriptive; no definitive selection
+TEAE-PT,casos_sem_saida,4.0,4.0,alternatives descriptive; no definitive selection
+TEAE-PC,episodios_identificados,13575.0,11171.0,alternatives descriptive; no definitive selection
+TEAE-PC,instrumentos_cobertos,3894.0,3894.0,alternatives descriptive; no definitive selection
+TEAE-PC,mediana_duracao,7.0,35.0,alternatives descriptive; no definitive selection
+TEAE-PC,p90,365.0,807.0000000000002,alternatives descriptive; no definitive selection
+TEAE-PC,tempo_acumulado,468903.0,403097.0,alternatives descriptive; no definitive selection
+TEAE-PC,ambiguidades,6387.0,6387.0,alternatives descriptive; no definitive selection
+TEAE-PC,casos_sem_saida,339.0,339.0,alternatives descriptive; no definitive selection

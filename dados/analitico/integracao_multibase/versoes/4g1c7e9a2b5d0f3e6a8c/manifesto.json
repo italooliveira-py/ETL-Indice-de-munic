@@ -1,0 +1,24 @@
+{
+  "hashes": {
+    "cobertura_por_particao.csv": "e4fb475b4ed5a0e450b7022c9e22cffe877e2cad4a4d490e5532c7b52fbb1dfd",
+    "comparacao_cenarios.csv": "28ad8a884650fbe1cb785bdd3e20f49980cbf77f058f1a7f2219eea9725618c6",
+    "diagnostico_capag.csv": "f613ddfa53047a4373ca3705c8d98fbf9612ea1c112356448a30a757b84995ae",
+    "diagnostico_prevalencia.csv": "164b97085099f092f5e806b0cc53b76ee64f8f94b8ad74842aea4a96f3c03e98",
+    "diagnostico_qualidade.json": "726340aa6c9448ab6ca41ade30f52aecc0908e31cdf2887a7ae2fad77d0c46ed",
+    "inventario_fontes.csv": "9437a97c46933a494fcf335667fbb20dd0afff5000f04830df8739b45186ff7c",
+    "inventario_variaveis.csv": "451e0cfe4e9d686c20af01fa0fb1851401ee159e2b5c176f1c43d015099980ee",
+    "matriz_multibase_candidata.parquet": "5b6521c6708f2ada521f9e995021818516a59d08e8cbd5ebfd25489e1bc2dd22",
+    "preditores_adicionais_elegiveis.csv": "46835d23370c6ca342564110e453f7c365f23dba99944736487ba5682cf25916",
+    "preditores_bloqueados.csv": "951cb1ae122eaa2f63b4c7ea48dd4d4659cad7c0d25431cc0339203a1b011f40"
+  },
+  "metadata": {
+    "base_rows": 5359,
+    "source_4c": "4c5e7a1b3d9f0c2e6a8b",
+    "source_4e": "4e1b7d9a3c5f0e2d6a8b",
+    "training_executed": false,
+    "version": "4g1c7e9a2b5d0f3e6a8c"
+  },
+  "relative_paths_only": true,
+  "schema": "integracao_multibase.v1",
+  "training_executed": false
+}

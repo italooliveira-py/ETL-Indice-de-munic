@@ -1,0 +1,20 @@
+{
+  "etapa": "4S.1",
+  "version": "4s1c9e3b5d0f2e6a8c",
+  "source_namespace": "dados/analitico/otimizacao_fiscal_4s/versoes/4s1a7c9e3b5d0f2e6a8c",
+  "matrix_values_changed": false,
+  "training_executed": false,
+  "new_collection": false,
+  "scenarios": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "columns": [
+    "receita_corrente_bruta_realizada",
+    "despesa_corrente_liquidada",
+    "caixa_equivalentes",
+    "restos_pagar_processados_inscritos",
+    "restos_pagar_nao_processados_inscritos"
+  ]
+}

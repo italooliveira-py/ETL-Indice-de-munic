@@ -1,0 +1,169 @@
+{
+  "trilha": "B",
+  "contratos": {
+    "B1_transferegov_full": [
+      {
+        "cenario": "S1",
+        "ids": "data\\ids\\B1_transferegov_full_S1.csv",
+        "n": 5359,
+        "matriz_fonte": "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_experimental_S1.parquet",
+        "preditores_complementares": []
+      },
+      {
+        "cenario": "S2",
+        "ids": "data\\ids\\B1_transferegov_full_S2.csv",
+        "n": 5359,
+        "matriz_fonte": "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_experimental_S2.parquet",
+        "preditores_complementares": []
+      },
+      {
+        "cenario": "S3",
+        "ids": "data\\ids\\B1_transferegov_full_S3.csv",
+        "n": 5359,
+        "matriz_fonte": "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_experimental_S3.parquet",
+        "preditores_complementares": []
+      }
+    ],
+    "B2_transferegov_siconfi": [
+      {
+        "cenario": "S1",
+        "ids": "data\\ids\\B2_transferegov_siconfi_S1.csv",
+        "n": 1364,
+        "matriz_fonte": "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_experimental_S1.parquet",
+        "preditores_complementares": [
+          "proxy_receita_total_realizada",
+          "proxy_despesa_total_liquidada",
+          "proxy_caixa_equivalentes",
+          "proxy_restos_pagar_total"
+        ]
+      },
+      {
+        "cenario": "S2",
+        "ids": "data\\ids\\B2_transferegov_siconfi_S2.csv",
+        "n": 1364,
+        "matriz_fonte": "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_experimental_S2.parquet",
+        "preditores_complementares": [
+          "proxy_receita_total_realizada",
+          "proxy_despesa_total_liquidada",
+          "proxy_caixa_equivalentes",
+          "proxy_restos_pagar_total"
+        ]
+      },
+      {
+        "cenario": "S3",
+        "ids": "data\\ids\\B2_transferegov_siconfi_S3.csv",
+        "n": 1364,
+        "matriz_fonte": "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_experimental_S3.parquet",
+        "preditores_complementares": [
+          "proxy_receita_total_realizada",
+          "proxy_despesa_total_liquidada",
+          "proxy_caixa_equivalentes",
+          "proxy_restos_pagar_total"
+        ]
+      }
+    ],
+    "B3_transferegov_capag": [
+      {
+        "cenario": "S1",
+        "ids": "data\\ids\\B3_transferegov_capag_S1.csv",
+        "n": 2368,
+        "matriz_fonte": "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_experimental_S1.parquet",
+        "preditores_complementares": [
+          "proxy_capag_classificacao",
+          "proxy_endividamento_classificacao",
+          "proxy_poupanca_corrente_classificacao",
+          "proxy_liquidez_classificacao",
+          "proxy_divida_consolidada_bruta",
+          "proxy_receita_corrente_liquida"
+        ]
+      },
+      {
+        "cenario": "S2",
+        "ids": "data\\ids\\B3_transferegov_capag_S2.csv",
+        "n": 2295,
+        "matriz_fonte": "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_experimental_S2.parquet",
+        "preditores_complementares": [
+          "proxy_capag_classificacao",
+          "proxy_endividamento_classificacao",
+          "proxy_poupanca_corrente_classificacao",
+          "proxy_liquidez_classificacao",
+          "proxy_divida_consolidada_bruta",
+          "proxy_receita_corrente_liquida"
+        ]
+      },
+      {
+        "cenario": "S3",
+        "ids": "data\\ids\\B3_transferegov_capag_S3.csv",
+        "n": 1997,
+        "matriz_fonte": "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_experimental_S3.parquet",
+        "preditores_complementares": [
+          "proxy_capag_classificacao",
+          "proxy_endividamento_classificacao",
+          "proxy_poupanca_corrente_classificacao",
+          "proxy_liquidez_classificacao",
+          "proxy_divida_consolidada_bruta",
+          "proxy_receita_corrente_liquida"
+        ]
+      }
+    ],
+    "B4_transferegov_siconfi_capag": [
+      {
+        "cenario": "S1",
+        "ids": "data\\ids\\B4_transferegov_siconfi_capag_S1.csv",
+        "n": 1364,
+        "matriz_fonte": "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_experimental_S1.parquet",
+        "preditores_complementares": [
+          "proxy_receita_total_realizada",
+          "proxy_despesa_total_liquidada",
+          "proxy_caixa_equivalentes",
+          "proxy_restos_pagar_total",
+          "proxy_capag_classificacao",
+          "proxy_endividamento_classificacao",
+          "proxy_poupanca_corrente_classificacao",
+          "proxy_liquidez_classificacao",
+          "proxy_divida_consolidada_bruta",
+          "proxy_receita_corrente_liquida"
+        ]
+      },
+      {
+        "cenario": "S2",
+        "ids": "data\\ids\\B4_transferegov_siconfi_capag_S2.csv",
+        "n": 1364,
+        "matriz_fonte": "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_experimental_S2.parquet",
+        "preditores_complementares": [
+          "proxy_receita_total_realizada",
+          "proxy_despesa_total_liquidada",
+          "proxy_caixa_equivalentes",
+          "proxy_restos_pagar_total",
+          "proxy_capag_classificacao",
+          "proxy_endividamento_classificacao",
+          "proxy_poupanca_corrente_classificacao",
+          "proxy_liquidez_classificacao",
+          "proxy_divida_consolidada_bruta",
+          "proxy_receita_corrente_liquida"
+        ]
+      },
+      {
+        "cenario": "S3",
+        "ids": "data\\ids\\B4_transferegov_siconfi_capag_S3.csv",
+        "n": 1364,
+        "matriz_fonte": "dados\\analitico\\multibase_proxy\\versoes\\4l1a7c9e3b5d0f2e6a8c\\matriz_experimental_S3.parquet",
+        "preditores_complementares": [
+          "proxy_receita_total_realizada",
+          "proxy_despesa_total_liquidada",
+          "proxy_caixa_equivalentes",
+          "proxy_restos_pagar_total",
+          "proxy_capag_classificacao",
+          "proxy_endividamento_classificacao",
+          "proxy_poupanca_corrente_classificacao",
+          "proxy_liquidez_classificacao",
+          "proxy_divida_consolidada_bruta",
+          "proxy_receita_corrente_liquida"
+        ]
+      }
+    ]
+  },
+  "politica_ausencias": "preservar nulos; nenhum zero imputado",
+  "mesmas_particoes": true,
+  "treinamento_executado": false
+}

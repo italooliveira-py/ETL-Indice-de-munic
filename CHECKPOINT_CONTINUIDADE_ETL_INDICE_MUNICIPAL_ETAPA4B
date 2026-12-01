@@ -1,0 +1,11 @@
+# Checkpoint — Etapa 4B
+
+- Benchmark auditado: `4a7c2e9f1b6d8a0c3e5f`.
+- Métricas reproduzidas sem novo treinamento.
+- Problema identificado: primeiro snapshot usado na visão 4A.
+- Último snapshot até 2024: 5.359 maduros; 242 censurados.
+- Expansão potencial: 1.648 instrumentos maduros em 2020–2023.
+- CAPAG: 720 instrumentos, somente coortes 2018–2019.
+- Cenário temporal ampliado registrado para 2008–2023.
+- Nenhum modelo novo treinado; aplicativo inalterado.
+- Próxima autorização: corrigir seleção de snapshot e executar nova rodada de benchmark.
