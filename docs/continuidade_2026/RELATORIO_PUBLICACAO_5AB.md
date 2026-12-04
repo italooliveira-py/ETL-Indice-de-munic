@@ -20,6 +20,16 @@ Os três ZIPs foram verificados sem reconstrução: hashes esperados, sidecars, 
 
 ## Resultado
 
+## Registro pos-publicacao
+
+- Commit publicado: `4cf693064465562b84087a07ef6355539ed1747e`.
+- URL do commit: https://github.com/italooliveira-py/ETL-Indice-de-munic/commit/4cf693064465562b84087a07ef6355539ed1747e
+- Push normal confirmado em `feature/transferegov-historico-execucao`; o hash local coincide com `git ls-remote`.
+- Publicados no GitHub: scripts, testes, contratos, manifestos e documentacao da Inteligencia Administrativa.
+- URL remota dos ZIPs 5Z e 5AA demo: ainda nao registrada; nao foi inventado link de download.
+- Pacote 5AA restrito: `PUBLICACAO_RESTRITA_PENDENTE`; permanece fora do repositorio publico ate existir destino privado autenticado.
+- Classificacao final: `PUBLICACAO_PARCIAL_CONTROLADA`.
+
 Classificação inicial: `PUBLICACAO_PARCIAL_CONTROLADA`. Código e documentação podem ser publicados no GitHub público; demo e 5Z podem ser distribuídos como artefatos públicos somente após registrar uma URL real e testar o download. O pacote restrito permanece local até armazenamento privado com autenticação e controle de identidade.
 
 Após commit e push, atualize este arquivo com novo commit, URL do commit, resultado do push e URLs reais dos artefatos, sem preencher campos com links inventados.
