@@ -22,6 +22,16 @@ Os três ZIPs foram verificados sem reconstrução: hashes esperados, sidecars, 
 
 ## Registro pos-publicacao
 
+## Evidencias de verificacao
+
+- Suíte selecionada de 5U a 5AA: `111 tests`, `OK`, `4 skipped`, executada no Python 3.12 x64 do ambiente validado.
+- `git diff --cached --check`: sem saída antes do commit de publicação.
+- Varredura de segredos no stage: `0` achados em `66` arquivos textuais.
+- Allowlist do diff: `0` caminhos proibidos; nenhum ZIP, `.joblib`, fiscal, SICONFI, TSE, emendas, TED/MPA, cache ou ambiente.
+- Validação dos ZIPs locais: 5Z r2, 5AA demo r7 e 5AA restrito r7 com SHA-256, sidecar e checksums internos consistentes.
+- Smoke de portabilidade: import do consumidor 5Z e do motor 5AA concluído com `PYTHONDONTWRITEBYTECODE=1`.
+- A restauração em outra máquina exige obter os ZIPs por seus hashes registrados; nenhuma URL de artefato foi inventada.
+
 - Commit publicado: `4cf693064465562b84087a07ef6355539ed1747e`.
 - URL do commit: https://github.com/italooliveira-py/ETL-Indice-de-munic/commit/4cf693064465562b84087a07ef6355539ed1747e
 - Push normal confirmado em `feature/transferegov-historico-execucao`; o hash local coincide com `git ls-remote`.
