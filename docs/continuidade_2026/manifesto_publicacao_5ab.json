@@ -1,0 +1,80 @@
+{
+  "produto": "Inteligência Administrativa",
+  "etapa": "5AB",
+  "repositorio": "https://github.com/italooliveira-py/ETL-Indice-de-munic",
+  "repositorio_publico": true,
+  "branch": "feature/transferegov-historico-execucao",
+  "head_local_antes": "5ae00812144019e5e0b9d869577f330025b7f358",
+  "head_remoto_antes": "5ae00812144019e5e0b9d869577f330025b7f358",
+  "arquivos_nao_rastreados_antes": 6678,
+  "entradas_ignoradas_antes": 753,
+  "arquivos_rastreados_antes": 795,
+  "politica_stage": "lista_explicita; sem git add .",
+  "conjunto_publicavel": {
+    "scripts": "scripts/* das etapas 5U, 5V, 5W, 5X, 5Y, 5Z e 5AA explicitamente listados no relatório",
+    "testes": "tests/* correspondentes às etapas 5U, 5V, 5W, 5X, 5Y, 5Z e 5AA",
+    "documentacao": [
+      "docs/distribuicao_5z/**",
+      "docs/distribuicao_5aa/**",
+      "docs/continuidade_2026/CONTINUIDADE_INTELIGENCIA_ADMINISTRATIVA_5AB.md",
+      "docs/continuidade_2026/README_MVP_INTELIGENCIA_ADMINISTRATIVA.md",
+      "docs/continuidade_2026/HANDOFF_FRONTEND_BACKEND_INTELIGENCIA_ADMINISTRATIVA.md",
+      "docs/continuidade_2026/GUIA_RESTAURACAO_OUTRA_MAQUINA.md",
+      "docs/continuidade_2026/MAPA_ARTEFATOS_PUBLICADOS.md",
+      "docs/continuidade_2026/MATRIZ_FUNCIONALIDADES_MVP.md",
+      "docs/continuidade_2026/LIMITACOES_CIENTIFICAS_MVP.md",
+      "docs/continuidade_2026/RELATORIO_PUBLICACAO_5AB.md"
+    ],
+    "planos_e_especificacoes": [
+      "docs/superpowers/specs/2026-12-04-etapa-5z-distribuicao-design.md",
+      "docs/superpowers/plans/2026-12-04-etapa-5z-distribuicao.md",
+      "docs/superpowers/specs/2026-12-04-etapa-5aa-mvp-preditivo-design.md",
+      "docs/superpowers/plans/2026-12-04-etapa-5aa-mvp-preditivo.md",
+      "docs/superpowers/specs/2026-12-04-etapa-5ab-publicacao-handoff-design.md",
+      "docs/superpowers/plans/2026-12-04-etapa-5ab-publicacao-handoff.md"
+    ]
+  },
+  "excluido": [
+    "dados/analitico/** não necessários ao commit; recuperados por ZIP versionado",
+    "dados fiscais, SICONFI, CAPAG, TSE e emendas",
+    "demandas_institucionais/levantamento_teds_mpa_aquicultura_2023_2026/**",
+    "modelos .joblib e ZIPs binários do histórico Git",
+    "caches, __pycache__, ambientes virtuais, logs e temporários",
+    "credenciais, tokens, .env e URLs autenticadas"
+  ],
+  "verificacao_seguranca": {
+    "padroes_verificados": ["chaves privadas", "tokens GitHub", "API keys", "senhas", "URLs autenticadas", ".env"],
+    "achados_publicaveis": 0,
+    "segredos_impressos_no_relatorio": false
+  },
+  "artefatos": {
+    "5Z": {
+      "versao": "5z_20261204_r2",
+      "tamanho_bytes": 11520048,
+      "sha256": "a73eba0aa659ba740f5fd5cc2ab56dab3cdd52ba5b603420c11687588ff82402",
+      "checksums_internos_divergencias": 0,
+      "parquet_count": 19,
+      "destino": "artefato versionado; não entra no commit regular",
+      "status_publico": "elegível após validação de hash e conteúdo"
+    },
+    "5AA_demo": {
+      "versao": "5aa_mvp_preditivo_20261204_r7_demo",
+      "tamanho_bytes": 76273,
+      "sha256": "60eb6be5e6e296fc92457fa6ed26912cd8b417787f848b9cff3b7ef45688bfad",
+      "checksums_internos_divergencias": 0,
+      "joblib_count": 0,
+      "destino": "artefato público sem modelos, se Release pública for confirmada",
+      "status_publico": "elegível após validação"
+    },
+    "5AA_restrito": {
+      "versao": "5aa_mvp_preditivo_20261204_r7",
+      "tamanho_bytes": 653544,
+      "sha256": "8c7e2d317290925617e403940d906de9196ee1ee3d4c0025e5a547f3493b3bf3",
+      "checksums_internos_divergencias": 0,
+      "joblib_count": 2,
+      "destino": "armazenamento privado controlado ainda não configurado",
+      "status": "PUBLICACAO_RESTRITA_PENDENTE"
+    }
+  },
+  "classificacao_publicacao": "PUBLICACAO_PARCIAL_CONTROLADA"
+}

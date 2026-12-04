@@ -1,0 +1,5 @@
+{
+  "operacao": "consultar_predicao_historica",
+  "parametros": {"id_instrumento": "instrumento-sem-linha-5x"},
+  "resultado": {"status": "RETROSPECTIVO", "status_disponibilidade": "INDISPONIVEL", "valor_previsto_dias": null}
+}

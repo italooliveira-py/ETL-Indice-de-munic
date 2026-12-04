@@ -1,0 +1,20 @@
+{
+  "produto": "Inteligência Administrativa",
+  "etapa": "5AA",
+  "modelo_candidato": "M2_RandomForest_log1p_sem_ibge",
+  "modelo_reproducao_5x": "M1_RandomForest_log1p_com_ibge",
+  "versao_modelos": "5y1a9e3b7d5f0c2e6a8b",
+  "fontes": {
+    "5P": "5p1a9e3b7d5f0c2e6a8b",
+    "5V": "5v1a9e3b7d5f0c2e6a8b",
+    "5X": "5x1a9e3b7d5f0c2e6a8b",
+    "5Z": "5z_20261204_r2"
+  },
+  "modelos": {
+    "M1_RandomForest_log1p_com_ibge": "655395f196718022dac3a42ff7c949124bac104348e9f27273fdc74a2e1f86e5",
+    "M2_RandomForest_log1p_sem_ibge": "a43f39393bd032e7ff4212b79305cff65754fd319d0ebbdee00029bf3ff49eca"
+  },
+  "status": "EXPERIMENTAL",
+  "validacao_prospectiva": "VALIDACAO_PROSPECTIVA_NAO_DISPONIVEL",
+  "cenarios_calibrados": false
+}

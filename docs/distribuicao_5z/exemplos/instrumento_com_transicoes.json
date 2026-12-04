@@ -1,0 +1,5 @@
+{
+  "operacao": "consultar_historico_instrumento",
+  "parametros": {"id_instrumento": "instrumento-existente"},
+  "resultado": {"status": "DISPONIVEL", "eventos": [], "transicoes": [], "episodios": []}
+}

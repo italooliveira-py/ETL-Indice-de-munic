@@ -1,0 +1,9 @@
+{
+  "operacao": "consultar_predicao_historica",
+  "parametros": {"id_instrumento": "termo-de-compromisso-5v"},
+  "resultado": {
+    "status": "RETROSPECTIVO",
+    "status_disponibilidade": "INDISPONIVEL",
+    "limitacao": "TERMO DE COMPROMISSO não possui modelo 5X"
+  }
+}

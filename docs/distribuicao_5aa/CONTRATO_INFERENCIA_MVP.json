@@ -1,0 +1,21 @@
+{
+  "produto": "Inteligência Administrativa",
+  "versao_contrato": "5AA",
+  "status_servico": "EXPERIMENTAL",
+  "alvo": "dias entre assinatura e primeira observação subsequente de EM_EXECUCAO, condicionado a transição elegível observada",
+  "operacoes": {
+    "listar_modelos_disponiveis": {"entrada": null, "saida": "lista de modelos autenticados"},
+    "validar_entrada_preditiva": {"entrada": "objeto JSON", "saida": "valida, codigo_erro e normalizado opcional"},
+    "prever_instrumento": {"entrada": ["modalidade", "ano_assinatura", "codigo_ibge opcional", "id_instrumento opcional"], "saida": "resposta experimental ou INVALIDO"},
+    "prever_lote": {"entrada": "lista de objetos JSON", "saida": "uma resposta por item; falha parcial permitida"},
+    "consultar_predicao_historica": {"entrada": "id_instrumento", "saida": "resultado 5X RETROSPECTIVO"},
+    "consultar_metricas_modelo": {"entrada": null, "saida": "métricas de validação e limitações"},
+    "gerar_dossie_com_previsao": {"entrada": ["municipio", "modalidade", "id_instrumento opcional"], "saida": "dossiê com blocos separados"}
+  },
+  "modalidades_modeladas": ["CONTRATO DE REPASSE", "CONVENIO"],
+  "modalidades_nao_modeladas": ["TERMO DE COMPROMISSO"],
+  "status": ["EXPERIMENTAL", "INVALIDO", "INDISPONIVEL", "REPLAY_TEMPORAL", "RETROSPECTIVO", "NAO_VALIDADO"],
+  "erros": ["PAYLOAD_INVALIDO", "MODALIDADE_NAO_SUPORTADA", "ANO_ASSINATURA_INVALIDO", "CODIGO_IBGE_OBRIGATORIO", "CATEGORIA_IBGE_DESCONHECIDA", "CAMPO_POSTERIOR_A_ASSINATURA", "DUPLICIDADE_LOTE"],
+  "incerteza": {"status_calibracao": "NAO_VALIDADO", "cenario_otimista_dias": null, "cenario_neutro_dias": null, "cenario_pessimista_dias": null},
+  "cientifico": {"validacao_prospectiva": "VALIDACAO_PROSPECTIVA_NAO_DISPONIVEL", "teste_2022_2023": "REUTILIZADO_DESCRITIVO"}
+}

@@ -1,0 +1,24 @@
+{
+  "produto": "INTELIGÊNCIA ADMINISTRATIVA",
+  "versao_distribuicao": "5z_20261204",
+  "fontes": {
+    "5V": "5v1a9e3b7d5f0c2e6a8b",
+    "5X": "5x1a9e3b7d5f0c2e6a8b",
+    "5Y": "5y1a9e3b7d5f0c2e6a8b"
+  },
+  "estados": ["DISPONIVEL", "RETROSPECTIVO", "EXPERIMENTAL", "BLOQUEADO", "INDISPONIVEL"],
+  "operacoes": [
+    {"nome": "listar_municipios", "estado": "DISPONIVEL", "fonte": "dim_municipio"},
+    {"nome": "listar_modalidades", "estado": "DISPONIVEL", "fonte": "dim_modalidade"},
+    {"nome": "listar_instrumentos", "estado": "DISPONIVEL/INDISPONIVEL", "fonte": "fato_instrumento"},
+    {"nome": "consultar_historico_instrumento", "estado": "DISPONIVEL/INDISPONIVEL", "fonte": "fato_evento_administrativo"},
+    {"nome": "consultar_indicadores_administrativos", "estado": "DISPONIVEL/INDISPONIVEL", "fonte": "agg_historico_municipal"},
+    {"nome": "consultar_referencia_estadual", "estado": "DISPONIVEL/INDISPONIVEL", "fonte": "agg_referencia_estadual"},
+    {"nome": "consultar_predicao_historica", "estado": "RETROSPECTIVO/INDISPONIVEL", "fonte": "fato_predicao_historica"},
+    {"nome": "consultar_cobertura_preditiva", "estado": "DISPONIVEL/INDISPONIVEL", "fonte": "cobertura_preditiva"},
+    {"nome": "prever_tempo_administrativo", "estado": "BLOQUEADO", "fonte": "5Y experimental"},
+    {"nome": "gerar_dossie_administrativo", "estado": "DISPONIVEL/INDISPONIVEL", "fonte": "5V + 5X"}
+  ],
+  "cenarios": {"status": "INDISPONIVEL", "motivo": "Não há calibração probabilística validada."},
+  "modalidade_nao_modelada": "TERMO DE COMPROMISSO"
+}

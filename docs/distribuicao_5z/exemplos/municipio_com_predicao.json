@@ -1,0 +1,11 @@
+{
+  "operacao": "gerar_dossie_administrativo",
+  "parametros": {"municipio": "2507507", "modalidade": "CONVENIO"},
+  "resultado": {
+    "status": "DISPONIVEL",
+    "historico_observado": {"status": "DISPONIVEL"},
+    "referencia_estadual": {"status": "DISPONIVEL"},
+    "predicao_retrospectiva": {"status": "RETROSPECTIVO", "status_disponibilidade": "DISPONIVEL"},
+    "inferencia_experimental": {"status": "BLOQUEADO"}
+  }
+}
