@@ -1,0 +1,19 @@
+# Ambiente do primeiro recurso v1; Python 3.12, Windows x64
+numpy==2.2.6
+pandas==2.3.1
+pyarrow==21.0.0
+scikit-learn==1.7.1
+lightgbm==4.6.0
+scipy==1.18.0
+joblib==1.5.2
+threadpoolctl==3.6.0
+python-dateutil==2.9.0.post0
+pytz==2025.2
+tzdata==2025.2
+six==1.17.0
+pytest==9.0.3
+colorama==0.4.6
+iniconfig==2.3.0
+packaging==25.0
+pluggy==1.6.0
+pygments==2.19.2

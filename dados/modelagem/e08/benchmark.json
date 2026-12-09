@@ -1,0 +1,165 @@
+{
+  "version": "e08-temporal-v1",
+  "scope": "CONDICIONAL_RETROSPECTIVO",
+  "selected": "Mediana_modalidade",
+  "selection": "média do MAE por ano de validação 2020–2021",
+  "features": [
+    "codigo_ibge",
+    "modalidade",
+    "ano_assinatura",
+    "mes_assinatura"
+  ],
+  "source": {
+    "origin": "git:a18f03ce6c631504ad759f141bf627e9232f7ed3:dados/analitico/experimento_velocidade_transicao_5p/versoes/5p1a9e3b7d5f0c2e6a8b/subconjunto_elegivel.parquet",
+    "sha256": "e1fc3b6a09a95250886017dacd8427323c5f452e5cce0c62ff40e6dcd4430413",
+    "rows": 4242
+  },
+  "context": null,
+  "training": {
+    "validation_fit": 2161,
+    "test_fit": 2646,
+    "label_cutoffs": [
+      "2020-01-01",
+      "2022-01-01"
+    ],
+    "purged_validation_fit": 539
+  },
+  "validation": [
+    {
+      "model": "Mediana_modalidade",
+      "year": 2020,
+      "mae": 188.41312741312743,
+      "medae": 127.0,
+      "rmse": 263.89222820709995,
+      "sample": 259
+    },
+    {
+      "model": "Mediana_modalidade",
+      "year": 2021,
+      "mae": 196.88226744186048,
+      "medae": 153.0,
+      "rmse": 256.65043584792573,
+      "sample": 688
+    },
+    {
+      "model": "RF_log_referencia",
+      "year": 2020,
+      "mae": 409.6996091338915,
+      "medae": 338.8415014492782,
+      "rmse": 490.13954915120564,
+      "sample": 259
+    },
+    {
+      "model": "RF_log_referencia",
+      "year": 2021,
+      "mae": 277.0896307657075,
+      "medae": 291.81094575968086,
+      "rmse": 338.2271132376151,
+      "sample": 688
+    },
+    {
+      "model": "HistGradientBoosting_MAE",
+      "year": 2020,
+      "mae": 312.7487694393493,
+      "medae": 249.26149134000775,
+      "rmse": 394.26648322037374,
+      "sample": 259
+    },
+    {
+      "model": "HistGradientBoosting_MAE",
+      "year": 2021,
+      "mae": 214.811975728573,
+      "medae": 204.81087951258485,
+      "rmse": 275.27253510882724,
+      "sample": 688
+    },
+    {
+      "model": "LightGBM_MAE",
+      "year": 2020,
+      "mae": 301.47091598416336,
+      "medae": 238.43067762090374,
+      "rmse": 386.77735453631993,
+      "sample": 259
+    },
+    {
+      "model": "LightGBM_MAE",
+      "year": 2021,
+      "mae": 205.4334395387024,
+      "medae": 178.7324538169931,
+      "rmse": 266.4622329647953,
+      "sample": 688
+    }
+  ],
+  "test": {
+    "mae": 274.8084033613445,
+    "medae": 250.5,
+    "rmse": 333.8980949558204,
+    "sample": 595
+  },
+  "baseline": {
+    "mae": 274.8084033613445,
+    "medae": 250.5,
+    "rmse": 333.8980949558204,
+    "sample": 595
+  },
+  "gain": {
+    "days": 0.0,
+    "lower": 0.0,
+    "upper": 0.0,
+    "municipalities": 194
+  },
+  "groups": [
+    {
+      "dimension": "modalidade",
+      "group": "CONTRATO DE REPASSE",
+      "mae": 231.24395604395605,
+      "medae": 205.0,
+      "rmse": 277.93200211957924,
+      "sample": 455
+    },
+    {
+      "dimension": "modalidade",
+      "group": "CONVENIO",
+      "mae": 416.39285714285717,
+      "medae": 482.0,
+      "rmse": 471.98897535550856,
+      "sample": 140
+    },
+    {
+      "dimension": "ano_assinatura",
+      "group": "2022",
+      "mae": 375.0692640692641,
+      "medae": 404.0,
+      "rmse": 415.4896631363531,
+      "sample": 231
+    },
+    {
+      "dimension": "ano_assinatura",
+      "group": "2023",
+      "mae": 211.1813186813187,
+      "medae": 177.0,
+      "rmse": 269.60191196292715,
+      "sample": 364
+    }
+  ],
+  "test_reused": true,
+  "operational": false,
+  "promotion": "BLOQUEADA: falta validação prospectiva e acompanhamento completo dos casos sem evento",
+  "model_parameters": null,
+  "environment": {
+    "python": "3.12.2",
+    "numpy": "2.2.6",
+    "pandas": "2.3.1",
+    "pyarrow": "21.0.0",
+    "scikit-learn": "1.7.1",
+    "lightgbm": "4.6.0"
+  },
+  "code_sha256": {
+    "__init__.py": "e30c507562949d4858a808a580f18ff770c42aeec371676eee1b6733f7ae2a28",
+    "__main__.py": "43a618646901ffedef153c03be108e7dd04bba55d15e09239eab02c68703bac8",
+    "coleta.py": "01a04a4682b2a349ab58d6fff386d3a8f5bab1decfed89cf263fcee66c1599ed",
+    "contexto.py": "2781412b4025941b95aed44df9d17731555436dabc26618ffe1bdf3168908f4d",
+    "experimento.py": "6e9964f464b49ff1654f181ee4c46556007da3bb2ad80f1620015a65fca6bc7c"
+  },
+  "seed": 42
+}
