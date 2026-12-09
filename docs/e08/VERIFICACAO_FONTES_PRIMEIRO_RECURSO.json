@@ -1,0 +1,197 @@
+{
+  "consulted_at": "2026-12-09T20:13:37.338743+00:00",
+  "results": [
+    {
+      "name": "transferegov_docs",
+      "url": "https://api-publica.transferegov.gestao.gov.br/discricionarias/docs",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "transferegov_desembolsos",
+      "url": "https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/siconv_desembolso.zip",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "content_length": "17161769"
+    },
+    {
+      "name": "capag",
+      "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=capag-municipios",
+      "status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "content_length": "20948",
+      "success": true,
+      "resources": [
+        {
+          "name": "CAPAG Municípios 2018",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/379e92f3-d8a9-4aa6-a23c-ca82a8f5b026/download/capag-municipios---2018.xlsx",
+          "created": "2022-06-20T22:17:40.180380",
+          "last_modified": "2024-08-19T03:23:58.424641"
+        },
+        {
+          "name": "CAPAG Municípios 2019",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/444b8cb5-6fea-4907-82d9-018aae1d68b5/download/capag-2019---municipios.xlsx",
+          "created": "2022-11-06T01:51:56.780307",
+          "last_modified": "2024-08-19T06:34:15.127836"
+        },
+        {
+          "name": "CAPAG Municípios 2020",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/f2149990-1ca4-475d-95c1-512f78079905/download/capag-municipios.xlsx",
+          "created": "2018-10-03T02:42:39.538944",
+          "last_modified": "2024-08-18T20:18:10.612413"
+        },
+        {
+          "name": "CAPAG Municípios 2021",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/10387f66-f44d-4096-811c-58e68503100a/download/capag-municipios---novembro-2021.xlsx",
+          "created": "2021-11-15T03:44:00.541426",
+          "last_modified": "2024-08-14T03:58:11.661828"
+        },
+        {
+          "name": "CAPAG Municípios 2022 ",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/86636c19-b38a-4b9e-8fff-30fc4208dd04/download/capag-municipios-2022.xlsx",
+          "created": "2022-06-20T16:16:50.501291",
+          "last_modified": "2024-08-14T00:53:33.521831"
+        },
+        {
+          "name": "Capag Municípios 2022 - revisão",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/6a218451-f1b4-4fce-ac2a-00a3675bf4eb/download/capag-oficial-municipios-2023-02-23-corrigido.xlsx",
+          "created": "2023-02-20T11:29:42.691208",
+          "last_modified": "2024-08-13T21:53:01.310027"
+        },
+        {
+          "name": "CAPAG Municípios 2023",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/31ed778a-9115-419c-b18e-c9131a978aef/download/capag-municipios-2023.xlsx",
+          "created": "2023-06-18T04:55:05.928247",
+          "last_modified": "2024-08-12T18:20:09.655067"
+        },
+        {
+          "name": "CAPAG Municípios 2024 - 14/05/2024",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/dd42ca38-0427-45e6-8007-b39bd79ba51f/download/tt20240515capag-municipios.xlsx",
+          "created": "2024-06-18T12:08:48.315094",
+          "last_modified": "2025-06-11T14:41:04.811415"
+        },
+        {
+          "name": "CAPAG Municípios 2024 - 02/06/2024",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/aaab7fd4-6c09-4f0e-8a30-545503c56b59/download/20240603capag-municipios.xlsx",
+          "created": "2024-06-18T15:10:35.014039",
+          "last_modified": "2025-06-11T14:40:48.145449"
+        },
+        {
+          "name": "CAPAG Municípios 2024 - 17/06/2024",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/1f97429a-22b2-4b49-bbc1-035b76c161c4/download/20240618capag-municipios.xlsx",
+          "created": "2024-05-12T07:29:48.029951",
+          "last_modified": "2025-06-11T14:41:28.546109"
+        },
+        {
+          "name": "CAPAG Municípios 2024 - 15/10/2024",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/30c5fc20-634d-4558-9d45-01645b501deb/download/20241015capag-municipios.xlsx",
+          "created": "2024-10-21T10:58:34.651885",
+          "last_modified": "2025-06-11T14:41:17.644682"
+        },
+        {
+          "name": "Metadados",
+          "format": "PDF",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/f3d005e7-97fb-4c9c-aefd-0d0288d54dfb/download/metadadoscapagmunicipios.pdf",
+          "created": "2018-10-02T04:14:41.175085",
+          "last_modified": "2024-08-07T14:04:44.807099"
+        },
+        {
+          "name": "Capag Municípios 2025 - 19/02/2025",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/986ec09d-f867-40e2-a466-0f525217df20/download/capag-municipios-posicao-2025-fev-19.xlsx",
+          "created": "2025-02-19T15:34:57.685259",
+          "last_modified": "2025-02-19T18:42:41.021632"
+        },
+        {
+          "name": "Capag Municípios 2025 - 10/06/2025",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/f0d70b57-31b7-44f7-85ca-ec479131208a/download/capag-municipios-posicao-2025-jun-10.xlsx",
+          "created": "2025-06-11T14:39:48.366519",
+          "last_modified": "2025-06-11T14:39:48.233597"
+        },
+        {
+          "name": "Capag Municípios 2025 - 09/11/2025",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/046f7fcf-a742-4787-9768-dbb10747d55d/download/capag-municipios-posicao-2025-nov-09---processamento-2025-nov-10.xlsx",
+          "created": "2025-11-10T21:07:14.138490",
+          "last_modified": "2025-11-10T21:07:58.632085"
+        },
+        {
+          "name": "Capag Municípios 2026 - 01/06/2026",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/b8741b7d-e31c-4471-8790-8b094922840b/download/capag-municipios-posicao-2026-jun.xlsx",
+          "created": "2026-11-23T18:37:28.177083",
+          "last_modified": "2026-11-23T18:37:28.018224"
+        },
+        {
+          "name": "Capag Municípios 2026 - 01/09/2026",
+          "format": "XLSX",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/9dbb54de-508e-4c25-b10f-f887e214d660/download/capag-municipios-posicao-2026-set-1.xlsx",
+          "created": "2026-11-23T15:15:52.382803",
+          "last_modified": "2026-11-23T15:15:52.267810"
+        }
+      ]
+    },
+    {
+      "name": "ibge",
+      "url": "https://apisidra.ibge.gov.br/values/t/6579/n6/2507507/v/all/p/2025?formato=json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "content_length": "452",
+      "sample": [
+        {
+          "NC": "Nível Territorial (Código)",
+          "NN": "Nível Territorial",
+          "MC": "Unidade de Medida (Código)",
+          "MN": "Unidade de Medida",
+          "V": "Valor",
+          "D1C": "Município (Código)",
+          "D1N": "Município",
+          "D2C": "Variável (Código)",
+          "D2N": "Variável",
+          "D3C": "Ano (Código)",
+          "D3N": "Ano"
+        },
+        {
+          "NC": "6",
+          "NN": "Município",
+          "MC": "45",
+          "MN": "Pessoas",
+          "V": "897633",
+          "D1C": "2507507",
+          "D1N": "João Pessoa (PB)",
+          "D2C": "9324",
+          "D2N": "População residente estimada",
+          "D3C": "2025",
+          "D3N": "2025"
+        }
+      ]
+    },
+    {
+      "name": "siconfi",
+      "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo",
+      "code": "2507507",
+      "year": 2025,
+      "values": {
+        "revenue_initial": 5301644648,
+        "revenue_updated": 5560342799.26,
+        "expense_initial": 5314144648,
+        "expense_updated": 6043181131.9,
+        "revenue": 5117875296.33,
+        "committed": 4850356845.3,
+        "liquidated": 4569049735.78,
+        "paid": 4529794533.11
+      }
+    }
+  ]
+}

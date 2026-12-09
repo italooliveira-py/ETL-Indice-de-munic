@@ -1,5 +1,9 @@
 # ETL municipal — contexto para execução de projetos
 
+Novo alvo financeiro adotado: [primeiro desembolso registrado](docs/primeiro_recurso/README.md), com coleta atualizada, conciliação, riscos concorrentes, validação temporal e [model card](docs/primeiro_recurso/MODEL_CARD.md). A curva de referência venceu logística/LightGBM; os limites de calibração e o caráter exploratório estão documentados.
+
+Revisão E08: [parecer e roteiro](docs/e08/AVALIACAO_E_ROTEIRO.md), [reprodução](docs/e08/REPRODUCAO.md) e [model card complementar](docs/e08/MODEL_CARD_COMPLEMENTAR.md). A auditoria temporal não demonstrou redução do MAE; as projeções orçamentárias exploratórias foram acrescentadas exclusivamente à aba do modelo no Radar.
+
 A arquitetura foi reorganizada de forma incremental em `src/etl_municipal`, preservando os comandos anteriores. O produto é um **índice de contexto municipal para execução de projetos**, sem interpretação como probabilidade definitiva de falha.
 
 ## Entrega 5 versão 2 — risco observado em obras e sensibilidade de 180 dias

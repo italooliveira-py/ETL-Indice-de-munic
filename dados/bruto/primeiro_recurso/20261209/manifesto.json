@@ -1,0 +1,148 @@
+{
+  "collected_at": "2026-12-09T20:21:45.409344+00:00",
+  "sources": [
+    {
+      "name": "data_carga_siconv",
+      "url": "https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/data_carga_siconv.zip",
+      "sha256": "543728fd4a73c46022a14dc50d5a845397cc70d9cdd11b3a9d7ff9e95d672c28",
+      "bytes": 178,
+      "file_date": "2026-12-09T11:10:32",
+      "member": "data_carga_siconv.csv"
+    },
+    {
+      "name": "siconv_proposta",
+      "url": "https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/siconv_proposta.zip",
+      "sha256": "f92bf7160a33c02d7e9ee1b6840d16e367355921afb20ae89202ae3a93dd0690",
+      "bytes": 206671399,
+      "file_date": "2026-12-09T11:11:12",
+      "member": "siconv_proposta.csv"
+    },
+    {
+      "name": "siconv_convenio",
+      "url": "https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/siconv_convenio.zip",
+      "sha256": "75aa968b0d87cf3f230def39b6d4b7753cfb4e952465cd927244b27278143517",
+      "bytes": 18597513,
+      "file_date": "2026-12-09T11:10:34",
+      "member": "siconv_convenio.csv"
+    },
+    {
+      "name": "siconv_desembolso",
+      "url": "https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/siconv_desembolso.zip",
+      "sha256": "92b45fa579675fd38fe4aa8e1de2fea7d941c3ce6f3f06297a1422056567e43c",
+      "bytes": 17161769,
+      "file_date": "2026-12-09T11:10:34",
+      "member": "siconv_desembolso.csv"
+    },
+    {
+      "name": "siconv_historico_situacao",
+      "url": "https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/siconv_historico_situacao.zip",
+      "sha256": "3ee8899994b420609530c846c2bcc8ade15d4d10bf32be97a3b61980bcd87bfc",
+      "bytes": 104864114,
+      "file_date": "2026-12-09T11:10:58",
+      "member": "siconv_historico_situacao.csv"
+    }
+  ],
+  "load_text": "data_carga\r\n09/12/2026 06:31:17",
+  "same_file_day": true,
+  "file_days": [
+    "2026-12-09"
+  ],
+  "tables": {
+    "propostas": {
+      "national_rows": 1162926,
+      "municipal_pb_rows": 54835,
+      "sha256": "65043ff4faa90e56040a4e6fd559ab3902e46ca7b0a993e70b6fb57e63f6ab2e",
+      "columns": [
+        "ID_PROPOSTA",
+        "UF_PROPONENTE",
+        "MUNIC_PROPONENTE",
+        "COD_MUNIC_IBGE",
+        "COD_ORGAO_SUP",
+        "DESC_ORGAO_SUP",
+        "NATUREZA_JURIDICA",
+        "DIA_PROPOSTA",
+        "MODALIDADE",
+        "NOME_SUBTIPO_PROPOSTA"
+      ]
+    },
+    "instrumentos": {
+      "national_rows": 289777,
+      "municipal_pb_rows": 6306,
+      "sha256": "644a14ecda8272aed4825f90da604c4e952120b171a57b0f3685dd89ae4d623f",
+      "columns": [
+        "NR_CONVENIO",
+        "ID_PROPOSTA",
+        "DIA",
+        "MES",
+        "ANO",
+        "DIA_ASSIN_CONV",
+        "SIT_CONVENIO",
+        "SUBSITUACAO_CONV",
+        "SITUACAO_PUBLICACAO",
+        "INSTRUMENTO_ATIVO",
+        "IND_OPERA_OBTV",
+        "NR_PROCESSO",
+        "UG_EMITENTE",
+        "DIA_PUBL_CONV",
+        "DIA_INIC_VIGENC_CONV",
+        "DIA_FIM_VIGENC_CONV",
+        "DIA_FIM_VIGENC_ORIGINAL_CONV",
+        "DIAS_PREST_CONTAS",
+        "DIA_LIMITE_PREST_CONTAS",
+        "DATA_SUSPENSIVA",
+        "DATA_RETIRADA_SUSPENSIVA",
+        "DIAS_CLAUSULA_SUSPENSIVA",
+        "SITUACAO_CONTRATACAO",
+        "IND_ASSINADO",
+        "MOTIVO_SUSPENSAO",
+        "IND_FOTO",
+        "QTDE_CONVENIOS",
+        "QTD_TA",
+        "QTD_PRORROGA",
+        "VL_GLOBAL_CONV",
+        "VL_REPASSE_CONV",
+        "VL_CONTRAPARTIDA_CONV",
+        "VL_EMPENHADO_CONV",
+        "VL_DESEMBOLSADO_CONV",
+        "VL_SALDO_REMAN_TESOURO",
+        "VL_SALDO_REMAN_CONVENENTE",
+        "VL_RENDIMENTO_APLICACAO",
+        "VL_INGRESSO_CONTRAPARTIDA",
+        "VL_SALDO_CONTA",
+        "VALOR_GLOBAL_ORIGINAL_CONV"
+      ]
+    },
+    "desembolsos": {
+      "national_rows": 392310,
+      "municipal_pb_rows": 9694,
+      "sha256": "223435f708000d721a9a2ecda493d3d9036aaaa8fe93c4215e250028dfe7bd35",
+      "columns": [
+        "ID_DESEMBOLSO",
+        "NR_CONVENIO",
+        "DT_ULT_DESEMBOLSO",
+        "QTD_DIAS_SEM_DESEMBOLSO",
+        "DATA_DESEMBOLSO",
+        "ANO_DESEMBOLSO",
+        "MES_DESEMBOLSO",
+        "NR_SIAFI",
+        "UG_EMITENTE_DH",
+        "OBSERVACAO_DH",
+        "VL_DESEMBOLSADO"
+      ]
+    },
+    "historico": {
+      "national_rows": 9145725,
+      "municipal_pb_rows": 303226,
+      "sha256": "fce4e1310558a2ac209bef14af85e429e8402b0f85a448f4fd2a0dc8fc0ae634",
+      "columns": [
+        "ID_PROPOSTA",
+        "NR_CONVENIO",
+        "DIA_HISTORICO_SIT",
+        "HISTORICO_SIT",
+        "DIAS_HISTORICO_SIT",
+        "COD_HISTORICO_SIT"
+      ]
+    }
+  },
+  "scope": "Administração Pública Municipal; UF_PROPONENTE=PB; instrumentos assinados"
+}
